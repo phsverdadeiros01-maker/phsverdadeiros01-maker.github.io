@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-11-29T00:00:14Z",
+ "atualizado_em": "2026-11-29T08:00:14Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-11-29T00:00:15Z",
+  "atualizado_em": "2026-11-29T08:00:15Z",
   "dias": [
    {
     "data": "2026-11-29",
@@ -1495,16 +1495,16 @@
     "ts": 1795867200
    },
    {
-    "title": "“Temos de saber gerir os momentos de dificuldade” - FC Porto",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdVU3SGNOUWRTVzhZbk1XdDB6OVh3b1k2ekFNUVVqYXRCWTVCSEJlQ0sxTlRzMWVCV1pjcWYzc0p3TUxDMGpNSXFQbTRTWHFqcmVoakpZMkhVd21aaFoyRjl3MjQycll2VzRWWmY5VXpSWnMzZTQ5ajBWUm5salVhTVN3TnkwZUg1WkpSWGVqTno3bGMxQzN6UGRB?oc=5",
-    "source": "FC Porto",
-    "ts": 1795831680
-   },
-   {
     "title": "Sporting coloca bilhetes para Barcelos à venda - A Bola",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHhfR0ZsTHJieWZKMk9ybnNFQldjbTRYSUtXU3ZJYV9zRjl6dzhZaFo0WS0zRlhaZ3RnVHpiWlZoVW0xbkVBWHdCQ3NKZmdiSS0yNGZ5TGM5UldlcS1qNURaYU94RGlyM1J6Z2dNampWcDRIalhJbUlqZk5fUmoxYWl2RkpaNXEyTnJnS1VQU1VzNTh3LXhZbVdmVlE?oc=5",
     "source": "A Bola",
     "ts": 1795818720
+   },
+   {
+    "title": "BARCELOS POLINIZA - NAS ESCOLAS - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CczZ2Z2p1MklGY1l6dGIxd1VHZ21xN0t5cWw3ZHN0TlR1ZmVWT3B0clRtUDRadXdsMVBLVFQ5aFpidmczSjQyWG9MWEJySkFXcFh0WXV4US1PcGQyLXZyWkJBdXN6RFV1RXlHU19fZktrRmRNS18w?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1795817725
    }
   ],
   "esposende": [
@@ -1515,16 +1515,10 @@
     "ts": 1795863600
    },
    {
-    "title": "Boletim Unidade Pastoral de Alvelos, Carvalhal, Gueral e Barcelinhos - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkpkRnlIdGY0LVY5ek9EamZ5VjNjTnpMaDVSVU1fbEFSMWE2SUZlLTdnd1Q2RF9sODBqMW1mZmEtSk1HN0xHQmhDWk9ZRXFoeHJBbTJnajEtRkRrcEROMWtJclJKV1lYenM4T0ZfdldhdGhYVXBSNzM0aGZ4a1N1R2F1Q1FMR25jZWJSNS02Mmc0YmpiODVrbE5rSVV4eFk?oc=5",
+    "title": "Boletim Unidade Pastoral Esposende Centro - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mQlpFLVRVRTVkWFlqaTFHT0xTT19HMmRYY2hIQlM0TnFwZVI1OUJIVG16WTdzZmNUT2FtNDhmNzBQMGVYNnRyTXIyMmNBTXhzR0x6cldJX2hXVE82NFcwWXdOQzU2RXVnRV9rOER4dGtVVTRtcUI0U1N6ZWlmMlE?oc=5",
     "source": "TV Esposende",
-    "ts": 1795856676
-   },
-   {
-    "title": "Boletim Paroquial de Marinhas - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2ZWVJVXlLbjlXbmdOUXdFSVA5Ujk3YlZkcjZWd3pTNE1UajFtNmJpUjQxMWdET3BCZHI2VE9IRkRlSC1jMWx3NWREYmxzODFWVWswdWNFLVd0RjA0LWNleHpKZlB3OUY2Qk0weHg3RQ?oc=5",
-    "source": "TV Esposende",
-    "ts": 1795853447
+    "ts": 1795854049
    },
    {
     "title": "Esposende prepara 2027 com ambição, responsabilidade e investimento nas pessoas e no território - SAPO",
@@ -1543,14 +1537,32 @@
     "link": "https://e24.pt/esposende-municipio-e-piep-visitam-la-pods-factory-de-cabines-acusticas/",
     "source": "E24",
     "ts": 1795802322
+   },
+   {
+    "title": "Esposende: Associação Desportiva de Esposende distinguida com troféu",
+    "link": "https://e24.pt/esposende-associacao-desportiva-de-esposende-distinguida-com-trofeu/",
+    "source": "E24",
+    "ts": 1795802288
    }
   ],
   "mundo": [
    {
-    "title": "Eisenkot aceita convite de Netanyahu para assumir cargo de primeiro-ministro num Governo rotativo - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX28xNU1PcTd2OUU1ZlQzbEMxMnFGVGpGcVhJN21qZTlKZzByRWRRMGxEbzdaSVZEZ3gyc2d0QlFSeVJ6dENCNUNSdlVyWnlDcy1nOWw1QTJzRlVycmxvSXdNVGFHN3ZuSnYtbERXUnNPVnBHdmJBUnNDeXdfU2tKemFhNWdJLVNVTlJPRXhsR0NReHl3OFB1SkRSVjNYeFl4b0xWRHZydlMyN1JoM3k2MDhTTnUyS2V0cGMxZlJwOXVTZ0Zqb3RTSFc4aXQ2SkhTVWZoV2FlUXBtbklYc3VIaWVXQnd0NURTOU85WDdWNG1hdw?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1795896103
+    "title": "Em risco de perder o poder, Netanyahu oferece a Eisenkot cargo de primeiro-ministro num Governo rotativo - Público",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZGI3ODk1Uk1ZUlItczVfWng3NVFUNGRrbUp0VV96ZGZ4N0VYclU5N0pTTG5NVVJQU1pBRkphNmNMc2ZhdWVGQ21yU2dBTFpEWmpVVWpLRnZnT1JwaURXdjFTQXAtUUJNM1I1VDVfYkgyRUtNb2huR21VSVl2bEhJSFhMMDd3TXB2U3NSOVhQMUsxTmdtUmhsX19HRHBwQ2xoU0h5NjBsYm9uUnZ0MEduVl9pOFJXNmgxM0E4endVWmlBTGVQTDB3T01kMjYtd2tX?oc=5",
+    "source": "Público",
+    "ts": 1795907473
+   },
+   {
+    "title": "Avião impedido de aterrar durante \"grande sismo\" em Los Angeles. Há vídeo - Notícias ao Minuto",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDZGYmdYMXViR1Njd1JRbG1wR0NlTjlkejhWb3A1V1ptaVRpQl9OU2hVeXhZZjF5NmdtczFNUWpwVjJvM2tmT2hDY3JUTU9DVDRKT25jOWNsUG9IOVJwRUkzaV9oNFN6ajBmam1KMjBwSjJuRl9CTHpfMTdhMEt0NlROT2lUVEd6QWF1WDFPVXBYVzNXM0l6ZWcxdUFsWDV4SUJqWDFWckViaDBvSnJncTlEUkJUcWh6?oc=5",
+    "source": "Notícias ao Minuto",
+    "ts": 1795905720
+   },
+   {
+    "title": "Angola ganha primeira fábrica de fertilizantes no maior investimento não petrolífero - Jornal de Negócios",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUy1rTjlPMnpUQWhlLU5LcXhYcThNWi15OWE3NkZLX2Z1N1NkV3poek1OR1FIbUc5M181SkpTeTVQZzUtRHYwNnB1ZWpnalUxeTFNVVYweTJtUEhwQUdOX3Z4WmpLU1NBQ3BOaGN5anhkTU5mNDMzaWMwLUdVbTc4aDJxVlVmc0JXcUEzTGVYQzRxT0hRSDdYQTBHdHU4MVpSYVpyRXlJMGxrWEtnOFVVczVQWS1JZWRobDQ4d1l5cWdoZUt6bHp0Zk1GV29qUdIByAFBVV95cUxPdTFoU1Jzd05YdkNIdUlYT1hLSkdtTFIyRlFMNkNrSFRsVVZ0MHN1UG51b2RxdlFsMUk4U1liUXItREI0SVBIcmZvWHNrYWxzYzdlZlotZkZKMmlRWEE5T3g3VTJjNzlTT0tSbjZTVGdzTk9OWmZaSUtRM2hNNVYxVG5waU12Wjh4S2Z0akd5T3BJTzd1U3FablBKWTk3TzJJR3FQMU5UQ0EybC02cER5WDd5VzVjRkpibmkxbmxzczlNSGxuVnVFNw?oc=5",
+    "source": "Jornal de Negócios",
+    "ts": 1795890540
    },
    {
     "title": "Meloni pediu explicações a Zelensky e alertou-o sobre riscos de alastrar conflito ao Mediterrâneo - Diário de Notícias",
@@ -1559,22 +1571,10 @@
     "ts": 1795877984
    },
    {
-    "title": "Marinha do Irão prepara operações para quebrar bloqueio naval dos EUA - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUzBBVkVkNl9faTVQZHpJb2pBUUllV0xzQ3BSdWZNVTlzaU5pbTRaVXc4dHduLXMwRndrUmxITmNRTzNlQXI0WmxwSGczekxEVGpiSU5pM3ozU3JRSTFUaUQzRTBzX2pCaEFOWWZqXzdtblRJZ2I5eGtKcmJBR1ZDTG1Ud3NtRlFhV3NhdVBRUllJay0wZm9Pb1NIa1VsUnk1eTlOc05xb2ZVc2s1ajZFUmhUWFFMS3RfbDJzcXBrb0hQNDZueHBYVHhoQVBLX003eXlJb1ZiMllIM2ZpMXc?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1795870380
-   },
-   {
     "title": "Rússia intensifica operações de sabotagem contra aliados de Kiev na Europa - Diário de Notícias",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVhrZWxpbmMtX2hCNWd6X0dJZUlBbGRxbGVBVjdkSUdfMURYUml2OVBHR09MckdscWtZMlJHR3AzNXJidUY4OW8xekZ3SDFkUEt2a1hMZkh1WTNRMnZNNUU0UDNoRThQZkNrbEoxd0RXNEQ4YV9TdlZtdHNFeEVqaDl1WHl3eDdURWFZMEZPNk8xcjRpUmlxR1QtOGkzMWFmLW5vM2xB?oc=5",
     "source": "Diário de Notícias",
     "ts": 1795863543
-   },
-   {
-    "title": "Istambul. Mais de 400 metros de túneis e estruturas romanas descobertos sob Santa Sofia após limpeza sem precedentes - RTP",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQkwtaFcybW1FRXpkTnp6ZUJFU0pyYnFCY01nSFh6bFpkOFBseUh2Q1o1bjNYeWxQVmNzVkhuTG5CU1pnN25sOEloNmIyYzc0X0JqbWpLZFh2RHdWbnhLcHZoT3BSTE1NRUJ4RUdRRnVnWWJKVTZWdmtHSjNVSUh3WW5WT0dpcEZoSVhDN191VF8tcHlMcHRCTXBZdFhsdjJ2Tk5oRWtqb0JYcEhuaTlfeW44d09QeEo4TE05QVN0Nnp2MUJXajM4SUxoUDNueEFuSmlBLUM0U2VxMW0wMWc3UlVQX3d4MVJERWxFUmwwM2tqQQ?oc=5",
-    "source": "RTP",
-    "ts": 1795858884
    }
   ]
  }
