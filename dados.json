@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-11-29T12:00:15Z",
+ "atualizado_em": "2026-11-29T18:00:14Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-11-29T12:00:15Z",
+  "atualizado_em": "2026-11-29T18:00:15Z",
   "dias": [
    {
     "data": "2026-11-29",
@@ -1632,10 +1632,22 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Já é Natal em Barcelos",
+    "link": "https://ominho.pt/ja-e-natal-em-barcelos-2/",
+    "source": "O MINHO",
+    "ts": 1795964697
+   },
+   {
     "title": "Magia do Natal chega a Barcelos - Correio do Minho",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmNTcWJDamNOLUdiRkZYRGpUU04tTXVrT3lwSVBzVnJlcXlnLXdiMFpieEN3cEVxY0lNa3QyY1JDY25mcHdRaXhmb212NmJ6dmJORGRZRmF0M005Q2RqZTJZTjFiZ0JTR3VNdGRhQXF3bmZzMGtZZFVFWnczODV3S0hlMA?oc=5",
     "source": "Correio do Minho",
     "ts": 1795950190
+   },
+   {
+    "title": "Já abriu a nova ponte sobre a Ribeira das Pontes em Barcelos - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY0VPZzlmRGR0ZVkxbVFxZFhMemlQMjBmSDRTUl8tUGRTb1RKUG1icGZOM3J2T2VOUWtmTEVkbjU1YWF0X09aOW9aMTJodEhCLWdlZU5HdEx0X01UV0xSZWhKdzlWVHFYVHd6Zy1wUFhoTDBodkJOaVJMYmNLSXd1THR0bEJjaDdoRVpIZjMzUjhnOXFmME9nbS1Pb29rTHlNSE4yb0piMml3LXBU?oc=5",
+    "source": "SAPO",
+    "ts": 1795950000
    },
    {
     "title": "Vê BC Barcelos Gil Vicente x CRC Quinta dos Lombos em Direto Online | DAZN PT - DAZN",
@@ -1650,92 +1662,80 @@
     "ts": 1795940130
    },
    {
-    "title": "Barcelos acende as luzes de Natal no centro histórico - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtU2ltSXRqY1ZXWlRIcXNHVDg3aG4wNVVXblhMcUVzWGRpMnpDTk51cFJxcjAzdFczMjc3ZVNTT0NvVUpBUkRXaWZEMV8xVkhpNVZPSmsxZG9jSHJX?oc=5",
-    "source": "e24.pt",
-    "ts": 1795894473
-   },
-   {
-    "title": "Barcelos preside à primeira Assembleia Geral da Rede Europeia de Saúde Mental - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1hwbWxGaGRYeWZSeXl5VDlPdXpqM0V1V2NaZUxvUVEtbHVKUy1QSTE5MEgzN3pwTGlXRVZldUdTZWZLYnJlRGJ4Q01uZjVPMF9MSW5hZGk5QzByOGI3TEE1Q2pndHp4RXByNWxFODZ3QTdVSEttaW9kNHhCZmNNTWJFVzgxY2Q4YTUzcVNUdFhhRWVBWFFyek12M3g4M0xE?oc=5",
-    "source": "SAPO",
-    "ts": 1795867200
-   },
-   {
-    "title": "Sporting coloca bilhetes para Barcelos à venda - A Bola",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHhfR0ZsTHJieWZKMk9ybnNFQldjbTRYSUtXU3ZJYV9zRjl6dzhZaFo0WS0zRlhaZ3RnVHpiWlZoVW0xbkVBWHdCQ3NKZmdiSS0yNGZ5TGM5UldlcS1qNURaYU94RGlyM1J6Z2dNampWcDRIalhJbUlqZk5fUmoxYWl2RkpaNXEyTnJnS1VQU1VzNTh3LXhZbVdmVlE?oc=5",
-    "source": "A Bola",
-    "ts": 1795818720
+    "title": "Barcelos Doce 2026 - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yenpFamxvSFkwS0hNQ2J0cXRCaU9ISHhyd0pyN05hQmp2cm1IMmFaMVU0emF1ZmhDQ3M3MWVwU1NqSkZRRGx5QVdYc2lhQWs3dno1eTZILTdOLWMwWUk0WGRXRjdlczJj?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1795907288
    }
   ],
   "esposende": [
    {
+    "title": "Vitória do Marinhas marca jornada de resultados difíceis para as equipas de Esposende - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0pVTlMtYUp3SGE2dzhhRXhoNk1zdmJjTjR2dlBKTlFISkQ4Q1lTMTV6cDBUeE1BXzZMNmVnTHdXSVUxUk5ncjlEbEVrY2JXUDN3amxMY21GUUJ1Y0FLSVR0SzZCYVg5Q0l3bEYxSFl2VEI2MUhtUmRtYV9UeWJ1SDloU0prR1lZZ3J4MXowbVpKODU2emhzOHExb3p5cEc5MGJJZWFUM2o2T0lYaUY1aldGcmE?oc=5",
+    "source": "TV Esposende",
+    "ts": 1795970457
+   },
+   {
     "title": "Esposende prepara 2027 com ambição, responsabilidade e investimento nas pessoas e no território - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlpjeTRfc2xBZVRJR0Zob1lfdXQ1UkZoWms4MjJPaWZFMHJPa0RiUmFlWnM0dVRsUXpPSUpoWXF0Vzh1WW5PcmV4ZUxLUnA0LTlXYWZ4R3VpTWttdG9zck9aYnR6SmI1RUlzTFktNHE1b0E5UmVBSWIyc0NoS2EzYmY1dWZkb2RsM0ItRTRVOEFYcWxRY2czT3podFJtVERKR2NuUW9GZ3lWckxGTTRiZVdmVldPR28?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOME1SVEdkRWJuS3IwLWFaT0Y2YlByVWRIRjNOZmUtb2FGd1cweHVxaHlobVROWExrT25pbkdyVERzZUFUMENkVjNJNTE2QmZJNHBPR1RnbEhsVFNPS0ZEMW1yLWMtdlJiUlVpSnI2ZFZ0S0wzTDRTNS1kRzhhaFloZ2x2YmFiUXJONlRNeFA0Y3Q3ZTZPbnZVMUQxRHdaSURwbGNqYlpUTWFoaEU1V1NMOU4tODZ3czZ1RXdnSWpyUjlVSVdGOUE3MGYwUkVHM0YyM2haQWQtSmk1Zw?oc=5",
     "source": "SAPO",
-    "ts": 1795942800
+    "ts": 1795939200
    },
    {
     "title": "Seis clubes de Esposende distinguidos na certificação de entidades formadoras - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1lDOW1vMXFLZTJpQlZwS1NkMUlmellsOW9OZlZMbVZhSVZFQWFDWjZRaVhJd1JtMEU3YURrSFF3NlBuVHhYWG01V0JJejd1Yy1qTUpZRHl2ZW15VEFaSWh6aGFBOWp6Xzg1YTBLZUZiY1Vfb1lWR1QtcElxLVQwODZud250aldnb004OWlRZ0xZNDRWVEFZc2hlbGFBWEN0?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3hOcWduTUpDSDB6NUJRb2VYbUtBXzdnWjBDZmVwSUhMVC1wMDV6QllVSGE1UUtLdlV3OUtiLUNIMHlWUVhkRUV1R2g5VXhKVW9wZDlxZFZsVE15M2pxRHZfWHpUWjFUYTBBdXNiRDFSVndaa3FnRzQway1qdXV5eDRwcGVNWVF3dng2aE9OUnptQ0VsZU1NWGVvUHpiUmgydWpNdW5uVzc2RmRWbXNUQnF3TXliMDlZUkRsY3BwYXhCcTg?oc=5",
     "source": "SAPO",
-    "ts": 1795863600
+    "ts": 1795860000
    },
    {
-    "title": "Boletim Unidade Pastoral Esposende Centro - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mQlpFLVRVRTVkWFlqaTFHT0xTT19HMmRYY2hIQlM0TnFwZVI1OUJIVG16WTdzZmNUT2FtNDhmNzBQMGVYNnRyTXIyMmNBTXhzR0x6cldJX2hXVE82NFcwWXdOQzU2RXVnRV9rOER4dGtVVTRtcUI0U1N6ZWlmMlE?oc=5",
-    "source": "TV Esposende",
-    "ts": 1795854049
+    "title": "Esposende vai ter orçamento de 63 milhões de euros em 2027 - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2lYcDhpOURSYV9FMnB0cmstWHBuMV9jY3BscTd1aXFmczdBYWUtZU84Tktndzd2VktuNW1ucGlqQUxsWk14S3I4cm5Wbkc5UGN1U0tqbkMzWkpuTU5NcDVqQ0U4N3JIYlpleW4tb05LWEJKbWd0ZlVPYVdwcUo5LXZFcENucHplN3FOTg?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1795851510
    },
    {
-    "title": "Câmara de Esposende aprova orçamento de 63 milhões com abstenção do PSD - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3k5bFUwSnhzNGtZbm5oa0taMXJyUzVCWk9pSjFlblNILVRRUm9sa3k4TmE1cGtKNkE2UE9EdU9CNzFjaUR3LURDckVQVENHdDRiZjhSQU02bnNRRkVlb3lvSmhRTE00Wm5VTXo4bW9wOS1nR3Vyb0dLXzlteXA0RkgxVGVOQVRxd1pleVk2TDRDWVNhWXg1UTh2eGdkc0VVczd2eUdUZVdnNXZoTnQ5VVpqSl9oQQ?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1795809638
+    "title": "Boletim Unidade Pastoral Esposende Centro - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3FBVU9UVjJSZ25BZGpjSUcyUzdMdzBCbC1ac1FxWVpXTF9rMFpZQkhjdm1sY01MYk52aHJZM3BBNmZqQUhJR0RPVUxoVmo3ZWgwWnZWZTFDV213c1lPR0s1dWhmaElVclJSd2ptN0NwaGhiWXlGUTEzM1NuZGlJeFVQdVZCVXpRY3dIV1o1ci01eVE?oc=5",
+    "source": "SAPO",
+    "ts": 1795850280
    },
    {
     "title": "Esposende: Município e PIEP visitam La Pods Factory de cabines acústicas",
     "link": "https://e24.pt/esposende-municipio-e-piep-visitam-la-pods-factory-de-cabines-acusticas/",
     "source": "E24",
     "ts": 1795802322
-   },
-   {
-    "title": "Esposende: Associação Desportiva de Esposende distinguida com troféu",
-    "link": "https://e24.pt/esposende-associacao-desportiva-de-esposende-distinguida-com-trofeu/",
-    "source": "E24",
-    "ts": 1795802288
    }
   ],
   "mundo": [
    {
+    "title": "“Regresso à Idade Média”: Especialistas protestam contra novas regras dos pesticidas - Público",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0ZOZFplM3p0UVNCUVVXNjZoQTJRZ0pwTVRfTjlIRHZHS1dBdDJSZFFaQ3N4eTRCZVk3N1VZbVNYejB6eXdpam5jTU1teFgxbkhiSEE2Wl9hSnQ2QmZjV2I3S2JSUGhidkN5WDU2LWtMblcxN0xfVG5OeVIxanp2Smprb0lTMHZyV2ktTXNIa283bWRPVzJGbVUtSWFFOWVPNEx0OXhWdl9VOUFKU29TVVI0am1lYTBtbW4yVHJYbW8?oc=5",
+    "source": "Público",
+    "ts": 1795956720
+   },
+   {
+    "title": "Prejuízo de milhares de euros: Garrafas de vinho estilhaçam-se no chão durante sismo em loja de Los Angeles - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVJ0aW5ZT1Q1b0IySjYyLUotZ3BnbTY2WGJ5YkVVZmktZE1qTDRqdEhab1dlTUt4UXpGN2hwTGU5VGhoOGdhZDRPNExEVDZyRG5OU25GZGZ6a3gyM0ItbVNIeFhZNU80M1J6bEJHa3Nsa1M5a2VBa014c1JSVTFuc3BWZXlESFF4LW5QeC1tcmc4R082Z2w1MDczM1E2X1Nsc1dzMHdZd2d6Zk5NR0xfb2hkOTZ1NjVKN2FNdnlIbWZWeDVneGhfVA?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1795956060
+   },
+   {
+    "title": "Kiev ataca centro de elite de drones russo e terá causado mais de 30 mortos e 70 feridos - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYXFqZFJ5MUtiaXBLR3ZrRkp1UWQ4UlN1MXVTSm84MnpjazQ2SC13dmp2WmFHbEpQWkx6WDg4Q1hRWXlibzI4cVZCQzF5Ri1MdHBTWE5qVXJNVm1NeExYcmVWYzVMdWxmZEh3cUpaeVBfUXpUazRvTE9sTFR0Y1hDemYyMzNGZ1hveU5jbUd5c3VwU1g3ZkExQmpEZHdVZ1BTX1cxZUdDdHlwZGZGTmo4bnNLd0xjY0dFWkt6Q1VOclNTZUJLdExjd3R5bzR0WWtBQ3pmTmdaTEpkUQ?oc=5",
+    "source": "Expresso",
+    "ts": 1795955929
+   },
+   {
     "title": "Eleições em Espanha. Sánchez fala em \"mobilização histórica\", Feijóo pede que eleitores votem sem medo - RTP",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRWxIQmtILTRqSThLQjdkT29WWjFKQzFKQUNXM0hGVWxjNW5hNjBmamtiTzZxN0FTSUhRd2FqZC1yWEVHYmhRNlpPb3Q3ZzZsSDVmaVNUaW1ObXNRRVNjc2I2MXljUmg4X1ZmRmVyWF9mU3BVR0JHS2RpeXk0N2hPRG1DNnFzcC1iZUQ1U2NpXzZvQlRrdDBpbk1CbVhoVmlQMkRONF91eEU5UGIzRy1sZ3A5WkdSeERkSExyWEl3UjdWODl5SEM1bUVRUkZOTFpDTXdTaDlzUUw?oc=5",
     "source": "RTP",
-    "ts": 1795947077
+    "ts": 1795954812
    },
    {
-    "title": "Jornal ucraniano acusa Governo e serviços secretos de pressionar jornalistas - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGY1TndjR2VneE5reFVFN2FUemFqSEQ1WE95VUJIMEVvcGNMdGpUeUdTQ1liOTNLNXhSQ1JudVNQRnRWY19pR1BoaDY1WENwbWFZV0JYM0NLNElsQjFKeHRGTXA5RUlMcUJHUnFCdE9JbWZYQ2FjcTR4aVJoWlNiTDdUX3RWTm9JSnBCTC1FOTEwRm1SRm9oNEhJd2RUTnlQVk5ZTFJ3cnNiTDRZY3pWWEJWcWPSAa8BQVVfeXFMTkhMb1R2cGdTbFllbXNJaDdqM1pYQWpfZDZkQkFkWW1uaGF0MV9aWV9QZWJsQzVXTnc3Z0xTVjlwTmg0NzRSVmc3VDlNNm9ZM3pvSjFZa04tMjVUZ0JRWFdwdVBUcF9RTUp4M3cwWmhKcEd6bUdCQndkQnRsVjJaTVVVT0hLclpQbFpqYjd3aUpYWjhaczVveHBhLWVrbUpQd2NrbGZ6SHFiSjZIejY4bw?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1795933560
-   },
-   {
-    "title": "A Ucrânia, a Europa e a traição americana - Público",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdlVUdXVPMzVBWVdPcERhaHh2NTNYcU9aWDNFZmRueUp0QTh0NXkwb1lwcDhnRG5HZXNfbGktZ0gzYVRuYkM5V3lzTjl4Rk05ek5GUjhsQnZiMWx2VlBmbk1nSnRvSHRKNEVjWjJNZjZPRG1ZV0QxNi1lbWJYdmR0alJDNDZ4YTZrc0VLNXVjREFnZw?oc=5",
-    "source": "Público",
-    "ts": 1795910460
-   },
-   {
-    "title": "Avião impedido de aterrar durante \"grande sismo\" em Los Angeles. Há vídeo - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDZGYmdYMXViR1Njd1JRbG1wR0NlTjlkejhWb3A1V1ptaVRpQl9OU2hVeXhZZjF5NmdtczFNUWpwVjJvM2tmT2hDY3JUTU9DVDRKT25jOWNsUG9IOVJwRUkzaV9oNFN6ajBmam1KMjBwSjJuRl9CTHpfMTdhMEt0NlROT2lUVEd6QWF1WDFPVXBYVzNXM0l6ZWcxdUFsWDV4SUJqWDFWckViaDBvSnJncTlEUkJUcWh6?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1795905720
-   },
-   {
-    "title": "Sabotagens russas na Europa nos últimos dois anos aumentaram exponencialmente - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVhFMHdVckxEZUxGTEZPbEt0dkQ4NlZzeVVCeS1BMU4yLU1uYlkyZkxXOGF6UlN1eEhBdE51Nnp6QXhBcE9CcTYyRnM1eFF2UDlmNjhJN21jQ1RpOVAwR2ZZdVNOSjl3TkM5OHhwVUU1WUsta0NOaVNXVVhlR2ViekVqbjlUWmROZi1OMl84WDJmc3NBdXh1MXhXazhkN0dmaUhCWTJqWDZnMUtUSHJxSE96d0FSOG5xVndiNWpEUHZ3RGhadXFiMXo0Yw?oc=5",
-    "source": "Expresso",
-    "ts": 1795897919
+    "title": "Avaliados em mais de 90 mil euros: centenas de tarântulas e escorpiões vivos encontrados em malas de turistas - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTWdkWEo2Zl96cjV2OFhmYTlRVzdjdndTUGhYTkMzWG5xUHlMekRIVVljdnJvVHJjOUxUV0dNQUk4WlVYS2pWYXNpRjdnSFVjUm9WTWNvbFF1M2RiamlwZGwzVjNGZWNGSGMtV1pHaHliZ2VMZkpwcER5YlZuaktIZE5LaXotaFBOai1oTzRwa185WUdkaDZMSXlOLTVnY1lFYTlnaFFabElRWkVNS1hqWkd3LWVtRDExeDlZRkhtN29rUmtfZDhoOHR5Z0wxdFRWUUlfYjFtR2VxcUJPNWZaVWJuazFTT2Y0RjlYUkN3?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1795953874
    }
   ]
  }
