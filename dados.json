@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-11-30T12:00:14Z",
+ "atualizado_em": "2026-11-30T18:00:15Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-11-30T12:00:15Z",
+  "atualizado_em": "2026-11-30T18:00:16Z",
   "dias": [
    {
     "data": "2026-11-30",
@@ -1632,48 +1632,60 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Barcelos: Câmara inaugura três bibliotecas escolares com nomes de patronos",
-    "link": "https://e24.pt/barcelos-camara-inaugura-tres-bibliotecas-escolares-com-nomes-de-patronos/",
+    "title": "Barcelos aprova orçamento de 179 milhões com abstenção de toda a oposição",
+    "link": "https://ominho.pt/barcelos-aprova-orcamento-de-179-milhoes-com-abstencao-de-toda-a-oposicao/",
+    "source": "O MINHO",
+    "ts": 1796060801
+   },
+   {
+    "title": "Hospital de Barcelos cria nova valência de oftalmologia e estreia cirurgia especializada à córnea",
+    "link": "https://ominho.pt/hospital-de-barcelos-cria-nova-valencia-de-oftalmologia-e-estreia-cirurgia-especializada-a-cornea/",
+    "source": "O MINHO",
+    "ts": 1796059813
+   },
+   {
+    "title": "Barcelos vai ter um “Parque Encantado” neste Natal",
+    "link": "https://ominho.pt/barcelos-vai-ter-um-parque-encantado-neste-natal/",
+    "source": "O MINHO",
+    "ts": 1796052190
+   },
+   {
+    "title": "Barcelos promove atividades para crianças e jovens durante as férias de Natal",
+    "link": "https://ominho.pt/barcelos-promove-atividades-para-criancas-e-jovens-durante-as-ferias-de-natal/",
+    "source": "O MINHO",
+    "ts": 1796048902
+   },
+   {
+    "title": "Barcelos: Descubra a programação completa da Magia do Natal",
+    "link": "https://e24.pt/barcelos-descubra-a-programacao-completa-da-magia-do-natal/",
     "source": "E24",
-    "ts": 1796037872
+    "ts": 1796043310
    },
    {
-    "title": "Barcelos iluminou-se e deu as boas-vindas à magia do Natal - Município de Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbVBNZjJKWmhYWFRqRTB4UjVsVVozbjlyRzNoSS1LU1BCQ2hxRXpmZ3RuUWtMem55dHZUMzgxckQ2MUVUd21GRnYtbzEzZkh5UEo3R21XUEF3Y2plUUJCVEUtR3UyWnhhUlJzNXdEYzNYTk9uM2xXemliLXdXTi0zX2pqTDJwVjlKMkhiNTg1akd0YTFuVWI2NUZ3?oc=5",
-    "source": "Município de Barcelos",
-    "ts": 1796034023
-   },
-   {
-    "title": "Programa “Férias de Natal” regressa com diversas atividades para crianças e jovens do concelho - | Radio Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPXzhNanJoaEltZUZ4ZWJpQlo1c1c5ZTl3c01yaGxzNEQ1N29yOFBlOXg4UFNJWVBFek1UaDJuYnhRZ1V1TmFaenZSajBIbHlranhLZy1fdEJPdmNUdVh2c1JUNVVtNUtBU3h1UEg5RTVFMnJoMDhXUnJ6UTRmOVZYWm1FYU9MREp2d3FfTG9tZTRjcVQ3OGx3RTZvTGVHd1ZTMkZFVmttelhQSTYya2RCdzBjVFZhbERDR3c?oc=5",
-    "source": "| Radio Barcelos",
-    "ts": 1796033617
-   },
-   {
-    "title": "O início do fim de onze passagens de nível em Barcelos - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ05nYXpWQmowaWN6UFBHa2V5OHpFOERQM255d1BqYkFpRmV4LTlDRnFxR0xVdlBsTEs2NkpaNjRCajI5dE1QLWNkVVBiRlJBN0NYWk1NR1NfVmUtbXB6N09GOUkzVWdUSXJmSGJ4ajc4d3hNX0xhcDBKWEMycDhwcWJvVVI2OHA1dUIyZ3Y5blE1ck5zc3dORw?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796032140
-   },
-   {
-    "title": "Hóquei: FC Porto perde vantagem de dois golos e empata em Barcelos - CNN Portugal",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOEVRRDdmcnk1bnhnamNDbnlXV0ExSDJ4R0EydUNWRFR4WVE4allFUEVJeTA3SkJCU25ZTnFlX0U2N3VkWmtPdmN3ZWdLcFhDS3JhaWFWMlBuaDVPS2RvcVI1ZE01S2pxdXNIRUNTYnQ0WEhkSDNzOG51TzZfQzNiREVGOWZ4WUVoWHlmNEx3enBUTkI4bTNwaEFnd29RYktRdnhveVFEakxLa3JOZUFURUVMWWxjSXBpbDNUTXFB?oc=5",
-    "source": "CNN Portugal",
-    "ts": 1795996945
-   },
-   {
-    "title": "Barcelos e FC Porto empataram em duelo de líderes equilibrado - O Jogo",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbUJocnZ4MzViWW5WQVp4Vk1QMHoyMEZrN1JlWlBqRVdfaGo2U05VQllPUVQwU2IyRUJYQ3d5VVFrVjJLbzRlU19yc19sTldrY2dQTjhmVmZfY1FMNXJnSUFTVXZrNU1QMVZwTEZLVnlVTFJJaDRhODdkV05VUkVoTWNTTDdYLVlJSDVrRjI4NEtBaDVzSmxna2Zkd2poMTFWWkV3eXI1LThBZlVOTS1Z?oc=5",
-    "source": "O Jogo",
-    "ts": 1795993620
+    "title": "Barcelos: Teatro de Balugas leva Palco de Terra à 10.ª edição",
+    "link": "https://e24.pt/barcelos-teatro-de-balugas-leva-palco-de-terra-a-10-a-edicao/",
+    "source": "E24",
+    "ts": 1796041992
    }
   ],
   "esposende": [
    {
-    "title": "Esposende: Município assinala Dia contra a violência às mulheres - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUTZidFBYTjlEU0RsSmtVRFozZktVZ3ppTVNQREliZTM0M0VVdE5OTDZRdlVTTkdOaWpuVlBESVFmQ0xsQUxUNTI5YUhJOHc4c1FhaE5rQ1RUVTBYMWFYTVNQTzEtRVNzMVh2eXh4eDFqVlZOWWRKb0FHMzZkZjRtbDVlN09xQQ?oc=5",
-    "source": "e24.pt",
-    "ts": 1796033465
+    "title": "Bolsas de estudo em Esposende passam a homenagear ex-ministro Couto dos Santos",
+    "link": "https://ominho.pt/bolsas-de-estudo-em-esposende-passam-a-homenagear-ex-ministro-couto-dos-santos/",
+    "source": "O MINHO",
+    "ts": 1796053440
+   },
+   {
+    "title": "Esposende mobiliza comunidade contra a violência sobre as mulheres durante o Novembro Branco - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUtmYzdNU1lUNE9aZkxIbEx1M1BxUnBhaHpfR1FJc19QQzdCOUFvRDE0VmxxRDlBSnJjOUFyd3FLOWtic0JlRzVaX1pTZlU5UEt0ZmpzUFRBaFE2YWRqeWxrWDNzVVJLN1Z2YVpMZmw1Qms5RS1kYXVaQVQzS0VJYzVRX25BS0hUMVBkNnd0UHBWQ2lhOTBKMkNodURTbV9JVmxnSHFlXzVvbHg0bDU4WURR?oc=5",
+    "source": "Braga TV",
+    "ts": 1796051192
+   },
+   {
+    "title": "Esposende: Festa «Natal à Beira Mar» anima a cidade a 19 de dezembro",
+    "link": "https://e24.pt/esposende-festa-natal-a-beira-mar-anima-a-cidade-a-19-de-dezembro/",
+    "source": "E24",
+    "ts": 1796050176
    },
    {
     "title": "Rotary Club de Esposende reforça compromisso com a comunidade na visita do Governador do Distrito 1970 - e24.pt",
@@ -1686,32 +1698,26 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0pVTlMtYUp3SGE2dzhhRXhoNk1zdmJjTjR2dlBKTlFISkQ4Q1lTMTV6cDBUeE1BXzZMNmVnTHdXSVUxUk5ncjlEbEVrY2JXUDN3amxMY21GUUJ1Y0FLSVR0SzZCYVg5Q0l3bEYxSFl2VEI2MUhtUmRtYV9UeWJ1SDloU0prR1lZZ3J4MXowbVpKODU2emhzOHExb3p5cEc5MGJJZWFUM2o2T0lYaUY1aldGcmE?oc=5",
     "source": "TV Esposende",
     "ts": 1795970457
-   },
-   {
-    "title": "Esposende prepara 2027 com ambição, responsabilidade e investimento nas pessoas e no território - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOME1SVEdkRWJuS3IwLWFaT0Y2YlByVWRIRjNOZmUtb2FGd1cweHVxaHlobVROWExrT25pbkdyVERzZUFUMENkVjNJNTE2QmZJNHBPR1RnbEhsVFNPS0ZEMW1yLWMtdlJiUlVpSnI2ZFZ0S0wzTDRTNS1kRzhhaFloZ2x2YmFiUXJONlRNeFA0Y3Q3ZTZPbnZVMUQxRHdaSURwbGNqYlpUTWFoaEU1V1NMOU4tODZ3czZ1RXdnSWpyUjlVSVdGOUE3MGYwUkVHM0YyM2haQWQtSmk1Zw?oc=5",
-    "source": "SAPO",
-    "ts": 1795939200
-   },
-   {
-    "title": "Seis clubes de Esposende distinguidos na certificação de entidades formadoras - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3hOcWduTUpDSDB6NUJRb2VYbUtBXzdnWjBDZmVwSUhMVC1wMDV6QllVSGE1UUtLdlV3OUtiLUNIMHlWUVhkRUV1R2g5VXhKVW9wZDlxZFZsVE15M2pxRHZfWHpUWjFUYTBBdXNiRDFSVndaa3FnRzQway1qdXV5eDRwcGVNWVF3dng2aE9OUnptQ0VsZU1NWGVvUHpiUmgydWpNdW5uVzc2RmRWbXNUQnF3TXliMDlZUkRsY3BwYXhCcTg?oc=5",
-    "source": "SAPO",
-    "ts": 1795860000
-   },
-   {
-    "title": "Esposende vai ter orçamento de 63 milhões de euros em 2027 - radioondaviva.pt",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2lYcDhpOURSYV9FMnB0cmstWHBuMV9jY3BscTd1aXFmczdBYWUtZU84Tktndzd2VktuNW1ucGlqQUxsWk14S3I4cm5Wbkc5UGN1U0tqbkMzWkpuTU5NcDVqQ0U4N3JIYlpleW4tb05LWEJKbWd0ZlVPYVdwcUo5LXZFcENucHplN3FOTg?oc=5",
-    "source": "radioondaviva.pt",
-    "ts": 1795851510
    }
   ],
   "mundo": [
    {
-    "title": "Pedro Sánchez demite-se de secretário-geral do PSOE - Público",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3ZLenh4SHlrS0hyUVJGcmxreHBZTklaTzZsTENHQ0w2c1RIalVfTVFDanlTdlpfWmI3WVVEMXluVlZJWFpmcjVSRDJOQzNfZGVaLVhIUmJhcUY5NVJENHZxR1AyYV9Pdzh3WTNXdkJzZHIyTzJFU0REU2RzYXg3aVJ4cUJDYVd1WVZPeWgxcEtHYmZqUVRnZ3ZuM3Vqbmtx?oc=5",
+    "title": "Ex-Presidente francês Nicolas Sarkozy condenado a cinco anos de prisão - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQczBxSkhFVzRmd3VFVk9kcXFpM2J2Zkpsa3F4MUp5cVdPQ0VDQ2tvYm0yUXZZSGptLUlJdS15aWR6eThzQldLRDJUZW9GUUd4LVFod3l6WkZhQVJ4RVJCM0dQS1I2M213RXl4RzhoTVJoR0UzVHB6d1UzMVo5bXJHTFRHbDZSVGxIaWUwMThFRklYbmYybGxqZ3FfU3J0NVRZT0FVN0gzVzY2MjR5N2RVTU9ocW1YVXltV3Rr?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1796048677
+   },
+   {
+    "title": "Detido por suspeitas de corrupção, presidente da ULS de Aveiro foi afastado “por critérios de mera conveniência” - Público",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUppUkx5X2dKVDNDRVJBNnJ2Ykk0Zkl0MjRxeGppUnpydDc2UUNCSEREZUEteUVpdEhqZzdiSmtLOURqR0pjblJtd012NFNDcnZPSS1ZWmVvRlktWkdmbDFzcVZLX1QyRGpkbkdaN1JrdUc5a01zcFY4cXBXdWpfSWwyb2lUR3JMXzBxSUlmODJkeHdHZFRaTFdPWGdUb3dMMzd4bGpkSW5kT1dXTGttWm5HdHRrd05fcjZob1g0YmtLMW5ZbERtOWZ0VWtXWmZRaHpTRTNfblUwUlljZ3c?oc=5",
     "source": "Público",
-    "ts": 1796035010
+    "ts": 1796046452
+   },
+   {
+    "title": "Sánchez demite-se do cargo de secretário-geral do PSOE após derrota eleitoral - RTP",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmY1M1NjVTNkNjdNVUZuRm5sRlE2dDhzeWNrd1F2NHhzUUhHV3pHdkhOcTdsMXhaSmZReU1qY3RIMU5Da21ZSjc1T0R3OTZ5YjNZZm1IanNCeEJ0c2FYTy1SekdvLTJmWWtJcFJYSUR1UmFzdXJ4bFUzWFNlNkNmaHlRNXg0Tzk1UEN2ZENkVVJCT1JIQi1YNk1raFBELU12ZnZVd0pQMEdJeFpRMnlOWVhmOHk1T2E1SERtaA?oc=5",
+    "source": "RTP",
+    "ts": 1796045386
    },
    {
     "title": "Kim Jong-un vai à China, com o protocolo mais alto que Pequim já lhe deu - Público",
@@ -1720,22 +1726,10 @@
     "ts": 1796032214
    },
    {
-    "title": "Irão promete criar a \"maior crise económica do século\" se EUA voltarem a atacar - Jornal de Negócios",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMm1NZHpXWW9XM3ItZ1lmWUhQRVhoUElDeEpZOE0zVFl4MUdjM0RTOUgwLU1qc2pYVlREa2tkZkdQR2tOSWttQnMwNEhLVFFwSmhYQWxlUjMycHBxSFI3TmNrSG9oZGkxTXFrYTJJY3V2NGlDalFxbXF1aWc5MG8yaU9OblNMVTRUeWR0dUltclM4cEp0N21UdXFBX3BScUFtZUJEYnlkbVp1eVBoTXZNcm52Y240TDZPRXo4eFZNSkZwOHBsbDVpcTZaN2t1V3B0Z1Jj0gHOAUFVX3lxTE5SMWVzemNhS3p4YUdSV1U1VG1KcGd2aHBmSkhfZHpVMzIwZVJJeHB6Q083NjFXOHVhdm4xT3Z3cWJzalhDS19VTHlyUll3RzVaOUZpNzZKWXJlTnpKVk41dXNFRHBQY2hETVM1blJuLVlNdzltdWFiWW0zWWttdFQwSkNDNVRlWEh3em12N0tjaWw0SG9ael8wdEpNUGlVc2xkek5pejJ3MzZ5b2RYcjFaZmYtcFo0amlOVmFkcEQ0S3haVW5mYkliMkFKeFJR?oc=5",
-    "source": "Jornal de Negócios",
-    "ts": 1796029708
-   },
-   {
-    "title": "Imigração: Ruanda, o atalho ilusório da Europa - Público",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYXJDQi1YWFVxRnBETkZnOHBmNWdwZnZ5aVVPSnBOYnd5TE9RN0ZwbVJMSWtJOXBjYUR6SjJQMGp2WW9hUWVPdlZ1T3lCN3JTdEFjVlZOM0dGc1VKb01TT1dCak5ZR3pkNFJaNENVOHVsdzRuc2Y4dk5GdGlTaXhwaTZzTGdvUF94VzZXa3hMZWxmRHFfOENFOWM0cl9tQQ?oc=5",
-    "source": "Público",
-    "ts": 1796016600
-   },
-   {
-    "title": "Sismo de magnitude 7.4 atinge ilhas Aleutas no Alasca - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX1VkbVY3QWRMNGZCNENRNlFTQWpfY0RYUHhJQmZmTDN5OUFQNzBRQWFhQnl0OHRKekFxaFlDUkxsUkRyaEhNMEJiSE9qdGdnWDNLd2V1X3lVX0hsV2tEdlNGSWdhNzJKaWRZQVNKZnZKbzlhdnBFTVV5Wlp1MHhZY3JPaWpoZ1hhVTdqWk1pTUVmdEd1blHSAZABQVVfeXFMTnFUbjUwQmRIZW40MUdiSG9Uc0NJQWZZWmEtd2JXMEN0bzd2VEhPM25Zd2xkaUxuaURaSGlVZWxYSk93QmhBcHhfekM2ckxwdzRIa0NXMVFiRDRZN01mUlZFU0lWQU1uMExfd2tLd1JsZTE4bUpYMldsSU5TcmhFZk5SVHRDWURUTEdrLXN4Uklj?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1796014800
+    "title": "Estónia fecha fronteira com a Rússia após alegada tentativa de sabotagem - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1p5bGZ5ZVd2Uy1VRTRZRVpqMDQ1UEh0LU9RbTB5ZEVlY0tvNHVpWVlQZjY4ZzJlblhUYkk5V1owb2FiaGVjQjQzUTlVdE85TXdzUFJRbzY0UFR4d3NVTVc5Z0FyWjA0aWNlQWdBWEU5am5ueWdvR3FHSFp0RzdWRk1BV19qMU1EbW9XVEpqTXNYb1hCbmFQaEpCdDZXNGVId2FiVnk4TkU5UEk?oc=5",
+    "source": "Euronews.com",
+    "ts": 1796022221
    }
   ]
  }
