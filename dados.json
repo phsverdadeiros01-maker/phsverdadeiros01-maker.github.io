@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-11-30T00:00:14Z",
+ "atualizado_em": "2026-11-30T08:00:14Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-11-30T00:00:15Z",
+  "atualizado_em": "2026-11-30T08:00:15Z",
   "dias": [
    {
     "data": "2026-11-30",
@@ -1471,16 +1471,10 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Hóquei: FC Porto perde vantagem de dois golos e empata em Barcelos - TVI",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnJaVFZ6MUpBQ29oUGRJVkdIQndIWmVTYkd3RVZBYl9rc0pfTW5oRWNvMF9QTExRNXkxZWphWDdmdDVhSV9qLUI5Z0NLTmM2cEFSMmcxSkNzLWdnRTUzMl9qN3J5NjdnZmQwSk00dmNlUUxYZ3BRNlQ5ektDdjkyMjEtOTQ5TlpVSHNEdnN5NXVHLXRDdWNNczdYX0JpZFNzOVNvU3pENVpnQkwtRW9WYmJLdmprYlNUazlhb2NaSQ?oc=5",
-    "source": "TVI",
-    "ts": 1795996553
-   },
-   {
-    "title": "Barcelos e FC Porto empataram em duelo de líderes equilibrado - O Jogo",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbUJocnZ4MzViWW5WQVp4Vk1QMHoyMEZrN1JlWlBqRVdfaGo2U05VQllPUVQwU2IyRUJYQ3d5VVFrVjJLbzRlU19yc19sTldrY2dQTjhmVmZfY1FMNXJnSUFTVXZrNU1QMVZwTEZLVnlVTFJJaDRhODdkV05VUkVoTWNTTDdYLVlJSDVrRjI4NEtBaDVzSmxna2Zkd2poMTFWWkV3eXI1LThBZlVOTS1Z?oc=5",
-    "source": "O Jogo",
-    "ts": 1795993620
+    "title": "Hóquei: FC Porto perde vantagem de dois golos e empata em Barcelos - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOEVRRDdmcnk1bnhnamNDbnlXV0ExSDJ4R0EydUNWRFR4WVE4allFUEVJeTA3SkJCU25ZTnFlX0U2N3VkWmtPdmN3ZWdLcFhDS3JhaWFWMlBuaDVPS2RvcVI1ZE01S2pxdXNIRUNTYnQ0WEhkSDNzOG51TzZfQzNiREVGOWZ4WUVoWHlmNEx3enBUTkI4bTNwaEFnd29RYktRdnhveVFEakxLa3JOZUFURUVMWWxjSXBpbDNUTXFB?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1795996945
    },
    {
     "title": "OC Barcelos e FC porto dividem pontos no clássico da 4ª jornada - FPP",
@@ -1505,9 +1499,21 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamN5aTFIQmZGUHZ1bTNqWjY2bjNla1FVenFpTXF6MVpkczFmckdJa0xsSE9pbGJFaUN3a0dWcERpUDUxTHBQVHhEZE9POEplaE1qc2lJMXVGdm5ucDNWVkhzUVp2cTJNXzdkaE1NMWNabm9OZ2dncUNfSFZVS2o3ZWc5aUczRVplNkIyZ1dzU1lKNVV4bXBkUnJ0Y1htaUUwQVoydEhXUmVKUmPSAasBQVVfeXFMTmpjeWkxSEJmRlB2dW0zalo2Nm4zZWtRVXpxaU1xejFaZHMxZnJHSWtMbEhPaWxiRWlDd2tHVnBEaVA1MUxwUFR4RGRPTzhKZWhNanNpSTF1RnZubnAzVlZIc1FadnEyTV83ZGhNTTFjWm5vTmdnZ3FDX0hWVUtqN2VnOWlHM0VaZTZCMmdXc1NZSjVVeG1wZFJydGNYbWlFMEFaMnRIV1JlSlJj?oc=5",
     "source": "Record",
     "ts": 1795978971
+   },
+   {
+    "title": "Barcelos homenageia voluntários na segunda gala municipal - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMXY5V2Q1Y1V5SjEzdzlUend3ZmlhMnVjYmd2ZmYzeHVvVW5TTXZUS0N6NzRsZnY3MTliMU1oQnlTRzNha1pqM0hMS0o1UHF3dUVMM2l2SmZLX2NNdjBlQ3JRYmExS2dGZFFKaXNod2NJUmo3RVBxNllGZzFzRzVTd1ZqRQ?oc=5",
+    "source": "Braga TV",
+    "ts": 1795965512
    }
   ],
   "esposende": [
+   {
+    "title": "Rotary Club de Esposende reforça compromisso com a comunidade na visita do Governador do Distrito 1970 - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4dEJTcXBBajVvd1VTOFVEbVdGeHRaRkN6S0dVWkdGekdSdUI4c2lmb0RsLVEwQnlEd3BqU01iRllKTEtjMTN2QUt2OHB3RnZsMDdTdm9QWDdqRnNvN3BQYTRSWDgxbjB4bFlxTTlnRU9Qdw?oc=5",
+    "source": "e24.pt",
+    "ts": 1796002242
+   },
    {
     "title": "Vitória do Marinhas marca jornada de resultados difíceis para as equipas de Esposende - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0pVTlMtYUp3SGE2dzhhRXhoNk1zdmJjTjR2dlBKTlFISkQ4Q1lTMTV6cDBUeE1BXzZMNmVnTHdXSVUxUk5ncjlEbEVrY2JXUDN3amxMY21GUUJ1Y0FLSVR0SzZCYVg5Q0l3bEYxSFl2VEI2MUhtUmRtYV9UeWJ1SDloU0prR1lZZ3J4MXowbVpKODU2emhzOHExb3p5cEc5MGJJZWFUM2o2T0lYaUY1aldGcmE?oc=5",
@@ -1521,60 +1527,54 @@
     "ts": 1795939200
    },
    {
+    "title": "Seis clubes de Esposende distinguidos na certificação de entidades formadoras - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3hOcWduTUpDSDB6NUJRb2VYbUtBXzdnWjBDZmVwSUhMVC1wMDV6QllVSGE1UUtLdlV3OUtiLUNIMHlWUVhkRUV1R2g5VXhKVW9wZDlxZFZsVE15M2pxRHZfWHpUWjFUYTBBdXNiRDFSVndaa3FnRzQway1qdXV5eDRwcGVNWVF3dng2aE9OUnptQ0VsZU1NWGVvUHpiUmgydWpNdW5uVzc2RmRWbXNUQnF3TXliMDlZUkRsY3BwYXhCcTg?oc=5",
+    "source": "SAPO",
+    "ts": 1795860000
+   },
+   {
     "title": "Boletim Unidade Pastoral de Alvelos, Carvalhal, Gueral e Barcelinhos - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkpkRnlIdGY0LVY5ek9EamZ5VjNjTnpMaDVSVU1fbEFSMWE2SUZlLTdnd1Q2RF9sODBqMW1mZmEtSk1HN0xHQmhDWk9ZRXFoeHJBbTJnajEtRkRrcEROMWtJclJKV1lYenM4T0ZfdldhdGhYVXBSNzM0aGZ4a1N1R2F1Q1FMR25jZWJSNS02Mmc0YmpiODVrbE5rSVV4eFk?oc=5",
     "source": "TV Esposende",
     "ts": 1795856676
    },
    {
-    "title": "Boletim Paroquial de Marinhas - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2ZWVJVXlLbjlXbmdOUXdFSVA5Ujk3YlZkcjZWd3pTNE1UajFtNmJpUjQxMWdET3BCZHI2VE9IRkRlSC1jMWx3NWREYmxzODFWVWswdWNFLVd0RjA0LWNleHpKZlB3OUY2Qk0weHg3RQ?oc=5",
-    "source": "TV Esposende",
-    "ts": 1795853479
-   },
-   {
-    "title": "Câmara de Esposende aprova orçamento de 63 milhões com abstenção do PSD - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3k5bFUwSnhzNGtZbm5oa0taMXJyUzVCWk9pSjFlblNILVRRUm9sa3k4TmE1cGtKNkE2UE9EdU9CNzFjaUR3LURDckVQVENHdDRiZjhSQU02bnNRRkVlb3lvSmhRTE00Wm5VTXo4bW9wOS1nR3Vyb0dLXzlteXA0RkgxVGVOQVRxd1pleVk2TDRDWVNhWXg1UTh2eGdkc0VVczd2eUdUZVdnNXZoTnQ5VVpqSl9oQQ?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1795809638
-   },
-   {
-    "title": "Esposende: Município e PIEP visitam La Pods Factory de cabines acústicas",
-    "link": "https://e24.pt/esposende-municipio-e-piep-visitam-la-pods-factory-de-cabines-acusticas/",
-    "source": "E24",
-    "ts": 1795802322
+    "title": "Esposende vai ter orçamento de 63 milhões de euros em 2027 - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2lYcDhpOURSYV9FMnB0cmstWHBuMV9jY3BscTd1aXFmczdBYWUtZU84Tktndzd2VktuNW1ucGlqQUxsWk14S3I4cm5Wbkc5UGN1U0tqbkMzWkpuTU5NcDVqQ0U4N3JIYlpleW4tb05LWEJKbWd0ZlVPYVdwcUo5LXZFcENucHplN3FOTg?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1795851510
    }
   ],
   "mundo": [
+   {
+    "title": "A noite de pesadelo que varreu o Podemos do mapa e deixou a esquerda espanhola em mínimos - Observador",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjRpUlNmQ2lZdFN5czdPR0t5aC1Yb0NjdHlEbmNGQTZDSGwtanlockR1MWJzQ1hrMlA0Vzd1NzJXOUVXb0R3U1JGRXoxNWhQQ01WN1d3SUc3blNwOUNLNXl3Z3dTOW1NSHZBdlk5bXBqdW95UVVaaVpMRTZUdW9QVjlyZlh4dnl4QldUOHA4WTBtVnQtSWlfN2dPbXQyNFpjU1Z6UjdfNTc2MEIxWmhGeFEzclJybmJ6UUpjTXp0SlY?oc=5",
+    "source": "Observador",
+    "ts": 1795996860
+   },
+   {
+    "title": "Por curta margem, Suíça aprova em referendo regras para facilitar exportação de armas - Público",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEdWTHpVZVdILThVS2doLUlBNVpEQkp6allrYktsT0NPMFdjUE01RHROZEJiWk9Va1dHaG1YSExBQVl3QXMzZUtPNWRZTEppSVJsTjRTU2tFSkJpOXEybnhybk1OeElMc0w0Sk1ydXRQV3F6X0lVVDFBYU5sM19LZ3R0VEFMZDRHUWFWYXJ5aDFEMHNENUxHZHQ1TDJMR3E4blU5WnIwbFd3Z2ZyUk8xU2lGdG1aQjI2VnZYM0RDYUlsU3M?oc=5",
+    "source": "Público",
+    "ts": 1795986460
+   },
+   {
+    "title": "Eisenkot e Netanyahu não se entenderam para a formação de governo de unidade em Israel - Público",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZldrWVJEdUxXTzJWdlZxVUx3ZzNCRTJBZUZiT0tiRU5KY3pHOV9JSlVackRCbVNFaTZpemw2VVFxUEZXZUd2NkRhajdvSDBnZ2tNdFNFT0VocVBud1VMMVR1UGtZMFJYS2tYbFFsTm90ekpPdXBBdFRvWDdzR0MzN0k1WXV0Z1E5cXlnUFNGWFdzejVHS1RzRlFLdk1EY3dJSlZhcW1vTkZSTHpQT0JBWDZvNHg1TnlrSkxzZ1F3?oc=5",
+    "source": "Público",
+    "ts": 1795981920
+   },
+   {
+    "title": "Espanha: Partido Popular consegue 32,2% dos votos e pode alcançar maioria absoluta em aliança com o Vox e a UPN - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeWJlYVFSaG9ZMktqVHJwd0E4N0tWSk5wZ2R1aHhXWHJhaXdVSmd4WWtkd1RILVprOUx4Y3dDVmJmV2RlYk5kWWZucUpDdFdGTWlpVjdaZmFXTUxSblV0T2lNWjNUYVcxX3IwY3dsLU9kdlhuY05vUWs2eEw4YzMzMk1WdS13WFNyS1pRSFl3Uk1ETUhxTmM3Z09yN0RZMExvaktrd1ZmeXN4Z2x1YVpIeTZLd2dOcTJiX1U5cEFSc1NpVjRHTXpWUzJRQmZDT29rSS1DaDhfSm5La3RnQTlCeGJFdmJ2VUd2bUNCWTZkMlBwRm9XU2Z6bE9LZFNLZHBLeTNydGFMdi1zZmFuQ2c?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1795980609
+   },
    {
     "title": "Ataque ucraniano atinge centro tecnológico de drones da Rússia - Jornal de Notícias",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZEU2NlNyd2JKeVBGcTdVa3h3cEsySzV5aDFzME5XN0huNHptYVl5OTZHeVBiVjM5a2lJWThTcmFFdmNWT2VoOW1fc2hvX3daMXlYMUJFaEpBYjFfRDl0WFd1S1dJTkRKc2hyN3RVaXBNQTBVTWRsRXJTVUU3QTl3emZpSXhmS0hFTEU4dVpwOUHSAYQBQVVfeXFMTTk1ZEJkQTktUXFDamx5U1hZeDR3ME53U05FV0hwNjNGRmNmNHdvT2tZUFEtRW90YTVKbXd5VDdWZ3VONTNmUVFCWm1lblJFdnJ6NXZmMnE2WmhWM1FpWGVYWnN2eWI2YnRIZm9SLU12aVA5X0VLdU5ualFSTXUzdEs0N3R2?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1795979280
-   },
-   {
-    "title": "Milhares marcham em Lisboa em solidariedade com povo palestiniano - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2pNbXBiV2lsemtuajV5ekFzY214LXF4ejQ4eGJuTEUwRVE5bENxRC01ZXBpU2pXS3VnMWt5aTlKa0FsNXRrY0laa1ZvYjBZVHZHR19rSUJlM2h2dTl6eENGT1RsRW1pdnRMTDgtX2NxbXBJS3daRDZlUkc1UGZ5X0s5ZWRQX2FCeTUzRDhvaVhhTDh2WklFb3RXVnUwaEZWNlZNWHJfNDdHWmRoN2JibTZSOExtdw?oc=5",
-    "source": "Expresso",
-    "ts": 1795978142
-   },
-   {
-    "title": "Starlink usado pelo Irão para atacar EUA - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUtmTTVfaFF3S1pfR25CQ1hubFN3TmhZV2RZaHJ0dURUSkhUUUxJN0FYME8takoyR0I5eElWaWFDbl9tWU83cXY4NjlFWE9QWTBVOGljajlOZk95US1ROGtndk9hTXFCT3ZNcGJZZVRsUlBfT3VTMUktbXV1bjgxd0NkN3IxSnNhTEYtb19aejJ4UQ?oc=5",
-    "source": "SAPO",
-    "ts": 1795977660
-   },
-   {
-    "title": "ONU: corrida para suceder a Guterres chega à décima votação e iguala recorde de 1996 - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM2tySXhCbm9MZ1VrNGZOemNFMFVreHRsSS12SzlBVzFGdTZ4Z1RfZVZaVENKVnFDazR3T3h2bU5CWnlJQldUSlpNczFfa01SMERaU01haDRUMkRPSXpsUkRmcW5DUFdNcnF5enJiSm5SZmR3ZUE5aFluZHdtenlaRjlzMmR2OTlYellWbW5yYVNfTnF2U2lzODFZTVlmMHZtdWdoRmFsWXhBUER0cGRxT1Q0ckd4Ui01V1BybWEtSUVYNFh1TmdJUlhWOA?oc=5",
-    "source": "SAPO",
-    "ts": 1795974420
-   },
-   {
-    "title": "Partido Popular ganha as eleições em Espanha e pode formar um Governo com o Vox - Público",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWjlkNFJ2djlaZ2lVSXBfQlZvWERERzJyazVZVm90cDZxWnRESzJRN0RkU3Vja19MQ2kxVW5ENXRseF9pMWpFYlExR2g1RndkRU9wSUZHT0ZEcEpwQU00Nm50QkJZODFUVmZDYVgtX1g0ZzFxX0E2cUVibVpXOFRsdTFxbW5xekZSbERtOXJFRC1CcDdRVFZOQTBZb2NqRldfQU1QaHZhSjhKUjVpRU5GV0JUSQ?oc=5",
-    "source": "Público",
-    "ts": 1795973475
    }
   ]
  }
