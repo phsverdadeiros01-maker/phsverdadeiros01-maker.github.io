@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-01T00:00:14Z",
+ "atualizado_em": "2026-12-01T08:00:14Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-01T00:00:15Z",
+  "atualizado_em": "2026-12-01T08:00:15Z",
   "dias": [
    {
     "data": "2026-12-01",
@@ -1471,22 +1471,22 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Câmara de Barcelos com orçamento de 179,71 ME para o ano de 2027 - Correio do Minho",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLXBraHItSDRkTzU0QWJLSEs3dXJqYzltZXdId0pHUjBjRk5YMnJQZWhveXRKUmRiZjBwQjRzY1RkOEZKRmxwNVpWM1NvQ1d4RGg4eTNIU0NyWmFDZVAydGpQVTBfR00xckU5dURKZW8zbC1iTzY0OFR3by1Ua0RrNzNmWjJCWGdfQ0VuRXRuQ3MtSW1IdWZKaGJ6V0tKYU02Y0lDZHRRN3YtSHlqZmVn?oc=5",
+    "source": "Correio do Minho",
+    "ts": 1796105053
+   },
+   {
     "title": "Quase três anos para fechar circular urbana de Barcelos - Jornal de Notícias",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUVvRThzUkE5dm9EejhrVDJ3SHVzOEROS3JVRWFsM2R2WDc1UzJWbmRDT0QtMDVaMVVvVkpYMzlaOEg0bkpucXlHLU9tOHJhQTI5TGJ6R1g5TVpKT2RXbTRZVjdIR2dMc0RGeWdTcUFaXzlQZlY1dmgyYjRUc2N4N21va0M4NEIzVmttWElKYlZHS3pZRWFlblZB?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1796080260
    },
    {
-    "title": "Oftalmologia da ULSBE (Unidade Local de Saúde de Barcelos/Esposende )estreia cirurgia especializada à córnea - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZmM1a1hfYVZBbU1xbXppbWRlVzNZSjNkZkU1QzhQWE9pS2FSWlVqSkNiOW83Y0k0OFliQnhTN2NKcy1XdXVRcWE2REVmMzhkMWtleDgzZWNuRTdFbHdUZ0RVUXJsaDBTV2JkbG1RN0tqLTZHQUhoendxSTVrbWVSUW9Ic3poRE5VXzlQTVdtT2ZuS3ktd3ZCdERlbmZxek1EeGVGbXU5Z3A4c3JZZFZKUVBUZnN6QWMySmJZYkJWRTNld28xcGhGQVo0UTlObFk5Sy11RUltM0VkRHZ2VEVyVS1CbVJoNXQtT2c?oc=5",
-    "source": "SAPO",
-    "ts": 1796069100
-   },
-   {
-    "title": "Barcelos: Câmara aprova orçamento de 179,71 milhões de euros para 2027 - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjA3M1AyaXBqN0dVdU1oRWFka09UOS0xU1k4VXFZQWJuNXBkNkhVUEN0NDZ1RzFhb2ExWjB4Z3Bpc0F2Z084WkNmTFhnaDNOaGt4TURER0d6VmRnLTlRNkNYTC04cEVzcFN4U1RaOWMxczVMQ3BnaER0eElITEVGRXJaRms0dXhmMVFVeg?oc=5",
-    "source": "e24.pt",
-    "ts": 1796062014
+    "title": "Hospital de Barcelos cria nova valência de oftalmologia e estreia cirurgia especializada à córnea - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZnA5clNmUTdrZ1FwTnltNklOTEdmNWZNcFNUOUtQLWY5OGJsbEswVVRUa1E4TGJpUjk2a241U0VqS2huUlM5dzJSaWdHbzU0czlUZXJyRE1fTlJTUFh1NE4xQ3FlVzlRam9DUU9Xc3dMN1ZPaENhQUdCdTNYejJBOXNhOVZodFFDZGVzYWYxck1MWkxhWG9WNWpPZDdZcFgzV2I3bURqMElEcmRqdEViSVktbm42MjA?oc=5",
+    "source": "O MINHO",
+    "ts": 1796056200
    },
    {
     "title": "De crista erguido para a Europa: Luís Pinto faz Barcelos sonhar - A Bola",
@@ -1495,30 +1495,24 @@
     "ts": 1796055720
    },
    {
+    "title": "Barcelos inaugura três bibliotecas escolares e homenageia personalidades da cultura - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRzRlV05JcHlCYk9KcFB3ZTJNYURzRkpUczV6YVU2ZmFEOHdNRlVraHZFUHFmbWRMcV9yNk91cGI4Z3lTVFdLbUJzdFNkb0kxRHBEQlJRQTMtMzk1OGp2VDBucTFaWjBKd0hIUWo2c0Y0MTZrLUhaU1h1bmZ5SGx0V0Z6WWJpQXIwVkszNk9SbldWbHl5YTQ4eEJIWDNzYkxuYmlMay1Nc0dqb0RpR2V6bzJfWERtc0VOQlVvTDRzMWdrbFppZEZocWFVMA?oc=5",
+    "source": "SAPO",
+    "ts": 1796050020
+   },
+   {
     "title": "Barcelos vai ter um \"Parque Encantado\" neste Natal - O MINHO",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sV0M5SDZPTURUWUc1UFVhSnBXejhaRk1VeFdkS2tpMjFJQUNDVnZRcmwwQ29zNk1PLU53WEEzangwV3llYnhlMWFRZ1JGNnRXcm9NR1ZpQjV5R2MycC1HMi1hcllBZnZzR2YydEtLRzc2MTlEaVE?oc=5",
     "source": "O MINHO",
     "ts": 1796048580
-   },
-   {
-    "title": "Barcelos promove atividades para crianças e jovens durante as férias de Natal - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcmQyT3VpRzFrUUF4UVBPQzloUEVPRTFrU2syLXZCVTE2eURvbC1UdENsTWt6bkEzcU9jcWxnRUlEUEJCWjBqSHZ5WVQ1Q3lvSTI5emFWMHFWekR0bzMtRG95RjhWb2R1VUFHYzZ1Wjhaa1RPUmRlLXFpVVRYOWpZbk9zWnFFU0NtRUpuZEpfSEJFeFFyRmo3MFFsQlo?oc=5",
-    "source": "O MINHO",
-    "ts": 1796045280
    }
   ],
   "esposende": [
    {
-    "title": "Esposende: Cabo elétrico rebenta e incêndio atinge habitação em Marinhas",
-    "link": "https://e24.pt/esposende-incendio-cabo-marinhas/",
-    "source": "E24",
-    "ts": 1796079879
-   },
-   {
-    "title": "Não deixe que o frio queime as suas poupanças: GNR alerta para burlas na compra online de pellets para aquecimento - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMDNrOEpZZE5BbERvNmo4YW1BVGlvdUdIaVBIYWl6LVVEYzRDUXJEZGFIN0NRY0Z2OElSd3pxdE55ZjBnclctdW5fSDJ5ZlBTdVp1TmxzRWlNc0xnaUhOVjV3Q0phdGFtWWFmZm1xZ3NpT0F6ZGs2bHdrdGV1VDgwbEQ3X3hwMlpWRjdSQ2ppeGNZcXZ1bDdPZWFNNjhyUWh6ZUljNEVIRUdDSHZpUGpkbVA2Ml9BTWdyLWtrdkNfeHhKMURqdTItaEdienRYOHdUTTZOQmtVLXZ6Zw?oc=5",
-    "source": "TV Esposende",
-    "ts": 1796077845
+    "title": "Esposende: Cabo elétrico rebenta e incêndio atinge habitação em Marinhas - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45ckowZVlhMUZNeU9UX0NTeDZzR01aMi0tTC1kVTlGT2ZpMTRkRVBkT0dUbGtyR3FjbHhSWlU0dUQ4bGRDaXpwZzhlclJOVjg1OUI1Y3d1RWhpRy1q?oc=5",
+    "source": "e24.pt",
+    "ts": 1796080334
    },
    {
     "title": "Esposende assinala Dia Internacional da Cidade Educadora com atividades que envolveram 218 crianças - TV Esposende",
@@ -1531,26 +1525,38 @@
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkx6UGpzdmhpRGJWR1FCZW51SkFGbkFVc1JfUjVndDdWby1vVkJCR2E5bThQV2pKeXlVYlptZXBpYXhuMWVFTDJtMnBoX1FLV2RnajVqcHpzX2NOVWNhMlVvUGxmUTJRUFd3ZENYM0MyUlFpNDNveWtkMV9lekxDUUdIME1aNl9CNzJaVHZmUjFtTG1pWUtuNERjNmVOcTNRVGdJOTR0NWR1c1E4WEdmNjVkbUI3RlRNOXVMREpMXzVOeWhkcy04Zm1IVXp2REpm?oc=5",
     "source": "SAPO",
     "ts": 1796068200
+   },
+   {
+    "title": "Esposende aprova orçamento de 63 milhões de euros para 2027 - maissemanario",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0dLbzVHUWsxTEk1MV8zV3E0RmRZYUpQdnVQSGJ2aFlYQWVGWWJnS0VUWk1HNFBqV3hveGc3eHowX3ZxSEpxVXVGRkotck56UllEUGtSNnNvbUZEdVFmbC1rMnJpSUVURVFxYnVnMDg2dXotTEhJWGpfZno3eEFRdGY5WndHaXdEUEZlZnUyamoyYzY0R0VFS2pPYw?oc=5",
+    "source": "maissemanario",
+    "ts": 1796055457
+   },
+   {
+    "title": "Esposende: Festa «Natal à Beira Mar» anima a cidade a 19 de dezembro - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWM0RFNXQUdhR2pvTGhXNmxIcjNWLTNMb2E0bmhWd1NCcVlOZW9KcG9FaHVSZjFYdUpIUmZTOTF1eW1kMm5QSWxqbV8wNXZTX2g1a3JFVlRYeVNYMHVnYndJZDJqWjljNzBPMTdlblJBazVROWxDX2t1ME8yay1BdkV0MzN4QTBj?oc=5",
+    "source": "e24.pt",
+    "ts": 1796050176
    }
   ],
   "mundo": [
    {
-    "title": "O que fazer quando se encontra um pórtico do século XVI escondido na parede da casa? | Património - Público",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa25JbXhFa2VpcnVHb3l6SkFsLXNDdnFaaWZlWldRUE15VllqMFpYdHR4LTVFU093TXBYX1REb0FZWkdTUEZhQzYzdEZSSUZfalNuZmkyQ3VjWkU2X255ZDZnQnNFM01tODRLWGhtZGx2OFZhdUtRNld5NzVBQ3dwNk42bjFMbVhURFJMOFVPVEUyeHFXLVV4WFZ4QU00VC1hbWNCQnJ4dFV6WGhNelplX2l0Tzc?oc=5",
-    "source": "Público",
-    "ts": 1796068800
+    "title": "Irão ameaça provocar crise económica mundial - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFUwS29JTGR4R3ZVUHNtTjJ6U3cwTmZ2S3BqcVRCWmZDUWtzemx6RDlXU2ZxLVZYcFdlUHpGRVJWTE1VNlVwWHhaUExnNDBzY3NiTC1nX0RHMzJMZzR5dU53NXBPdzNqbnB6b1pRazkyaEpyaGhVanA4MzRWTUJUcUF3UFotMEFQMFHSAYQBQVVfeXFMTnNUMC1DVW9Ec2Y5SmJnNUQ5bDVzOWFmQmplenpXNXZfdklkY1VKQnJXdkFkQUx4UUVOQWtCc2JHRmtiVFMyUjBOUDlvOHVxNFU0eEVSN2ZYMGpKdEcwZ2EwdF9JeTAwcWlFYjF0SXc4LXdwTDk4TGh1em5zbWpSR0hhS2Vn?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1796085000
    },
    {
-    "title": "Espanha pode juntar-se a outros cinco países na UE com extrema-direita no Governo - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFc1RlkyYnMzamgxLTNuVi1VNENELW1uWlo0QjZGYlhCeHZKUjF3QkVncUh3dk51bHpmeDJOcEhaWElkREs1UE41WDBSbEFWMjFCSzM4VXBEOGlaTE5lNzJoZ3BIMmlVbmVjSldpRjhOeEVmVzNMTEZkbDNQbXltMHdYS1BSdzBKaUlYWS0yRldWMHhhVURzSTlfTVFiQThFeW1Xa0RteDl3TkpVbHVuMHl3VjZFNXZOVktvMGtR?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796065980
+    "title": "Fronteira terrestre Estónia-Rússia já encerrou. Interrompida uma das últimas ligações à UE - Diário de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeG14SDFRT0RxTXU2TFZTVHAtcWJza3Z5ckM1YzVWekdoZW9JNFBSanBkZWRkejFKblFhLW93eU5WNUZjV1JCWFFxLXZRbzFZWjVCdUI5c1VGbXpTdm1kVkswR2daVzFra0pBWTVFUGY3VldMOGpYeTE1WUdaNnZneUM5TU5lMXltb3RDRkZuMFhfMUFSUVg1QjFCSDF1clBRX2l3TF9uYXFvakZ6RGVPVzQyUQ?oc=5",
+    "source": "Diário de Notícias",
+    "ts": 1796073054
    },
    {
-    "title": "“Traição” dos centristas viabiliza Governo com apoio da direita radical na Suécia - Público",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSk1aV01OcjZVU01kbWUxcWxZY3JBV3VlLW5Bd1dDdkZ5SFdRSFBNMy1pR0VyZjN6WUVJVkF0ZlRHeWdVdXpXMk5kTzRmV25VeHdmYVV2NEprb0ZESXBYMlprRk95dndPa0xXV1c4YmdFZUxXMzlpVm9YN3E5X3ZoaHVNTlhqQ3lwbS1Ycl93YUxDblEzYzRvZFRlSUpINEE1NXBqLUlkQ18wZnpMTkdvNlJYbXVyeWRhZDZENnJn?oc=5",
-    "source": "Público",
-    "ts": 1796060758
+    "title": "Ulf Kristersson perdeu as eleições, mas foi reeleito primeiro-ministro da Suécia - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWnFzWEhvOG5vSzJtQXBPTE1qVXplc29mbng3MDN2WkFxWGgya1FKN0w3U25DUHdRMkhMOWFHdlFSSUJ4c1pSVVBxYWxZaWFXdFQ2Z291VnVCeVU4U3R2dU5hRUVfNjBKdklBbjFUQk9QeENLcWFndUVobF9xQ2d1UG1MOE1YdHZjcXUwWmNQUWo5QlNyZGlZT0hUa0hPTEVXTWFTb3FOZkMxUUdVY05nWkRNVC04LVA2RV9HdEdYN1hzSTFV?oc=5",
+    "source": "Expresso",
+    "ts": 1796056739
    },
    {
     "title": "Eleições em Espanha. Rangel antevê \"alinhamentos mais fáceis\" no plano internacional - RTP",
@@ -1559,10 +1565,10 @@
     "ts": 1796054380
    },
    {
-    "title": "Nicolas Sarkozy condenado a cinco anos de prisão efetiva - Jornal de Negócios",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlRSbXZLUldtSmVQU254OWV5VjM1QnhoeTBkd1NRX3ZpUHh6b21tYXpIZkQ5V0NWYVdKNnNrWFZJVHNRejlUZG5rWk9aU1BpQmc5Rlp5dFZkRE1UWjJ2QUV0Rkg1WHhKWTFleDhRTXFPQ2FkMWZXZ1VQbGN1ODdOTnkwOFg0NG1JWWxTRm5hQ2dzMDFNdHFQaXlhdFhDaUU2Vk5qSlZwOTM0bTJRSTVSYVhhY9IBrgFBVV95cUxPWDJVcUswVGpPS2Q1RVFXVTVKeElsc2I2Yk10RnNQNVpHNTY5TlZPN004QlFtYWVqd0xRbV9RTzB0bHU2bFNKYmRqcHNLWEhvenF5LUdKTldHeFBWZ3JyQk0zWmpPbkdwaFM4OWI5blUxM2dHNWRBWFQ2TXA4R3dxWkVPOE1DdEFWeEFkVmtiZ255TGtCa05jeXFQbm5CdkZld2dkNEJIZGg1bnNfb1E?oc=5",
+    "title": "Menos impostos, um milhão de casas e aposta nas centrais nucleares. O plano de Feijóo para Espanha - Jornal de Negócios",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONjFUT2o4VHhSYmpmWWxWSjVEMC1FekU3ZEFxeVZzVVJnZmZqd0JvUlF1VVBUTHJOOU9MZDdZdklCcG83U2VFdHkwZ0hzQ2xEZHJ2V1ZJM08yMURNX3Z1VGMwM0wzd21QS1lYWGQ0QkdvaF9QQmtSalB0SnRmWVpTVFB4U3d3bUdMdVc2RU1Bc3NDVEZ0RFU4NnVwNEtHYUFzMXhPdGlQTGE5cmg5Q0hmWkpJUTdfTmpFLVVCczlpV2MySm5pZFpIREQ3cGNMZ0xrM05nRGYwNHEwOWh6LUlzam9B?oc=5",
     "source": "Jornal de Negócios",
-    "ts": 1796050011
+    "ts": 1796050800
    }
   ]
  }
