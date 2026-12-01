@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-01T12:00:14Z",
+ "atualizado_em": "2026-12-01T18:00:08Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-01T12:00:15Z",
+  "atualizado_em": "2026-12-01T18:00:09Z",
   "dias": [
    {
     "data": "2026-12-01",
@@ -1632,43 +1632,49 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Câmara de Barcelos com orçamento de 179,71 ME para o ano de 2027 - Correio do Minho",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLXBraHItSDRkTzU0QWJLSEs3dXJqYzltZXdId0pHUjBjRk5YMnJQZWhveXRKUmRiZjBwQjRzY1RkOEZKRmxwNVpWM1NvQ1d4RGg4eTNIU0NyWmFDZVAydGpQVTBfR00xckU5dURKZW8zbC1iTzY0OFR3by1Ua0RrNzNmWjJCWGdfQ0VuRXRuQ3MtSW1IdWZKaGJ6V0tKYU02Y0lDZHRRN3YtSHlqZmVn?oc=5",
-    "source": "Correio do Minho",
-    "ts": 1796105053
+    "title": "Morreu o frei João, dos Capuchinhos de Barcelos",
+    "link": "https://ominho.pt/morreu-o-frei-joao-costa-dos-capuchinhos-de-barcelos/",
+    "source": "O MINHO",
+    "ts": 1796145888
+   },
+   {
+    "title": "Câmara de Barcelos aprova orçamento de 179,71 milhões de euros para 2027 sem agravamento fiscal - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXk2X2I3V3JpaWI1R0lJQ05YSVpBOExiYVNTcFlGd2RGOEM5NjNUODh1eEVvXzRFeHFFNlRYR2t3a09HUi01OU9JQjNYN0hjU3dNY2ZxejZQc3B2SHAxZ3JMUnNCaXJrVzlXellKbkU4U3BoRVNWMDNBWUJ1VmV1M2NHR0hpNEN4WVJOblBlTmVWRlBzRzdyNzZRRUVoNWhRd0doeGdBY0ZDZHZjOW9mblBub3Y?oc=5",
+    "source": "Braga TV",
+    "ts": 1796141535
+   },
+   {
+    "title": "Ex-autarca de Barcelos conhece sentença por ajustes a firma de segurança esta quarta-feira",
+    "link": "https://ominho.pt/ex-autarca-de-barcelos-conhece-sentenca-por-ajustes-a-firma-de-seguranca-esta-quarta-feira/",
+    "source": "O MINHO",
+    "ts": 1796135414
+   },
+   {
+    "title": "Férias de Natal - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvTVBVR0ZUWlM4T2g1d1lWTmRaaldFNS12RDloWVp1SVJBVU9MUWRFQUFIRlFnUEV0ejhKTFlFTzZ2UDF5VV9uU1RsVEJGZXJHejRISVpUaERMUXBHeGV0QkRYVGI?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1796133543
+   },
+   {
+    "title": "Vê BC Barcelos Gil Vicente x CDEFF / CUF em Direto Online | DAZN PT - DAZN",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDRfSWZDYVE1TjJmbVhfdmkzN3pYUkZ4X25MVkV6aWIwUGVLbEduZHVZNjJBSkt6NGFFa3d3US0wbkFGbDdVSWN1RnpGT2NScEs3djVZT2QySjVqRWlsNmw4dEZwY1V5WVc5dnhmQkozd3lWRXRYeHhyY0FGc1FsN0ZCNEo2UjhWRGJRTA?oc=5",
+    "source": "DAZN",
+    "ts": 1796112237
    },
    {
     "title": "Quase três anos para fechar circular urbana de Barcelos - Jornal de Notícias",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUVvRThzUkE5dm9EejhrVDJ3SHVzOEROS3JVRWFsM2R2WDc1UzJWbmRDT0QtMDVaMVVvVkpYMzlaOEg0bkpucXlHLU9tOHJhQTI5TGJ6R1g5TVpKT2RXbTRZVjdIR2dMc0RGeWdTcUFaXzlQZlY1dmgyYjRUc2N4N21va0M4NEIzVmttWElKYlZHS3pZRWFlblZB?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1796080260
-   },
-   {
-    "title": "Hospital de Barcelos cria nova valência de oftalmologia e estreia cirurgia especializada à córnea - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZnA5clNmUTdrZ1FwTnltNklOTEdmNWZNcFNUOUtQLWY5OGJsbEswVVRUa1E4TGJpUjk2a241U0VqS2huUlM5dzJSaWdHbzU0czlUZXJyRE1fTlJTUFh1NE4xQ3FlVzlRam9DUU9Xc3dMN1ZPaENhQUdCdTNYejJBOXNhOVZodFFDZGVzYWYxck1MWkxhWG9WNWpPZDdZcFgzV2I3bURqMElEcmRqdEViSVktbm42MjA?oc=5",
-    "source": "O MINHO",
-    "ts": 1796056200
-   },
-   {
-    "title": "De crista erguido para a Europa: Luís Pinto faz Barcelos sonhar - A Bola",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelA0NzhZeWt2bW83SVNsNG12TDlhcHJScDJMRUY5cTBjVU9BcFZiUnc1YWU2V0xRaFRuWTRIMlJpY0ZGRW9UVzhDZ01Va3A2VjBRYW9BVW1pR283MGFDVS1CdFBEU1kzR25uc2ZfcnVKVWFqcWNmeGh4QlNCOHZNalBHdGFjSFhST0V1dzN3QTA4MUtLLXhhWmpXTFBnQl9rMkRrdlBSRlUxb2ZrZDJCM3V3?oc=5",
-    "source": "A Bola",
-    "ts": 1796055720
-   },
-   {
-    "title": "Barcelos inaugura três bibliotecas escolares e homenageia personalidades da cultura - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRzRlV05JcHlCYk9KcFB3ZTJNYURzRkpUczV6YVU2ZmFEOHdNRlVraHZFUHFmbWRMcV9yNk91cGI4Z3lTVFdLbUJzdFNkb0kxRHBEQlJRQTMtMzk1OGp2VDBucTFaWjBKd0hIUWo2c0Y0MTZrLUhaU1h1bmZ5SGx0V0Z6WWJpQXIwVkszNk9SbldWbHl5YTQ4eEJIWDNzYkxuYmlMay1Nc0dqb0RpR2V6bzJfWERtc0VOQlVvTDRzMWdrbFppZEZocWFVMA?oc=5",
-    "source": "SAPO",
-    "ts": 1796050020
-   },
-   {
-    "title": "Barcelos vai ter um \"Parque Encantado\" neste Natal - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sV0M5SDZPTURUWUc1UFVhSnBXejhaRk1VeFdkS2tpMjFJQUNDVnZRcmwwQ29zNk1PLU53WEEzangwV3llYnhlMWFRZ1JGNnRXcm9NR1ZpQjV5R2MycC1HMi1hcllBZnZzR2YydEtLRzc2MTlEaVE?oc=5",
-    "source": "O MINHO",
-    "ts": 1796048580
    }
   ],
   "esposende": [
+   {
+    "title": "GNR de Esposende regista 93 crimes de violência doméstica. Comandante apela à denúncia: “O silêncio nunca pode ser uma opção”",
+    "link": "https://e24.pt/gnr-esposende-93-crimes-violencia-domestica/",
+    "source": "E24",
+    "ts": 1796146836
+   },
    {
     "title": "Jos Kumps orienta estágio de Saltos de Obstáculos em Esposende - Equisport Online",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZFcxUWgzSW5IdVhTNjhCUm9vTkM5OWtEUXVVbmRRR0ZpQm9oSHNEcDZUaG90c3BWU09MZjZpU2dKVGMxSGw4Y2tOR1JYVEVKNDI3clVXYkhhRldSd1REZ1FVRHU0al9wSGU0bnlHWE50RDVNdmtlV0M0WjhKMmUzYnZfS2d1dU1oLTdZUWw4Y0ZfR21DQkE4LVFSY0Jidw?oc=5",
@@ -1682,6 +1688,12 @@
     "ts": 1796080334
    },
    {
+    "title": "Oftalmologia da ULSBE (Unidade Local de Saúde de Barcelos/Esposende )estreia cirurgia especializada à córnea - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRnRCUXZqY29MSjJ0elR1N2c2MW9BTG92MHVqcGtLaXpYa3c3U1VRbklkeWdnYlRyV1V5Ui12Zlk0TFVFdmFpUFhwYkVxVDRFamhNVlFzVWJLLXpXZ1BFd1lTc2kzMnZvUEV3S3I3OGZoQWtfRXdSVmsxWG1oS1lxMy02b2I3QXFmNGVMQTB0YVBEYW42VjJlRXpfMUZ4dXRsMUE4ZXd3SzBOM2pVbVd4MmhIVk5FTlEyRVlqWkZmR3hfcE96N1pCZWNMLTVLWHl5?oc=5",
+    "source": "TV Esposende",
+    "ts": 1796073013
+   },
+   {
     "title": "Esposende assinala Dia Internacional da Cidade Educadora com atividades que envolveram 218 crianças - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc3dFckFWTEc4TUVZQzVWNjk1V0tSVXA3c0pFS3JxT3ZTN3pPVUlPcTNlbHQ2WnZVdVdieTB5Rm9nSkRpdU9SVWR2alVDMHc2WHVlRnh4WWJCWDFheW5YZTFzY1dIYXphQmVRVUtTb3FwZ2dpU0xWV0h5XzRUWkNrRjJXVXE2VXE3SV9qM2hhbWxTSDY5SEVIY3ZyOGhmSVlqcHBVU054VTViYUVXZHJFSks0ei1JbHlZdlhlNlNsanJUWTBtaEZN?oc=5",
     "source": "TV Esposende",
@@ -1692,15 +1704,27 @@
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkx6UGpzdmhpRGJWR1FCZW51SkFGbkFVc1JfUjVndDdWby1vVkJCR2E5bThQV2pKeXlVYlptZXBpYXhuMWVFTDJtMnBoX1FLV2RnajVqcHpzX2NOVWNhMlVvUGxmUTJRUFd3ZENYM0MyUlFpNDNveWtkMV9lekxDUUdIME1aNl9CNzJaVHZmUjFtTG1pWUtuNERjNmVOcTNRVGdJOTR0NWR1c1E4WEdmNjVkbUI3RlRNOXVMREpMXzVOeWhkcy04Zm1IVXp2REpm?oc=5",
     "source": "SAPO",
     "ts": 1796068200
-   },
-   {
-    "title": "Esposende aprova orçamento de 63 milhões de euros para 2027 - maissemanario",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0dLbzVHUWsxTEk1MV8zV3E0RmRZYUpQdnVQSGJ2aFlYQWVGWWJnS0VUWk1HNFBqV3hveGc3eHowX3ZxSEpxVXVGRkotck56UllEUGtSNnNvbUZEdVFmbC1rMnJpSUVURVFxYnVnMDg2dXotTEhJWGpfZno3eEFRdGY5WndHaXdEUEZlZnUyamoyYzY0R0VFS2pPYw?oc=5",
-    "source": "maissemanario",
-    "ts": 1796055457
    }
   ],
   "mundo": [
+   {
+    "title": "Ataque com mísseis russos a Kiev em plena luz do dia faz vários mortos - RTP",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUjhmZG9Vakx0SU1ia2FEVEdJdlhqTjdpdE5pazN5X3lHdTFjMHBwWHFlQms3RFhwTVpHazBuUHV2OEhfNHBYWVBtdUFxTktoV3dKNXR1aE45MEtULVZnZ3M4ckVOZXc0VEJjMlhGWDA1VklyeWJWeU1hd0llTW9NaGFIa1FscVprTTJtY0V2VzRWWVFpbHM3ME9kUWk1dEl0Zm9OR3BjZ1lWVmVxQ1FnNUVpUQ?oc=5",
+    "source": "RTP",
+    "ts": 1796139334
+   },
+   {
+    "title": "Noruega prepara quotas para subir número de homens em cursos onde quase só há mulheres - Observador",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1BIdUk5M2R4bTdvVVFHNkViXzdPZVlBVlA0aDduR2QybUVrNElUSTdjeURQcmZSWHFTZ2lQMWpmR0taamxURmVZcUJWM1VoaDNpazhCXzFTQkNZYUJTN1UyeHppMWJMMjdGYmxVMUM4Z3NPWW5WalhsbkpBYVVVMFRGaVhPb0VkeGxETkc3dS1aa2lSV3p0VDN5eFRjVGxkR2NRMnZGeWxTVFF1YmttQ2EzdVhLUzZ6M2hGZQ?oc=5",
+    "source": "Observador",
+    "ts": 1796119620
+   },
+   {
+    "title": "A Estónia encerra a partir desta terça-feira todas fronteiras com a Rússia - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkFrWkFPeFRPVjZPX1RhWWN6UE9xUE9kN0NGSHV6M1VuWFZ1S3A3Rl9tX05xSTRVOXE2bER4NlFxd1h0ak95SkNYak9DMTJ2UnhCMUlKUDdnRE8wRUQ3ZlZiYXQybEJhWHlNSjYxUzFEVFZFdlVZVmRfa1dHWTloV2dBUDB3dEp4SnFLY1FsYi05bWxzQVo1SEtiN2dPVXBwTGhPdzFYUnNsYzF1QV9uNTU3MWJ0OE1QVnNnQXl6WG9QTkotbl9J?oc=5",
+    "source": "Expresso",
+    "ts": 1796116311
+   },
    {
     "title": "Pedro Sánchez: ascensão e queda do último grande bastião da esquerda europeia - Euronews.com",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE1FcXQ0dnRmSGE5M1NncEtaaFV3S2dVOUM1Y19iRkZWNjhfNU5UczRXeWszdGRZcjlFeGozNWNKVlBpcUZkeHdyYm5WRGZCUWJOU25RRGhZNl82U21FcDMzWFJVYmJkdlhickI5STMzemY5T2dIMjZ4cHljdmQyc080YjRma1ZsNWpwQ0htYTNwSTJoaHpIZFByWGZRcm4zUEFLNjd6cTNwNG4wNFd2Nw?oc=5",
@@ -1712,24 +1736,6 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdnBDYmNONUtYaUxwUEw4NGRjYmt1UDNTZjJmbE1oMmtsdkZWQmtZUW96eEVQaF9RT3lKbmhYWFFlLU1SSGRzRl9PUTQ3R01jR3ZYTEk4Q0xIbU9aSWZEVGtNdmxSTkVHZ1FlXzZVVS1RM1liZHc0bDJCQXFFOUFEb3NyNGJIaUdTWFd1bHJUTXZaQTVZRlM2TUlpbmRncS1iSXEybXhRc3NXaEhtLWlNcFB2TGxEdUkyUnN3LWFB?oc=5",
     "source": "Público",
     "ts": 1796080857
-   },
-   {
-    "title": "Famílias divididas entre Rússia e Estónia. Fronteira terrestre fecha esta terça-feira - RTP",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdURmMDN6dEdQeWRBaFpsdFVFQ1dCcjdWNmtOd0h0UmU2VkRsR2RwNG5uVUdiNUtiOUs0bFBFajJYUVpBTkZhcndCYjVhcDN3YmpJaFp2TGk3dzNJM0RQdlJ4UHJKNWxCaGtHYkMtLXRlX0hPNWlnUzBEY2x5QUdrSU9sN1VLNGVTRE55ZjJUNlZYMUltY094VWxtMnM1NHpKN3pjZ0FscFpEYkpSV1l6Y2FxYTN2Uko2M082SlZOYlhZU3dXSmc?oc=5",
-    "source": "RTP",
-    "ts": 1796076751
-   },
-   {
-    "title": "Arrancou o julgamento de Rodrigo Duterte: ex-Presidente filipino é acusado de “campanha criminosa para matar o seu próprio povo” - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSjFEMmxfMlhpcmZSRXpTaHVHMjl6dXRLYXBZcjQ4M1Y4bHVjSndlbXc1V3RoLUdLMGJuRGZjYzR3UGh6eHZTeXpMR3R5WFBndjQyS3hzWF9RZU1lTjd3VFhzdG9KYVJTMk5jdjNqaEJXeThERFhwaXNxWE5GM2F3MWdVY1pFdkp6TFhCb3Z6MnhaQjBvampzSkJieENCbk8yTkZ4S3NpQ0kzZk53UGpEaWh6YVZFRXpXZ1p6eVU5em5ueDAzTC1qVDNzVnN6X29zcXdJMjY4OU9pY3hUVTVzeWhWeVA4QTFwQkg5TG9LMERzQ0lHV1p5cjBGbzY3eWc?oc=5",
-    "source": "Expresso",
-    "ts": 1796063341
-   },
-   {
-    "title": "“Traição” dos centristas viabiliza Governo com apoio da direita radical na Suécia - Público",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSk1aV01OcjZVU01kbWUxcWxZY3JBV3VlLW5Bd1dDdkZ5SFdRSFBNMy1pR0VyZjN6WUVJVkF0ZlRHeWdVdXpXMk5kTzRmV25VeHdmYVV2NEprb0ZESXBYMlprRk95dndPa0xXV1c4YmdFZUxXMzlpVm9YN3E5X3ZoaHVNTlhqQ3lwbS1Ycl93YUxDblEzYzRvZFRlSUpINEE1NXBqLUlkQ18wZnpMTkdvNlJYbXVyeWRhZDZENnJn?oc=5",
-    "source": "Público",
-    "ts": 1796060758
    }
   ]
  }
