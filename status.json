@@ -1,6 +1,6 @@
 {
  "host": "pi",
- "atualizado_em": "2026-12-02T08:00:15Z",
+ "atualizado_em": "2026-12-02T12:00:17Z",
  "resumo": {
   "total": 7,
   "ok": 5,
@@ -44,14 +44,14 @@
   }
  ],
  "metricas": {
-  "temp_c": 48.9,
+  "temp_c": 49.4,
   "load": [
-   0.41,
-   0.18,
-   0.1
+   0.2,
+   0.09,
+   0.09
   ],
-  "ram_pct": 58.2,
+  "ram_pct": 65.4,
   "disk_pct": 26
  },
- "ultimo_push": "2026-12-02T00:00"
+ "ultimo_push": "2026-12-02T08:00"
 }
