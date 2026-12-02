@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-02T00:00:08Z",
+ "atualizado_em": "2026-12-02T08:00:08Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-02T00:00:09Z",
+  "atualizado_em": "2026-12-02T08:00:09Z",
   "dias": [
    {
     "data": "2026-12-02",
@@ -1471,6 +1471,18 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "PS de Barcelos exige solução urgente para crise política na Junta de Freguesia de Manhente - | Radio Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNkhzam10V2ppalY4aldYVDlIcm40Tk9hemlrdmRZNlhXV3A2eDVjRTFDSFp4MFcyZko4QVpScUtFQVpvSmxwZEtZUGNfcWZ6M3VhaTItbWZfQlgtYlpvNi1aOG1NZjBlcGkwNVM5dFhNY0puMEk4eGJQRG8yMDl4VnlMel9LMmNIaTJZcnJKZ3pFUlhEb0lFZU5ULVZITmZDRjY2RVR1X0p1Qm5IbGNvd3NLVzd1ZUU?oc=5",
+    "source": "| Radio Barcelos",
+    "ts": 1796197981
+   },
+   {
+    "title": "Barcelos prepara 2027 com orçamento de quase 180 milhões, estreia da taxa turística e novo Centro de Saúde - | Radio Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1BwckNMbFQ1ckNHbXlLdkFSSEFYOUNSSm91Mm10OWp3RVVqNTVSSmV0SWcxbmtCZWRFa0toUkRsVnZvakYxaHNBWHV2bVh4aG5mcGR5U2t1ZXl5aXlGekJtQzNzak53UXRFX2NXOFFwVFNuT01MdmFGaURIOEx5S0hnYUhiVWhQNlpGbUhEZnVIZ0RGTjN0Q0sxa1BMUEc1S1Q3VE5WYnlqSWxSb3Y0S2NveHJCV2I5Q3UtMUd6WlVmT0ZXbTNLcTZqQQ?oc=5",
+    "source": "| Radio Barcelos",
+    "ts": 1796197694
+   },
+   {
     "title": "Festival de teatro amador em Barcelos junta companhias de Braga e da Galiza - O MINHO",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWRvUlZsc01SZGV5YTU2aVBqeDgyMHB4RFNGamdRd01vTG16OHJEUGVqUEoyN1F5LVBtbHBQUXBXQ0lmZDQwOFQwd3B5Wml3OVFjZElNaGVxcGRYQV91ZlNxaDRfQmxtRl8wWHdWQ2lHVlhPczdjcTBoYjM5Q1ZxbmVEaVNNaXdBMl9kWDdibC1obXk2N3oyTW1B?oc=5",
     "source": "O MINHO",
@@ -1483,12 +1495,6 @@
     "ts": 1796142240
    },
    {
-    "title": "Câmara de Barcelos aprova orçamento de 179,71 milhões de euros para 2027 sem agravamento fiscal - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXk2X2I3V3JpaWI1R0lJQ05YSVpBOExiYVNTcFlGd2RGOEM5NjNUODh1eEVvXzRFeHFFNlRYR2t3a09HUi01OU9JQjNYN0hjU3dNY2ZxejZQc3B2SHAxZ3JMUnNCaXJrVzlXellKbkU4U3BoRVNWMDNBWUJ1VmV1M2NHR0hpNEN4WVJOblBlTmVWRlBzRzdyNzZRRUVoNWhRd0doeGdBY0ZDZHZjOW9mblBub3Y?oc=5",
-    "source": "Braga TV",
-    "ts": 1796141535
-   },
-   {
     "title": "Férias de Natal - Agenda Barcelos",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvTVBVR0ZUWlM4T2g1d1lWTmRaaldFNS12RDloWVp1SVJBVU9MUWRFQUFIRlFnUEV0ejhKTFlFTzZ2UDF5VV9uU1RsVEJGZXJHejRISVpUaERMUXBHeGV0QkRYVGI?oc=5",
     "source": "Agenda Barcelos",
@@ -1499,12 +1505,6 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONE0yS1VJZG1jYk1uNnE2elQ2V0lEZEZpa1hneHBCeXVQY24xV3ZhQ0VTSDd5clNiTHpRcW1XZF9keE1Ia3hfTkZicjhhOGJZMWR2RGRSRFJOODJweWhMWW1ueTJTeWplRzc0XzJYVUJsQWM3Y2NvSHo4V0JvV01XelpPcm9POTVtVWlyNmtaZldKZGNQcnZIdlNvZ2V4UWkxM19pUkJjaG55ekRmeWc?oc=5",
     "source": "O MINHO",
     "ts": 1796131800
-   },
-   {
-    "title": "Quase três anos para fechar circular urbana de Barcelos - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUVvRThzUkE5dm9EejhrVDJ3SHVzOEROS3JVRWFsM2R2WDc1UzJWbmRDT0QtMDVaMVVvVkpYMzlaOEg0bkpucXlHLU9tOHJhQTI5TGJ6R1g5TVpKT2RXbTRZVjdIR2dMc0RGeWdTcUFaXzlQZlY1dmgyYjRUc2N4N21va0M4NEIzVmttWElKYlZHS3pZRWFlblZB?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796080260
    }
   ],
   "esposende": [
@@ -1547,16 +1547,22 @@
   ],
   "mundo": [
    {
+    "title": "Morreu o multimilionário Warren Buffett, antigo presidente da Berkshire Hathaway. Tinha 96 anos - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVnJ5bXJ4RFFGbEQ4aEl6c0xhRGRISVhWS08xeEVzVWw2aHNOeFlBb2d2VlJrTEJUTnc3NTNGOUdGaWRYVmZZN3ZOaGhobVU1bi1JUlJ1MThXeGhNbmxNQ3NVVUtjaENjVF9VRlFLNnVIckpnVFVrSUFTbzQwNmg3b2g4S2xybDRzNFV6RFpHWWNrdllMWXhwLWFicGFLVURMY3NvZ2VGYUk2N0NGR29Xcm9TcE5wamZqQzhmcnV6Q1RveTQ0ZVkwdHlIX2ZGbWZ0S1FVdVNDczBZdWY0YkdsQmhrZ1pveG5tMWNvREpGRTgtNlpuZFJNZTYwUWJ0LXJfVHV3?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1796167575
+   },
+   {
     "title": "Onde a NATO encontra a Rússia já não passam pessoas: há arame farpado e silêncio - Público",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQVB2TG4wUnRPc0U4Tm1KUGhXbjdrM3RhX2k2SUJXbFUyT0w0YU1kMEFucDg3QnJwS2FwM01YUnBKa09PbTEzV2ZiczgtX0VYcGlhd1g3amluYmVYQnNzMHd3clJjaF9wd1Npc1JGSklPeEZUcGFkbWhvZEZlQTYzZFc5Znlya2lCcF9kbWRneFM5U1diRXZ2WUEwbmVObC1UUEl4RmNYZFQtRlV5NXdFT3RDaWdRdWoyOEFQZVNrYUlHOWlTRUVyd2o4cUQ?oc=5",
     "source": "Público",
     "ts": 1796155276
    },
    {
-    "title": "Schumer derrota rival apoiado pelos progressistas e será líder da maioria democrata do próximo Senado - Diário de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWQzclIwUmhZQm1hSUFBYUlUNk1nUC1MTE5QWWRITE1XZURyeTJKdDlUUXdvSk5tbW0tR2k1RUVYZUxqa0FDOWZNY0pRbHdUeTBDMmpMQVRINUdidzMybGJfTjNVWHNUNWp0VU5aVWJOSXpoam9rVlpYcmQwLWpZZGluRWVtVkQ4WGFNUl9SVDByUk44VGU2YUh5Y25qOThJRjE0Y1duZVc0eHgzanN6aHZuenNEekIyT1VSYXlNUGlNMkp3cnNGbTNn?oc=5",
-    "source": "Diário de Notícias",
-    "ts": 1796150607
+    "title": "Ucrânia: ataque russo a Kiev danifica residência do embaixador britânico - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVzJ1Z2VrQUhGMlo5VnY2aGR4Ykh4dTQtTV9heTIxRVhoOHllS1dER0E2ZFNRVkZzTUI4QXoxQnVocGMzRHpVR2ZENFJnUlpGel81Y0RLc2x5TnlNME1JMHlhTjFJTV8xQjkzQnZGN3VHbDBfVEkwZVNlMlo5Q3J3N01MTVRTS1R1a19UZ09sMkFvVlRQODcxaC1wclk5ZXdxS0FleXFUOFE1dw?oc=5",
+    "source": "Euronews.com",
+    "ts": 1796154391
    },
    {
     "title": "Carol Thatcher leiloa objetos da mãe. Pedaço de muro de Berlim custa 720 euros, mas também há joias e vestidos usados pela dama de ferro - Expresso",
@@ -1565,16 +1571,10 @@
     "ts": 1796147077
    },
    {
-    "title": "Morreu o ator Michael Caine - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OTFR1azdocUlLV0ZYMjZNNV9iYl9zajRKZUx1bnUzTjFJNURkTFBXeTRJbmE5M2FEdUtEU3hVMDd1RjlBdktnWWMybGlEZGlVM1JXZHpzLXpYTDdBMFVjbllwV0lzcjJzcFpZMGF1RWw4SjNZdl80NtIBakFVX3lxTE9LMWJZRllyd1dqT2hNV0Fjc0c3NG5ublAtOU9XQ3d5ZGY3Q1ZHdDNlMGRVUGtXeUlTNkp5NDNoNDd3TGxUblQ4NzRjelRQcVgzRHFwUzhyVnd3S3pVa21zVkZoTmxUX1NwaVE?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796145720
-   },
-   {
-    "title": "Paulo Rangel culpa Rússia por ataques híbridos contra países europeus - RTP",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX1g1TnMzOHBhaU42ZzB0MHVhUWZHOVliMGMxcVQydGFha3RGcnQ5Wk5WZi1Yb0pIQlAzeXdCVzdndDRvRUI4SW5mWGozY01UVmV6MFZfaG83YW5GOEU2clVuME05NG85ZDdPU2IyU3JCOGJHZTE3UUNRWWJQSnNkdEpCXzMxTWdHclk4MmlVa2k4REtuZkJCRHZneGVYN2plZjI0V2pxUTBpWWVLTHVWeW1n?oc=5",
-    "source": "RTP",
-    "ts": 1796141764
+    "title": "Xi abre as portas a Kim e promete uma amizade capaz de resistir à mudança dos tempos - Público",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDg2N1JsdWJKNDFoRU9DSm1nTVhzWVZETjVPcW1qb1BDQV80dXJGQ2dGQTktWHlGZ1FjWW80aUpSRElHWGJsT3JuOUdxQjZvWE9NS0Z6UjZpR1FIbE1YOWtBaXhMQ25rVjRTaDhWRFAyeUVEWU5SLXYtWHUzMUpCNUYtb2pFUXNEbFpzQUd5VzZIMlV3NFdCYW16VkxiVkcxVnJJVHhjdFNXU2RVT2YzX2NIUTUzQ3VaUkJ4Tw?oc=5",
+    "source": "Público",
+    "ts": 1796140706
    }
   ]
  }
