@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-03T00:00:08Z",
+ "atualizado_em": "2026-12-03T08:00:08Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-03T00:00:09Z",
+  "atualizado_em": "2026-12-03T08:00:08Z",
   "dias": [
    {
     "data": "2026-12-03",
@@ -1471,6 +1471,12 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Hóquei: Benfica vence em Paços de Ferreira, Barcelos segue líder - TVI",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVpNd182c3ZvMkwtcUEyVUhLSHZPZnRKYjlkUmwyNHd6MDV5ZFVxMzNQSENQdmlzeWY4SlU0VkhtYkxDUGJ3U3NEd3lBWnZJaXhmaElad2JrcUtUelVZR1g3cHc1a2hYM1NfX21pRXBPb0trQU94QnJGNUozWUtLdlNRSmlpRUhCTjZaQWxQdnVmcnp5b3E4R1ZTMmItaHF2N0ZDUDdvX2Q4ZEVFUnZ3ckd5Z3Q?oc=5",
+    "source": "TVI",
+    "ts": 1796254101
+   },
+   {
     "title": "Grupo privado de lares de idosos reforça camas em Barcelos e Amares já em janeiro e espera faturar 45 milhões",
     "link": "https://ominho.pt/grupo-privado-de-lares-de-idosos-reforca-camas-em-barcelos-e-amares-ja-em-2027-e-espera-faturar-45-milhoes/",
     "source": "O MINHO",
@@ -1499,12 +1505,6 @@
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEVJVHo0V3BHZ2JRcmRxSkRwaGRSWFFla3hMQTFOZWRSMDZWVUJEQU1MWnZoQWo2dXdiRS1JWEFoRmVFemJhR3ctb21DYzRXaGdfM2ZfUEdBZDk4ZTl1MFlmQjJVYmltNFh5ajdMbjNCSGx3RnZuZE1Tc2RDTmJEbS1LamJtV1ZXYkpCS3cwYTNPZHBUX3VpZzdwX3FCVlpjLVNZTUcyY1hkc0N6VEQtLTZVTU1HQkJDU1VRX3l5amItTVE?oc=5",
     "source": "SAPO",
     "ts": 1796232780
-   },
-   {
-    "title": "Sexagenário apanhado a conduzir com 1,79 g/l de álcool no sangue em Barcelos - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnN1Sm04VU1CVU16REtmUUFVZl85am11cXlBWU96RjE2V3ZaaTZ3SkpPY2x0Z2R5SHB5ZTF1Y1ZRTGpQeDNBcFk5TnhxeGd3dFhiczdmUE1fcTBxelZRY3FhdDcwQXhWYUF2cnU1dktwNmkySTVQT0dqLURjd2dCMFpXX084QVB2T094LXpObVJxQzlKc1BHQkp3?oc=5",
-    "source": "O MINHO",
-    "ts": 1796222400
    }
   ],
   "esposende": [
@@ -1515,6 +1515,12 @@
     "ts": 1796243940
    },
    {
+    "title": "Promessa de uma noite bem disposta em Esposende - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sYWxfV3BUN3o0YWdvOTY4SkZaenRwU09NcEZBN0VUMnY3akpYcXBSUnc3dlg5TzlyUU1DbVlDMEFOcVFzRm5aRktLYTh4ZTFfMXZtTDFtU0NWX3JXeE9xMzRYZlFTMkFqZUd4a0VxVVltWnhURXNObzNFNkVodw?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1796232014
+   },
+   {
     "title": "Município de Esposende promoveu campanha contra a violência sobre as mulheres - maissemanario",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWDB6OC05M19yZTByV3FydDNyYTF1MDkzRUhENGtUVklzaXBhRmJpQ3lXWHkzYzFFT1pacnVlNFB5TG1yTzc0ajM5U19TV0N1QkV5YmFuUkhTVlM5Wlo0R3g1ZGZrOF9zVGo4OGNIVGwxeG5kMlNQQ214ellVNjFIRjdTby1SdmxHVUhWOVFKcnRLVC1KTFJCWVhqbXNSV3N4VG1jZWNyLXFjSWRyZ055YzA3dnBQajZjcDdtTEpiVXpwSGdjMnY1VHIydw?oc=5",
     "source": "maissemanario",
@@ -1522,30 +1528,30 @@
    },
    {
     "title": "Rotary Club de Esposende transforma o Natal numa ponte entre gerações - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXJLQm5vMjR2eF8zSTJsX0ZyUDhNcm16b0JHSEs3cndHOVVxWWdpSUs5VU1ValNxeUVTYUNBRFdwRFZmMHBZMFRnLVY2TXBXZ3h4bkhOdlBwalNBcVRKZEF3alh4S2VWbS1GckRXMnNoaEdUWW1kRXdhR08wMXBiamREUVBuZ3VpRG9FdnE1dFlacDBpUVljOWdTRm1fa3pRQUc3UjlUaGpPYWhLQVhHTG1rOFVEdGdZ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmxJRjBKVjdEc1hGZFlGTFVmcFNuX19nREg3U0YwOE9uMVZVYnRCSHpOa2stNDJXSHNHaWNPMW9MbTE2dTlfVG13OExFOEUwSnlaRUotMFI1TEFJQk5rZFBLWl9HbWFqUjBiWi04cWxZd25reWhyZk82LTFlV1NaY0ZYY1htNkZHUFNkOHlLcm9QQ2xzaHc?oc=5",
     "source": "SAPO",
-    "ts": 1796222820
+    "ts": 1796226473
+   },
+   {
+    "title": "379.500 euros investidos no desporto em Esposende - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXBGdmxxOG1XNk80WG1LWnNkbXIwWmVsWjE4QzlRREpEaEczOUc3cU9WVjhsVlRJX2xBVGxiT1p1T21lUDU4Nm5kTGp5cV94cl96TzBWZ1ZCSEcyOFR1WHUxdXZFM1lDNVAzWUNqUllacDR0NmhNMzB5akl5bGJpLQ?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1796223992
    },
    {
     "title": "Esposende: Um ferido após acidente na Zona Industrial na EN103-1 - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91UjExT1hFbjBTQm1aOVhlbkJMMzVaa3RZNkZfb2JJWkI3Xzl1UmFranRBUGhBRkdpY0JXWGRHbjBxdkhnclZjVWFxOHRmTzNfM2tzTHZscE5uWF90bk1CR2xqV21CUXktY0Q5RFhaVk45dFk?oc=5",
     "source": "e24.pt",
     "ts": 1796222510
-   },
-   {
-    "title": "Esposende envolve agentes turísticos locais na certificação como Destino Turístico Sustentável - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSFpiS2hpMnJraElfMEU4NnNhMmxtUjV6STZFVzgyY1o3djVSYVJ2X1BhcThrWkF3WGZoT2ltdlp1MkFBY3lMU3p2cjc4XzltR29iTU1zejl1Wnd2R1BjTlR4SnZkZE5jMS1IN2dXVlhIVEphVmZuLUwwYjFmX3d5RFExQjhKY3VTSU9LZ0V3ZzdSdFlwU2RIOElTRGs5MmhpNUp4QW5ZOVA4Ry1yQWJZSk1vMjV4SGFfdjBwQ3QtV3o?oc=5",
-    "source": "TV Esposende",
-    "ts": 1796219218
-   },
-   {
-    "title": "Promocional Terra a Terra_freguesia de ANTAS - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13b19Qclg1OG1Tc1dHZERpRG54YXlwVV9RVFp4QlhEclg5NUdfZlhqMU5LbUhJNjBMSXZfSVEycFJaQUFmTHUzTGQwdEpmdW5xVW5ERU93Sm04R1VpcWZwdGwzeXdVUU5UTVNCaDNMeEtLOHQ2ZkNjaDliUlZZdw?oc=5",
-    "source": "TV Esposende",
-    "ts": 1796212710
    }
   ],
   "mundo": [
+   {
+    "title": "Pedro Sánchez classifica suspeitas de relatório policial como \"absolutamente falsas\" - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObW9GOHhzTU83Z0MyOXhVeFVwU0d1dEJEc0MweF9KZFY3ZXo2eTdtWlZTMzVHbVBITlJCSGhqZ0NFTk1SZmoxMEdibzhaX0p4ZDR2bGptLW8xSTJlRXFvTnJJZ3MzeUFFR1JPSlRqR3hpSWhBMFBuSk9tRkNZUVp4WjFfb2ZkUUJCS1pSMkZ4WS16WGZjcFdZWDhQazlSR2NVTm85ZUMwT3JUdmd0eEt5cmRfbFQ3ZXN0T2xTcjJLUjJBUVlDdld1UVkyWVhTMUZvTWEzcQ?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1796252952
+   },
    {
     "title": "Rússia lança ataque contra Kiev. Há 10 mortos na capital mas serão 24 em todo o país - RTP",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdjVhdVF6ekJrTU1ITzA0c0FvbUJwM2xkYzBvLV9hNGdXZzdSdko0RjFxV0Y2VlowYTNkakFXbzZvYmZrdFFVbjUxNGdYWEZVOUltT2VIdWJCOXhxU1pKaGtLZ0tJUnFYa2dQSklFcVZMMHM5OVJZd1hyLXJnX29NdnpNbW5rWG9YQXZSOEE2ZUtwb1dPdG1tVE9YdmtjMURzTHNvaDE0VHBoZEZhdkpFNWJ0S3RMbU1FZkJpckZZM1hHQmpo?oc=5",
@@ -1553,28 +1559,22 @@
     "ts": 1796252518
    },
    {
-    "title": "“Todos sabemos como isto acaba”: Netanyahu incentiva protestos contra futuro Governo de Eisenkot - Público",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1VoeGd6Q3NJa3g1UmlQV2Eya0c1RUVnclNodkV6MmJnTEZ2MFkxYjk3SjJnVGRuVHhDaVJZWV9lQkx0Ny1MY2tDLTdsTVhkSlFXcG1BM2FZekxUclRYVDF2WW1vRENjeU5UeHRBd2p2YjJtRnB0YUNjQ2FJaFYtUjhQNjdIeE16TzVDWjQwLTUwSFlTcjlVcklDMDFWYjZKZXUtTXpNOHZkdzRaRUdmMDJETzZ5UjdRVlRQTVhiZkM?oc=5",
-    "source": "Público",
-    "ts": 1796233129
+    "title": "Anne Applebaum: Os Estados Unidos já não têm as cartas na mão - Jornal de Negócios",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYURrM3ZJU0RzM2dFWFhGcEVVRDh5VTgzYTVkd3l1d2NCclNFTFVwNXF1Wml4YmN2VUdSTnJzaGZJclRNS2hicE1CZFFhb29xY254TWxpTFg4enRkVnAyU3l1R09rNThKLXdScGFuZkliODVwZVpxQWx0LTJuX0VoN3FTZXJabUtkRWlLeWFEMUhFWUlmQjhTZnJiN1lVVjFIdEE3dG1FUGJNREZVN2huR1B4M2V4d3NvSGdWUVVrR2wxdw?oc=5",
+    "source": "Jornal de Negócios",
+    "ts": 1796247000
    },
    {
-    "title": "Da Europa para África: Primeiras deportações de migrantes da UE para o Ruanda poderão acontecer já em abril - Executive Digest",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHRPUW8waEpVVktadTI3LS13R0FrU21yTXZ3c2h1TTB0eFdKV3lOTWtMZHVhVEtWcl9JQVRtMHlRLVp3UDY4QXdzSUxRT3U1T1Nncndvb2t3TVpEbzVwcmNLSUdZVzRrV3NFeWE0eXNHandrRTNqenV3UzMzTVUtU1B0Q3ROcXNtZFNBRWlXWkNibVVWRmJEc1JKOWN5aXZJMEg0RzRtUF83RzgwTTFGR051QW5kT3NQeTk3LTN2aHBpTjRwY0E2T0hBaFRzOUNiLVpyWTZ3?oc=5",
-    "source": "Executive Digest",
-    "ts": 1796230260
-   },
-   {
-    "title": "Barões do PP defendem coligação com Vox, que está “de mão estendida” para acordos | Eleições Espanha 2026 - Público",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFltcEhqT3NyMGwzeUgzN2t0bll5MTM4dFp6Y0RNX3JWSXRLYzcycFA2NEtqNWlqajJJeWhicEU0emdHZXFGN0VzcU9VRHdCMlVQZ0VoVmRScFZKZVcwZXRQWGEwZ2xyNUZiQmloWHR4eWpOSXY5blB1a1BJUHF2Y2dyQ1IzZkdheV9vanV3by1jZTNoYzF1RWpNemYtVkhmWE9YaEJYejBzczNjWVIw?oc=5",
-    "source": "Público",
-    "ts": 1796228130
-   },
-   {
-    "title": "Ativistas interrompem audiência do Papa contra promoção de tauromaquia pela Igreja Católica - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFhwSzZySWVDSThfSW0wVWJjdFBxUnpEakFLem1WWTE4MjRqR2ZPUlB0TDRkMWxsNDc3MTg1aEZmUG9uTnFOU2RrS0h4UWxPODhHVDVaaWRQQWRlVmJUb3NGX0otR0J2aXlERW1vYWZTbmhmdzM0ME5vREZiUnB3NXIwZVpNYkVvRHMzVXN0ejM4M2RWS2hjSThPN25udDdKSEU0RHFkUW5wOGZlZk5scUZqT0Jwb21XR2dxYmhLT1ZJUEljWXJlNEQ5TmRsYXByZDY2NUwyeG44YjNRTUE?oc=5",
+    "title": "Guerra na Ucrânia: Rubio avisa para risco de \"alastrar\" do conflito e Kiev pede mísseis para defender espaço aéreo europeu - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUHBZaUlfOXJpWEJyT05zXzlNWFFIQWd4WHE4ZUxBV21LQkswdkwxMUprUGdTZXlqT1k2czMtSHo1MVFYN2gyeGM1ZnpxUndud2hLNTJXdmNsbFRLMXYzZW02UWpJZk1NdVVtYWRtbXhXVUhuMHJ0RDUtTjJ6ZnJGR25RenlxdVBpNDVZVFpLX1dpRUpudGFFcGxSeEEzTFJ4WFI5SThQeC1EU3dIQmZhcFk1WkRmQzBPTS05TlN6RlJfeGRXSjdkNTZ0bUd0MHNZdkRfazFPdHZ6cmpnUUZwLTVHUTNZMGZBd3p2aHM0eV9WWHZVNkVGZ2wxR3ZCRjNIOVE5SQ?oc=5",
     "source": "Expresso",
-    "ts": 1796225466
+    "ts": 1796240428
+   },
+   {
+    "title": "Espanha supera a Suíça e volta a ser o principal destino de emigração portuguesa - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFhvdWEyN1Z5RE1mNFlqVlZvbjFVQ1hEZHJoTTk5MFRHNXpzUWRCc3FFT1ZWTUQwaDdpUS14N3JUX1E4ZG5oeng4Q1JHVVNuMVY1eTRoeDRGcXlmOXVYU2xqNkhCVFpZMVFEVGlnNEtkTEk2V3Y5WlZVNmlidVkyU1dLNzItcm5fMEU3SFRhVDd1TExHN2g3OU5QTlN1ZjZQWldrYmdKRWZBYjVaX1ByeVpxYWhaeXFKdzBaWmpR?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1796240220
    }
   ]
  }
