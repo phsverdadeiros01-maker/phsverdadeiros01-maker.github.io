@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-03T12:00:08Z",
+ "atualizado_em": "2026-12-03T18:00:08Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-03T12:00:09Z",
+  "atualizado_em": "2026-12-03T18:00:08Z",
   "dias": [
    {
     "data": "2026-12-03",
@@ -1632,40 +1632,40 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Ex-presidente de câmara de Barcelos condenados por prevaricação - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFFMWWJhendaNmtFRl9jRDRQU0s3ZlpOdzFtS3Y0cGc5ZVl4b0NPRFN4YklDQUFWVlNEM0M4eklKZnRKanRya3JUTFc5Y3g0cWtCamVPeWd3ajhvLXdqdE9Vand6UFRyRlhIYUJfdGRyeDlOa1NkbzdSNkNwNVFWalA5bDNFLWNzY2hmR1VWM2lwdC1WZkxHeUR6cG9mbk5XUng3WkgzX07SAZoBQVVfeXFMUEpmNHhzZkxlaS14aVVkek50X3lGQTdfaHNlaEFURmFzT0wxeVRZOUdaeXpnOWQwcmxqb2l0MWJHRjFKZkN2cjVLMHd0Rkh6V3V1MjEzVk1mamxFQk9XMTFCYk11N2pqWTN0bGw1T3VtbXpuY2wwMjROWkMzc1ZVdk5lYjFtNzJDRGNqbWg4Y0R3RHZxR0V2MjE4dw?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1796317860
+   },
+   {
+    "title": "Património Cultural Imaterial em destaque no Museu de Olaria - Município de Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjVaMGU2YTBtRkd0ajRnMmRQdVhkWnZsUXFWWDlUZEM0dEtwb1J2WGNOT3poOGtDRUpkSFhQSXNLalA1c2JWSGt2eGE4ejN3MFhhX0FqcXV4Z1NJeFg3aDBrN0JTV0lienZtcHgzMVYtYnF4ZUFaU1drQ3pVQlNXLW5CTjRRd1hMUC1EV3d6S0dNSWFUdW9BWEZwMFE?oc=5",
+    "source": "Município de Barcelos",
+    "ts": 1796317196
+   },
+   {
+    "title": "Barcelos não é só galos, viras ou queijadinhas: é também Glockenwise, uma das melhores bandas portuguesas do século XXI - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOF90aEdYblFlZHZKbTYyQzFUYlFNX3FQOGhCM1hhTU5qelVYTGdFSlZhSkFBOXVUNC0xRXFiS0NGTGFBeWJJOGZFNW93d1VRcElTbDM1UWN5T2dwOFZLdEQxS2tDRzg0R1I3dkk1cG1ncGxjcjg5Z0pDTF95blpJX0VnM2huc1ZaejdUUnNjTmkxNjhsSTRIdG5ETXdpSjlDNEhXWUNNQW94ZFVBOWJ0Z0gtdDRFc0k5UFNnd1NzSmgwZEhVX3J0WE5mNGtwV1JGNVVhbHRTN1hzckNmQ1VMV1NSS0ZyV3ZkNWtHaC0tT1RpRDhpT0F0MnBYN3daVWY5VzVYTEJLWQ?oc=5",
+    "source": "Expresso",
+    "ts": 1796316000
+   },
+   {
+    "title": "Barcelos e Buenos Aires assinam acordo de cooperação na área da saúde mental - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEFCSGlVb3JrQ1BoUE1tT1h5WDdkVVNsZVFtbm41dTllc2xlSTcxSXRDcEZFM1NvbkszdDRWVExZTkJpejV4ejdESUFPSndheXFxeVY3ejRKTV9hTVluN3l5b2EtUzBvSVFYYjFQRm85RFdicEN0VVdwQXp2RXZycnVSenBHNkFmMVF5Vy1wd1ZwWEhmeHFzUkVEWkE?oc=5",
+    "source": "Braga TV",
+    "ts": 1796308663
+   },
+   {
+    "title": "Barcelos recebe a decisão da 6.ª Taça de Portugal Ciclocrosse - Diário do Minho",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ2Y5bjVQd3cyY2x2cWxDSEZWXzZLNFZxOXAtRTJROTVCTjZDNlU5YU5PV2J5MVlkcy1FTXZtVVpJYUV0TC0yNXJibV9KbXlzazdqeFFUekhxRzA1RFhUa0Fhd0xNRmN3RzRGWDl6Y3hkZFlvUGJha3BWbFNQVmJkMHluLVlGMU9Sc1oxdEhwNFN5dk9oT3NHemhGM3M2TzhpWFh3UGp0TUlxVXVYWjVTUFlHRUVkUHNYcS1oQVdRNm14TUtCWDZfUlphUE_SAdIBQVVfeXFMTmtGRjFabGVFN3ZIcml5RXZVM2g5aUoyRWs0emEwc29SSUxoYVh5MlpBNjVucnJ4TnRvY08ta1ZkSkNLSGcwTGJMcDUtVTNuVV91Mi1FZ3VndWN5QkgwRFd1bjg5cHZwNVpmeGJPdzdqb1dBbzFBalpNanB4RlBZUjlGN2M2VFBxdXh1ZkdfZ2VwV3BkRFpyZE1iNjlCREgxQjViTjZRbEJWUGRDZWJjN1Zlc0RqNEg1Qk5Cb2YxdFJ4c0tfLXYxeEJ1THc3a2JlR2Jn?oc=5",
+    "source": "Diário do Minho",
+    "ts": 1796308620
+   },
+   {
     "title": "Iniciativa Liberal aponta falta de ambição no Orçamento de Barcelos - | Radio Barcelos",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXAwY2JmdDk1eUpmODd3UnpwY0F1eVA0WXpuQ3hzY0tvODFBVTNHNTFvQWdFbGlXOGl1LUZPOGxpWVNwbmh6bldsWU9CRTNuUHozZ0wyZl9JZU9pNUlXQmFsRjVYdWs2Z3NHMlA5ZTBmWHZWMWtjUEZaZkVTWkFsMEt5aVJPZkhVWTJHVGtROVlWZTdYVTFQeQ?oc=5",
     "source": "| Radio Barcelos",
-    "ts": 1796287942
-   },
-   {
-    "title": "Hóquei: Benfica vence em Paços de Ferreira, Barcelos segue líder - CNN Portugal",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUY5MlZGZU1jX0x3dDRGYVFfeHJJdUZKbVFlWTVSODBPN3lTdWxKZGJCVDQzSnRVNHY5Yk9RUmRWZHJpYzQ1SWZrVjF3M0xoN3g5aGVRb2xrd2dHWTZCVmRxdjl5XzV0cUFHejhZYzlTYjRaT0NyaVBvcXJjUy1lbFVURjJjdVN1V3FlV1VsRVpJTjVjUTZxZWlsV2NtN3VWZHZ5RXFPd1VZOWFRNHI2MDlTNA?oc=5",
-    "source": "CNN Portugal",
-    "ts": 1796254101
-   },
-   {
-    "title": "Grupo privado de lares de idosos reforça camas em Barcelos e Amares já em janeiro e espera faturar 45 milhões - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWk9xeV8xQkZfcng5NUxDVVhKbGc3MmFyNHJ6RmhmeUpOVDdzdjVuRnMwcllfaUlFcUdRWW90cHkzZFVVZ2xqVG1QWW1rZTFVVG9YM1hGY0xnb195UWZfY01OS290bjE5NGpKQlc2ZDNkOUVsSFJwZ3BjTTU3MmZUbWxkLUFma01EemJxR0RqMS1fd1NrcVlBM0daTnEwTU1kRWJPMm5Zam5tdmNVRnd1SUFoWTBTcWxYVTJ4d1Q2a1RDcDA?oc=5",
-    "source": "O MINHO",
-    "ts": 1796243520
-   },
-   {
-    "title": "Ciclista de 16 anos ferido em colisão com carro em Barcelos - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVdhUnY4TlUzRWFfODIta0RNcDk1ZXRuazluRmgtTDF5WlNJZk5ZWlFONjJyNUptdzdzU3Vjck1TXzdkNGlmS18tSE1lMGJjbDQ3RDNmVFNhdVoycjlJY185eDF5VUlQbkExZFpqZXlQV3lxN2tMU3N1cjBnU3FWWDdKS1JNRXBWWDJjcnBQUmd0bHJOazZHQVlkNWlYX2fSAZQBQVVfeXFMTUVhUk44ejFZdTdaVWxjR2FDUFJnNFRlY1FnQXYzS3RKbEJuWTNEdWVzWkZtMXFHOEFEeXJWWjZkWklBN09BajFyMmo3SW1QeDZmUlk4TkFVZENjdnN5UHA0dUhvay00QWlidzZLcXNYU013NU5RNkJHSUJneUdOSVRsU2NTQnFFRWc1UGlHUDB2WmFNTA?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796243220
-   },
-   {
-    "title": "Taça de Portugal de ciclocrosse decide-se em Barcelos - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52RDVub2VtRWdpR1RTT0JGeUNEU1QteEhCN0lzdjlFcHZPR1pXMjZnREZMZXBTbkVnaEtvSWhDM2NHV18zdUFvUWxxLXVxcE1ldFVIclNqS2NrZHNqaGNSYWMyVGFwUmQwT0J5YVMzbXF4engxUC1wZVEzOTc?oc=5",
-    "source": "O MINHO",
-    "ts": 1796241060
-   },
-   {
-    "title": "'Problemas' para Luís Pinto? Há uma dupla em Barcelos que faz por isso - A Bola",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVBfdWlOUFQ2U2NZbDYxVERnWEEtSjN0QkVzMmlBUUxvRXY1dW0zS0FQNVVMYkRGWThuMEl6R0E5clJTaVN5WXhaNXpzWDVXaXhwODFWS2h6ckZkNWdLUjlaTG1WYjlfLTZaSHN6SmxqZ2NYNEtmMnpFOGNWWHdhUTBtYXBNT3JncmVJeTZaNDFzaG9tci13LWp3QWUtbUd4aU1SdTlqeTFCd1hfMkN6YmxSMkgzUmx3?oc=5",
-    "source": "A Bola",
-    "ts": 1796233260
+    "ts": 1796290031
    }
   ],
   "esposende": [
@@ -1676,22 +1676,10 @@
     "ts": 1796285041
    },
    {
-    "title": "Oftalmologia da ULS Barcelos/Esposende estreia cirurgia especializada à córnea - radioondaviva.pt",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnE2cDFtTHNabHM3dG5yTGdaWEJFME9PVjVWV05NVldkVHg3Sk5PT1BtbWxyWDBBZENYWktCdEpGSFZqTzZaMG1oLV9EcmV5RU1XNU04aWYwZzcxeEI3bHB5WVpKNjNQV1pwOWJSYzhjTzAwc2k3V2E1R1gwYW11YW5Wb2Q1djA3NXpjRnNjZVRtNFZEQlNiclFTenRDTTRuTHItVEI3UQ?oc=5",
-    "source": "radioondaviva.pt",
-    "ts": 1796283244
-   },
-   {
-    "title": "Grupo de Ação Local Costeiro esclarece investimentos em Esposende - radioondaviva.pt",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY21UcGFjRzRKMFl3cXJ5QnR5RWlwRU5pekpzZDZQcFFTcWJjd3FqdDZncmlZNnVCOEpkWXk4N1llQXVNTW5oZnJDZDNvWENYLVM5N0lLRUZYMFMwZzc5NjJNYUtrdzlkRlVEMkloNVZ1R2IwNHVseUtYaTBYQVZIWk13dC03M0lxb0wzQjJmX3RudXFfOFE?oc=5",
-    "source": "radioondaviva.pt",
-    "ts": 1796283241
-   },
-   {
-    "title": "Município de Esposende atribui mais de 21 mil euros de apoios às freguesias - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWF3Z1lGMUd5VmJTbTBhdk0tcmpIdktiblpnRHAwam44cmVMazR3alpzODdFeEZUVWMwOHFjYV95ODgzb0g5VTRCQnVScUpJMjBuVm5QVVpzTHhkY1djb0c5dDBYOG1RajZXeVZZSHhLdWRjcVotV0xjYmY1clk2cGgwWWpjWmx6aUVHc2hORUVfUnBBMmltb1lNaHdhNnZZQXBJV01mMA?oc=5",
-    "source": "TV Esposende",
-    "ts": 1796247623
+    "title": "Esposende canaliza mais de 21 mil euros para intervenções nas freguesias - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYWdCcldFZk1WS2RGblMyd0wtb0xkanNLdlgtSjNtS0xsMjRZTEE5RE51VG9nU3dSQjB1c1IyU1RmME5rWXhLYThiZzBrTjBlQ3RvcmVDaTdvaF8wVnVWaTNxdDd1ZzRUb3lzdGkyU1M5UzJvNHpGanRBRlFJOTNJbFcza1ExTUEyVWstTlV3U1pNX0ZUVFc4?oc=5",
+    "source": "Braga TV",
+    "ts": 1796249584
    },
    {
     "title": "Rotary Club de Esposende transforma o Natal numa ponte entre gerações - SAPO",
@@ -1700,42 +1688,54 @@
     "ts": 1796226473
    },
    {
-    "title": "379.500 euros investidos no desporto em Esposende - radioondaviva.pt",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXBGdmxxOG1XNk80WG1LWnNkbXIwWmVsWjE4QzlRREpEaEczOUc3cU9WVjhsVlRJX2xBVGxiT1p1T21lUDU4Nm5kTGp5cV94cl96TzBWZ1ZCSEcyOFR1WHUxdXZFM1lDNVAzWUNqUllacDR0NmhNMzB5akl5bGJpLQ?oc=5",
-    "source": "radioondaviva.pt",
-    "ts": 1796223992
+    "title": "Esposende: Um ferido após acidente na Zona Industrial na EN103-1 - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91UjExT1hFbjBTQm1aOVhlbkJMMzVaa3RZNkZfb2JJWkI3Xzl1UmFranRBUGhBRkdpY0JXWGRHbjBxdkhnclZjVWFxOHRmTzNfM2tzTHZscE5uWF90bk1CR2xqV21CUXktY0Q5RFhaVk45dFk?oc=5",
+    "source": "e24.pt",
+    "ts": 1796222510
+   },
+   {
+    "title": "Promocional Terra a Terra_freguesia de ANTAS - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13b19Qclg1OG1Tc1dHZERpRG54YXlwVV9RVFp4QlhEclg5NUdfZlhqMU5LbUhJNjBMSXZfSVEycFJaQUFmTHUzTGQwdEpmdW5xVW5ERU93Sm04R1VpcWZwdGwzeXdVUU5UTVNCaDNMeEtLOHQ2ZkNjaDliUlZZdw?oc=5",
+    "source": "TV Esposende",
+    "ts": 1796212710
+   },
+   {
+    "title": "Magia do Natal chega a Panque com a inauguração do Parque Encantado - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTA5ZjNhaWQwVTFZcGlBWjRBTXVyUzBkdGQ5S29tRU0xTlZlUGNGNm80WXZzNmZORXlkclhFakFJeHZrcFRiNmJLdWpMbjZQZy1ZTHVGcElqYkFTenFnVkdOVGxwZ2hGS19pTXdPeWZXMjRyVTk2cXc5Y0VISklrTFdadHRaVUhxVFhFaUZoN2NQOGgyODB6eldpSFowdG9DRkdvQnNGTGdkVlBHNTQ2b2l5VzBPdw?oc=5",
+    "source": "SAPO",
+    "ts": 1796161380
    }
   ],
   "mundo": [
    {
-    "title": "\"Panela de pressão planetária\": o maior El Niño de sempre terá pico entre dezembro e janeiro - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVR0NmZqWHI3T3JLYmNfdkplRV9HV1dDWG5tSkYxM3V5NWNFLUw4YmFlZ3M0U0Z5M20zdWtYbFpIdUJxcFVoMWFic3hIc3lMcUJ1OXNWbFlLakx4LWJnaUFzT1pGTXRuX252blpBd3NYd1NfOHduWUNodjhqc09adHNHSTRJUG8wT1lxTHduVnp5SGdsdUFfcnRHRXZhZ1VCM3VKYnF2NGpYY3lZMVRsMDF5cThRNzdfdllHZ01ZTWFzUXkyVkFrbQ?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796292120
+    "title": "Bennett desfaz acordo com Eisenkot e perde a sua facção no Parlamento de Israel - Público",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZldCOHoyOVNvUjBfZEFtcWk0SGswVVZSM1BTN3ZRVkl3NzhxbGIzMzlxb29Ub0w5d0stLTF1RHB3QTQzUUhtZjZfY19PYmZ1OU84dUNGd0J3VTJ5WnZKYndic2VVSGdidTJQLU42UFluLWtIMWhsWHhsbkRKWXdFa3ZBUE84TFh6OEVKLXZqeC0yTG8tNVRVN1Vjc2lBdF9vYnowVmNqMk12akdUUVZkaDI1RDF4YS1s?oc=5",
+    "source": "Público",
+    "ts": 1796316336
+   },
+   {
+    "title": "Portugal escolhe contribuir com 12 milhões de euros para não acolher 609 refugiados - Público",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1pJaGJweHloUDJGV2t1Z0FiVUhyU3JwQmFNQjNxOG9UZTAzWEhEV1hnOFUwSDVtYXhXM2tLNGNXMUZieDVTZDZPeWhjZXROZkdZOUtORXRQdldTdjE3VldheWpSNTNzS3d0ai1LYl96YmdzMEhPcTdHTUdJV3hEZkpfTEU1dEhnbEx4a0lfV0VLRlhoZ0JNNmE4TmZzbW9RSGNpNVZ4MEFXNUpqSzVJLVpTdzBHb1Yzbjl6WHlCX2FXU0ktMVU2dHpLOA?oc=5",
+    "source": "Público",
+    "ts": 1796310920
    },
    {
     "title": "Berlim convoca embaixador russo na Alemanha após ataque à embaixada em Kiev - RTP",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY2ZzUnJBRGNLNE5acy1XeFloS1RtTlNvWDByWlFRV2Y0bTBpMXdZMUZVM2JXTFR2cUVmbXNnMUpJVDl3alRyV1VOaGt4RTdsRExDYUZ3czVsWjFZbEdvNmtzWTNJbEpEbDlfaVR0cnpNVmIwNlFoUktKZ3pOX0R1QW11OWtRbzFSN3VBVVNIMTlad1d2aGk0YjBSZEFGcGtRUExLMVVVOTVnc1NhdG5TTUlDXzFfbEhaUmc?oc=5",
     "source": "RTP",
-    "ts": 1796290416
+    "ts": 1796307239
    },
    {
-    "title": "Justiça norte-americana volta atrás e autoriza execução de Nidal Hasan - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNallwY0pUdmR4Z1kwNGlsdnVuTmN5anFsYnhaY2hpR202UFl6UnRoWWNCbzJfRllFODJlY0FfUnoyNUhuR3FSSzhrbEVSQVlxVzZJVGo2TFEzNWJrSG5OSFRRMExjRVB2OGI5TnFaWGF2ZGVOUjRzX0ltXzNucW1BczBQVnJqcldWSXdHRVJUZDJ6Wktoc2dnd3NNUTBkdjVMMXU3MVg1ckVadFBYQ1ZPaTBVVGtpMGkzNTdaVkZ4R3g?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1796257065
+    "title": "Nem Rússia nem China: espanhóis apontam Marrocos como a maior ameaça nacional - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdUtQdF8yWXE1M1F6LVRyM2RrYndMWEJyUER6cVZtU1VvbG1aZEhxVFl3OVJ2WWFIclVzOXB1cWNjX05jSGdwT1NMV2UzMER5SnJYYW85UG0yaGVrM1hPamUtdDVVY0d5OVVudWlDb1NQT3lPT19uUXVqVWlRWV9jd01vMUJBWmxoeDhuakJCcTVVT0tmYlJ1T2Z0YlBrdDhNYS0xT0lmTmIzbzRscVRZaw?oc=5",
+    "source": "Euronews.com",
+    "ts": 1796302805
    },
    {
-    "title": "Pedro Sánchez classifica suspeitas de relatório policial como \"absolutamente falsas\" - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObW9GOHhzTU83Z0MyOXhVeFVwU0d1dEJEc0MweF9KZFY3ZXo2eTdtWlZTMzVHbVBITlJCSGhqZ0NFTk1SZmoxMEdibzhaX0p4ZDR2bGptLW8xSTJlRXFvTnJJZ3MzeUFFR1JPSlRqR3hpSWhBMFBuSk9tRkNZUVp4WjFfb2ZkUUJCS1pSMkZ4WS16WGZjcFdZWDhQazlSR2NVTm85ZUMwT3JUdmd0eEt5cmRfbFQ3ZXN0T2xTcjJLUjJBUVlDdld1UVkyWVhTMUZvTWEzcQ?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1796252952
-   },
-   {
-    "title": "Remigração. De programa das franjas da extrema-direita para possível política em Espanha - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM05lQlpadVp5RHZFLTh0RFBuLUFPRnlkWll6R2ZFeDNaUmFxRE1MaVlMcGFQSWdsTjBHQnBCVHRtNkhBcHczdkl2cmlKa0FGY2UxZmdfMUlxUEREclEwZ2NwNHhnLTc3a0ZBdUxsZkVabzc5REk3dXRDc3MxOW5qQzI4VEViemV2VzNxdDEwYkRTUE5ieUppbk1OalRfcjNTcDBxLTRRUm91OHhNZ3djampqbG1FdE1iUXdUMmxNUjE1NUZDdzVZOEVPMGw2Qnd4?oc=5",
-    "source": "SAPO",
-    "ts": 1796252400
+    "title": "Quem é Saida Mirziyoyeva, a enviada especial que deixou Putin encantado e cuja idade surpreende qualquer um - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb1ZSMk90ZXlGam54b3REblFTZWJIVDIxaWU4RWk4T3hFaUF2NnlDTFRrUGlaVHpOZTNnWWZ6R2VXel9qTUpia2pKVE0wXzRnczJuekIzZWlBcEE1UEY0NS1RUUtyY0dHSG8tNGExV0FBemJzeUpvQW1sTVQ3OWswVm9ZT1ptVFI1Y3kyWE5kSmxhOVBQYlVJeTRPTjJsd2VGUDJzcHVvZDNFMzhkdlpydkxqMnZjUDNlVlVCWjdFTmE2MTItVmJXMVJzUWNuMEF1RkxBdi1nWWZjX1ZI0gHXAUFVX3lxTE1ZZTFJc2ZtVllIeTU0MzFpaU1KSG9GaW9vWHA1RWJrSXRKdmQwRmlYcklZaW9qdGFNeWtpUi1xTmVSVGRSRkk3TXd1UThPUkVod080akRtSm9DaGRvQjE1cUZQWlBUc2lOcmtnbzc4akduRnR4dTViQk1EbW1JVnZXQXVXTi1IaG90U2xRWDNGN0tybUVPMEVaclc2LW5QTHQ2NFVBTmY5OE1Eb3BHT3hPMFhlU0Q4TnNCdm1HWi02TjZpV0szbGxWNWZYbU9USlNBMTlGRU5N?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1796301480
    }
   ]
  }
