@@ -1,326 +1,9 @@
 {
- "atualizado_em": "2026-12-04T00:00:02Z",
+ "atualizado_em": "2026-12-04T08:00:08Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-04T00:00:03Z",
+  "atualizado_em": "2026-12-04T08:00:09Z",
   "dias": [
-   {
-    "data": "2026-12-03",
-    "horas": [
-     {
-      "hora": "00h",
-      "mar_total": 1.8,
-      "ondulacao": 1.8,
-      "dir_onda": "NW",
-      "periodo_onda": 6.9,
-      "periodo_pico": 11.7,
-      "vento_nos": 11.1,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 11.2
-     },
-     {
-      "hora": "01h",
-      "mar_total": 1.9,
-      "ondulacao": 1.8,
-      "dir_onda": "NW",
-      "periodo_onda": 6.8,
-      "periodo_pico": 11.7,
-      "vento_nos": 12.8,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 12.3
-     },
-     {
-      "hora": "02h",
-      "mar_total": 1.9,
-      "ondulacao": 1.8,
-      "dir_onda": "NW",
-      "periodo_onda": 6.8,
-      "periodo_pico": 11.6,
-      "vento_nos": 12.4,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 12.3
-     },
-     {
-      "hora": "03h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 6.9,
-      "periodo_pico": 11.5,
-      "vento_nos": 12.4,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 12.5
-     },
-     {
-      "hora": "04h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 6.9,
-      "periodo_pico": 11.4,
-      "vento_nos": 12.4,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 12.5
-     },
-     {
-      "hora": "05h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 6.9,
-      "periodo_pico": 11.3,
-      "vento_nos": 12.1,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 12.5
-     },
-     {
-      "hora": "06h",
-      "mar_total": 2.0,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 6.9,
-      "periodo_pico": 11.3,
-      "vento_nos": 12.1,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 13.8
-     },
-     {
-      "hora": "07h",
-      "mar_total": 2.0,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 7.0,
-      "periodo_pico": 11.3,
-      "vento_nos": 12.2,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 14.0
-     },
-     {
-      "hora": "08h",
-      "mar_total": 2.0,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 6.9,
-      "periodo_pico": 11.4,
-      "vento_nos": 12.1,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 13.8
-     },
-     {
-      "hora": "09h",
-      "mar_total": 2.0,
-      "ondulacao": 2.0,
-      "dir_onda": "NW",
-      "periodo_onda": 7.0,
-      "periodo_pico": 11.5,
-      "vento_nos": 11.5,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 14.0
-     },
-     {
-      "hora": "10h",
-      "mar_total": 2.0,
-      "ondulacao": 2.0,
-      "dir_onda": "NW",
-      "periodo_onda": 7.1,
-      "periodo_pico": 11.6,
-      "vento_nos": 11.3,
-      "dir_vento": "SE",
-      "beaufort": 4.0,
-      "temp_agua": 16.1,
-      "potencia": 14.2
-     },
-     {
-      "hora": "11h",
-      "mar_total": 2.0,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 7.2,
-      "periodo_pico": 11.6,
-      "vento_nos": 10.3,
-      "dir_vento": "SE",
-      "beaufort": 3.0,
-      "temp_agua": 16.1,
-      "potencia": 14.4
-     },
-     {
-      "hora": "12h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 7.4,
-      "periodo_pico": 11.7,
-      "vento_nos": 8.9,
-      "dir_vento": "SE",
-      "beaufort": 3.0,
-      "temp_agua": 16.1,
-      "potencia": 13.4
-     },
-     {
-      "hora": "13h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 7.9,
-      "periodo_pico": 11.9,
-      "vento_nos": 7.6,
-      "dir_vento": "SE",
-      "beaufort": 3.0,
-      "temp_agua": 16.1,
-      "potencia": 14.3
-     },
-     {
-      "hora": "14h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 8.2,
-      "periodo_pico": 12.0,
-      "vento_nos": 6.2,
-      "dir_vento": "S",
-      "beaufort": 2.0,
-      "temp_agua": 16.1,
-      "potencia": 14.8
-     },
-     {
-      "hora": "15h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 8.4,
-      "periodo_pico": 12.1,
-      "vento_nos": 5.2,
-      "dir_vento": "S",
-      "beaufort": 2.0,
-      "temp_agua": 16.1,
-      "potencia": 15.2
-     },
-     {
-      "hora": "16h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 8.6,
-      "periodo_pico": 12.2,
-      "vento_nos": 5.1,
-      "dir_vento": "S",
-      "beaufort": 2.0,
-      "temp_agua": 16.1,
-      "potencia": 15.5
-     },
-     {
-      "hora": "17h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 8.8,
-      "periodo_pico": 12.2,
-      "vento_nos": 4.5,
-      "dir_vento": "S",
-      "beaufort": 2.0,
-      "temp_agua": 16.1,
-      "potencia": 15.9
-     },
-     {
-      "hora": "18h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 9.0,
-      "periodo_pico": 12.1,
-      "vento_nos": 2.7,
-      "dir_vento": "S",
-      "beaufort": 1.0,
-      "temp_agua": 16.1,
-      "potencia": 16.2
-     },
-     {
-      "hora": "19h",
-      "mar_total": 1.9,
-      "ondulacao": 1.9,
-      "dir_onda": "NW",
-      "periodo_onda": 9.1,
-      "periodo_pico": 12.0,
-      "vento_nos": 1.9,
-      "dir_vento": "S",
-      "beaufort": 1.0,
-      "temp_agua": 16.1,
-      "potencia": 16.4
-     },
-     {
-      "hora": "20h",
-      "mar_total": 1.8,
-      "ondulacao": 1.8,
-      "dir_onda": "NW",
-      "periodo_onda": 9.1,
-      "periodo_pico": 11.9,
-      "vento_nos": 4.9,
-      "dir_vento": "SE",
-      "beaufort": 2.0,
-      "temp_agua": 16.1,
-      "potencia": 14.7
-     },
-     {
-      "hora": "21h",
-      "mar_total": 1.8,
-      "ondulacao": 1.8,
-      "dir_onda": "NW",
-      "periodo_onda": 8.7,
-      "periodo_pico": 11.8,
-      "vento_nos": 8.2,
-      "dir_vento": "SE",
-      "beaufort": 3.0,
-      "temp_agua": 16.1,
-      "potencia": 14.1
-     },
-     {
-      "hora": "22h",
-      "mar_total": 1.8,
-      "ondulacao": 1.8,
-      "dir_onda": "NW",
-      "periodo_onda": 8.0,
-      "periodo_pico": 11.7,
-      "vento_nos": 9.3,
-      "dir_vento": "SE",
-      "beaufort": 3.0,
-      "temp_agua": 16.1,
-      "potencia": 13.0
-     },
-     {
-      "hora": "23h",
-      "mar_total": 1.8,
-      "ondulacao": 1.8,
-      "dir_onda": "NW",
-      "periodo_onda": 7.7,
-      "periodo_pico": 11.6,
-      "vento_nos": 9.9,
-      "dir_vento": "SE",
-      "beaufort": 3.0,
-      "temp_agua": 16.1,
-      "potencia": 12.5
-     }
-    ]
-   },
    {
     "data": "2026-12-04",
     "horas": [
@@ -1788,16 +1471,22 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Barcelos: Câmara reforça cooperação com Buenos Aires em saúde mental",
+    "link": "https://e24.pt/barcelos-camara-reforca-cooperacao-buenos-aires-saude-mental/",
+    "source": "E24",
+    "ts": 1796344675
+   },
+   {
+    "title": "Ex-presidente da Câmara de Barcelos condenado a três anos e cinco meses de prisão com pena suspensa - Now Canal",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMm42ak91eDdIcUt0cXhhT2Iwbm1mV2t1Vl9NRWJwLVRENDhxZWE0S3dnNFZsTWQtbUt5M2RHWlFpVXZhcTQtLTY2ZjM3bGRUT2JiaWVFM0QycG1EVGRnVDB5THQ2R0Rfb21DOE9vdVhhYUhYY1J5MzFsbURZTmFvV282VGJDZExUR25Td1ZMZmVzd21INW8zTW01cnI4TTZSOEl5YTdRNk5kd3BqWnl5WE4zZEp2Y0JnY0dNZ3Rrcy0takFiUFBtS3pWNHExeTBOcjExd2xCZw?oc=5",
+    "source": "Now Canal",
+    "ts": 1796340300
+   },
+   {
     "title": "Óquei Clube de Barcelos recebe Sporting CP neste sábado - | Radio Barcelos",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZG1LWWtLckZ2dlRiSEJVWDZMTVc0R1ZlRE5BUFdIcmlvRDhMdnZLdlVMNFBma0RCOUhaeUFVZm5oZmVjeVk5bl9CRGIyTTZ5ekdKU2V2UGIzOFRyb1Joc2w3SkJ3OVZLNkNkZnFsM2FWRDBBaDRSR203Y19OY1kzR1ZDUnczQkZF?oc=5",
     "source": "| Radio Barcelos",
     "ts": 1796337875
-   },
-   {
-    "title": "Ex-autarca de Barcelos vai “naturalmente” recorrer da condenação por ajustes diretos a empresa de segurança",
-    "link": "https://ominho.pt/ex-autarca-de-barcelos-vai-recorrer-da-condenacao-por-ajustes-diretos-a-empresa-de-seguranca/",
-    "source": "O MINHO",
-    "ts": 1796336705
    },
    {
     "title": "Património Cultural Imaterial em destaque no Museu de Olaria - Município de Barcelos",
@@ -1812,12 +1501,6 @@
     "ts": 1796316000
    },
    {
-    "title": "Barcelos e Buenos Aires assinam acordo de cooperação na área da saúde mental - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEFCSGlVb3JrQ1BoUE1tT1h5WDdkVVNsZVFtbm41dTllc2xlSTcxSXRDcEZFM1NvbkszdDRWVExZTkJpejV4ejdESUFPSndheXFxeVY3ejRKTV9hTVluN3l5b2EtUzBvSVFYYjFQRm85RFdicEN0VVdwQXp2RXZycnVSenBHNkFmMVF5Vy1wd1ZwWEhmeHFzUkVEWkE?oc=5",
-    "source": "Braga TV",
-    "ts": 1796308663
-   },
-   {
     "title": "Barcelos recebe a decisão da 6.ª Taça de Portugal Ciclocrosse - Diário do Minho",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ2Y5bjVQd3cyY2x2cWxDSEZWXzZLNFZxOXAtRTJROTVCTjZDNlU5YU5PV2J5MVlkcy1FTXZtVVpJYUV0TC0yNXJibV9KbXlzazdqeFFUekhxRzA1RFhUa0Fhd0xNRmN3RzRGWDl6Y3hkZFlvUGJha3BWbFNQVmJkMHluLVlGMU9Sc1oxdEhwNFN5dk9oT3NHemhGM3M2TzhpWFh3UGp0TUlxVXVYWjVTUFlHRUVkUHNYcS1oQVdRNm14TUtCWDZfUlphUE_SAdIBQVVfeXFMTmtGRjFabGVFN3ZIcml5RXZVM2g5aUoyRWs0emEwc29SSUxoYVh5MlpBNjVucnJ4TnRvY08ta1ZkSkNLSGcwTGJMcDUtVTNuVV91Mi1FZ3VndWN5QkgwRFd1bjg5cHZwNVpmeGJPdzdqb1dBbzFBalpNanB4RlBZUjlGN2M2VFBxdXh1ZkdfZ2VwV3BkRFpyZE1iNjlCREgxQjViTjZRbEJWUGRDZWJjN1Zlc0RqNEg1Qk5Cb2YxdFJ4c0tfLXYxeEJ1THc3a2JlR2Jn?oc=5",
     "source": "Diário do Minho",
@@ -1826,48 +1509,60 @@
   ],
   "esposende": [
    {
+    "title": "Câmara de Esposende distribui 21 mil euros pelas freguesias - Correio do Minho",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVpFcWNDbjl5dVVaRnJreVVSYlRZWjBZV0NBUl9VS1ZNM1k0amk3bGtBTGtoYlFsU1lFVllYS0JteUNnMW5oVWx2WFJ2enFzTkV5b2tFYkdKWTdxME0ybDBSeFB5WDBtblFuSW5aRzdvS1hTbldiSHRoa283cENTWmdqNmh0WFp4X2N3Sk1FaUdEQzMwWDUzSWxDNmxvcF9KclBj?oc=5",
+    "source": "Correio do Minho",
+    "ts": 1796364124
+   },
+   {
+    "title": "Esposende: (vídeo) Acidente na EN13 junto ao Burger King faz um ferido - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0FJNGw4WGlqaW9Dbld0S1hTWVlfOEtiZGNVLTFoME8zN2xyaWstbXVUcW1IVWNCWklrMGFEb2FMNURoMXF1aklrQkF4WUo0VGdNYXRJV3VYdWlmeUR0aF9RdUlmdkxHbEE5MFB1bmtrX1VoNVRCQzZxNHExUHJWUV9EcUdKaWYxb3Rv?oc=5",
+    "source": "e24.pt",
+    "ts": 1796343941
+   },
+   {
+    "title": "Dinamarqueses da NKT expandem os seus cabos em Esposende - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzVWRV9SbkpTYWVCQ19SeS1IbTVTWW1yTWVZSFBQSjFSTTJUYnlsMlRFNVBrVFFZcHMxNkxWTGtKenl1NkdRVjJGNFNPdlpFem9qTTdra0xlME5Uc09uOGxoMDItcDhTMUtNYnhNbEhIZGtsTnNNZHBnSElUWXpYUkRjLTc4VE0yaDJiUS15RWlMT1FhQjRkMzRUUnBMalMxRFFDeFp0YlU?oc=5",
+    "source": "Expresso",
+    "ts": 1796338620
+   },
+   {
+    "title": "Canoístas de Esposende e V.Conde regressaram do Mundial - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYi14ZlVHMmxGRXVtWW82WkpfYXRZbzdueHNfYVZ5UUdnaElUcFJHVFJTX3VQWGw3eUwyaEowX3A1XzR3MGszUzBaQ3hDSXRlY3dCaG42LTlVS2VIYkN0bGNtWldaaUNfQ0owc0R2NGQ4enE4cUxjYkpFLTBmcV90V3VCckhOcHJ1?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1796331285
+   },
+   {
     "title": "Magia da \"Carta ao Pai Natal\" chega a Esposende - Semanário Alto Minho",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXJHNmZWc2xzZUNWaVdkR2dWZTZucndZRnRCdFhQLTNQclN0SDcyQm9MVkd2Nkt0UlVPUlFEU3NBWnctUGNJTDVSOXNVYUd2YUo4OUF6NzJ4MlRSRXkzMXU1ZWpaNDVoeENrQ3F2VmxMaGdhWDdGUWVrbS1CUEx0NVNHeWRjMTQwejlpb3p4OA?oc=5",
     "source": "Semanário Alto Minho",
     "ts": 1796320118
    },
    {
-    "title": "Esposende atribui mais de 21 mil euros a três freguesias - O Amarense – Jornal",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeDVXV2xOdXU0eDhNay1la3I5ZHpfZWtJdmlUMWtESU1hbnVJb1c5NDRSd2phMXl4NnZBcjZUTXRoY3ZkRlFiblRReEwwcnpqZ1I5UkJNcHgyMTRhM2JORGVaUDA0eWhTYjdMb0hrc3pKSkVPdjZZcjktbHFlYVB5cXBLdng?oc=5",
-    "source": "O Amarense – Jornal",
-    "ts": 1796319300
-   },
-   {
-    "title": "Esposende avança para certificação como Destino Turístico Sustentável - maissemanario",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0xaY2hMUUFjQmd0cnlvQjFDek96cnFNc2RSTXN0czZ5NzJPREZqanU2SjA2QjB1SWYwUjBMNDlFQzBEU3NiRjdzQjFCTVd5Q25WUm81MU5CNHhhRS1lMTJlQzhRWGZEQkhseHFfZmlDU3czcXMwVUdiblJtdy0xRTN5V2gyYWZZeksyTUVyYmdkLUlCNmhKNTJwZWFrekgwYzZ5bnEyLUQ?oc=5",
-    "source": "maissemanario",
-    "ts": 1796285041
-   },
-   {
-    "title": "Rotary Club de Esposende transforma o Natal numa ponte entre gerações - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmxJRjBKVjdEc1hGZFlGTFVmcFNuX19nREg3U0YwOE9uMVZVYnRCSHpOa2stNDJXSHNHaWNPMW9MbTE2dTlfVG13OExFOEUwSnlaRUotMFI1TEFJQk5rZFBLWl9HbWFqUjBiWi04cWxZd25reWhyZk82LTFlV1NaY0ZYY1htNkZHUFNkOHlLcm9QQ2xzaHc?oc=5",
-    "source": "SAPO",
-    "ts": 1796226473
-   },
-   {
-    "title": "Esposende: Um ferido após acidente na Zona Industrial na EN103-1 - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91UjExT1hFbjBTQm1aOVhlbkJMMzVaa3RZNkZfb2JJWkI3Xzl1UmFranRBUGhBRkdpY0JXWGRHbjBxdkhnclZjVWFxOHRmTzNfM2tzTHZscE5uWF90bk1CR2xqV21CUXktY0Q5RFhaVk45dFk?oc=5",
-    "source": "e24.pt",
-    "ts": 1796222510
-   },
-   {
-    "title": "Promocional Terra a Terra_freguesia de ANTAS - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13b19Qclg1OG1Tc1dHZERpRG54YXlwVV9RVFp4QlhEclg5NUdfZlhqMU5LbUhJNjBMSXZfSVEycFJaQUFmTHUzTGQwdEpmdW5xVW5ERU93Sm04R1VpcWZwdGwzeXdVUU5UTVNCaDNMeEtLOHQ2ZkNjaDliUlZZdw?oc=5",
-    "source": "TV Esposende",
-    "ts": 1796212710
+    "title": "Oftalmologia da ULS Barcelos/Esposende estreia cirurgia especializada à córnea - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnE2cDFtTHNabHM3dG5yTGdaWEJFME9PVjVWV05NVldkVHg3Sk5PT1BtbWxyWDBBZENYWktCdEpGSFZqTzZaMG1oLV9EcmV5RU1XNU04aWYwZzcxeEI3bHB5WVpKNjNQV1pwOWJSYzhjTzAwc2k3V2E1R1gwYW11YW5Wb2Q1djA3NXpjRnNjZVRtNFZEQlNiclFTenRDTTRuTHItVEI3UQ?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1796283244
    }
   ],
   "mundo": [
+   {
+    "title": "Portugal escolhe pagar para não receber refugiados em 2027 - RTP",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYjE1MEhZRU5lUjNsa2poMzNudFpBeXRFeFFaVlJaWFVkMm9uQzVVRVluaEVOVE43N05oYmJRejJBeF92Z0hBblJxenB2NmxmR09kRVZJenMwb3hWWnE5VXRMYV9GbVppRUdrcEhpUTRuanJhR1lfak00QWtYOFBHZFlEWkNKX2tjbW1sRFo4b2gzTEtjWmtVRi1aLTA2UGRoRlE?oc=5",
+    "source": "RTP",
+    "ts": 1796334199
+   },
    {
     "title": "Não há férias europeias para os russos enquanto Putin estiver em guerra, afirma governo da Lituânia - Euronews.com",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGpudUZya3JHX0ZreERfamZ2QkhuSUE4cjQtTEFmUV9BU3QzOENVckJzOGtwTGlCUnp5TWdid1VRT3h3MlN1ZXNyLU5CSGlYTXhIOGtYUmYxUmRtS29JODVlRjU1d0lYUU4zZGJTc1V1SmYzaDZEeTN0UnpxQW5uQmI3SFlmUDN3UDhkbHVsbHVmMnVZb0YtMWRJX2dVOXhVSHdvS1FkOGtYWDJlUVN6dXJ2cGZtbUhhZk5Tdkt4TUdoUmM?oc=5",
     "source": "Euronews.com",
     "ts": 1796327710
+   },
+   {
+    "title": "Alemanha quer garantir apoio duradouro da UE à Ucrânia mas enfrenta resistência - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFI3MGFfNVZacnl3eWFxLVdnb3FEREFkRzdGLV9zU2pFS3VDQmZ6ZGs3c0NIRWZvRGdub1lMZlVvS212QzhtVk05TEpwc183REJTeWFBUkpsczFOcy1wRkFBY3lGcWt1V3E5SXJmV0lTODA1YXBvNGRCMVY5eTNLdmVLbFUwSTVlZVlSb1dWeFliUlN4R0tCWFhGcE0zOWxvaUQ4R3RjTTNZRnRHaFIyM21DUG4?oc=5",
+    "source": "Euronews.com",
+    "ts": 1796327677
    },
    {
     "title": "Que massacre foi este? 400 crânios descobertos no anfiteatro romano de Cartagena - Público",
@@ -1876,22 +1571,10 @@
     "ts": 1796325884
    },
    {
-    "title": "Parlamento norueguês quebra tradição centenária e Trump já comentou: \"Uma enorme vergonha\" - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUndTeW1FNVg2Z1RSS1BEQXpXUGkxa2lTV01mem5rYmQzcHhQQ1N2RmxJRkN3OEtYNjh6eWE5clgybG5lSktwdFFMSEdoX3hRWWRQM3RoTEVzUW1DeV83Z1V6QVdDei1pRjVKN3loczZxdzBGTVo5b3pRSUw5cXZ5anRJU195MU1qeFgyNEY1MnQ0d0x2VFRwSWtMbTZvMWpRTEUyUEtBQTdpTERzUlZaRlFxNnVreGM4VERXSkJfWmIzdWdkQkVZc0xoZVZBNnJHejMweXI2eW9MZ2ZUSUhuS3hn?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1796316351
-   },
-   {
-    "title": "Governo paga €12 milhões para não receber refugiados e quer estar na “linha da frente” dos retornos para o Bangladesh - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZVo2TTdSb1FvZGpqSGVmdzJUUGNPZmlGTUpoZjJaazdKVVFKN1RFLXp4d2pnMzlOamt1bGN4TjlBZmk1UWdZMVdwaG5iV180QThQLTFZa1ZRQWxuSEtMZEtiVDRINzJFWWREN3NOLVNLdFNNekRXdUdES1JGbEdSU2JUZ3NLc1JLUXBOSWxLdktpN2tCTHNReHFOdVp4S0h4TXFfaFJMNDBtMEpJNk5aVnc3Mk1TcmdJeXh2VlNFb1ZfM2tWc3g1TDJOYU1oSUthejR1YkhEaElhMTNqalN4YklXNlhwSTlMTG5HLWsyVERhbmhwcV8w?oc=5",
+    "title": "Eisenkot ia governar Israel. Entretanto, Bennett roeu a corda - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZnQ5WkRuSlNOaVd0dG5iN1pIZ0t3bzAxcl9nSkljSnRaTFl1WWFCUk1NbGNmclc1Mlg3Qm9pMGxMTWVHTzRRczlTVE9mYkdlZzFkalM0eGJaZVNLQW50eTBOb1RvSjg2ZURHaDJfYVB0Wk5pWS1Rb3FORW1xejRNbWgxSGNPSm44ZnB3ZmJrYVZENHhUdm42N2piTjRZNGRoeWNLdWlCMzBNMFM3ZzNqZC1oeWo?oc=5",
     "source": "Expresso",
-    "ts": 1796314926
-   },
-   {
-    "title": "Chegar à escola depois de uma vida de trabalho - Público",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtMEZJUU5vY2lxNG4yUWV1a08tREhvakhrTkp4end4QUZDWFJSaFlFNXlYVU9uZWFmOXBmc1YydVkyTVg5c3d1WnFtRGdsSjF0UHFvczZvN3dZUVhyN0tBNjNSTQ?oc=5",
-    "source": "Público",
-    "ts": 1796313349
+    "ts": 1796325360
    }
   ]
  }
