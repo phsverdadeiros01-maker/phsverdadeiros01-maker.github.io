@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-04T12:00:02Z",
+ "atualizado_em": "2026-12-04T18:00:08Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-04T12:00:03Z",
+  "atualizado_em": "2026-12-04T18:00:09Z",
   "dias": [
    {
     "data": "2026-12-04",
@@ -1632,43 +1632,49 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Barcelos reforça cooperação internacional na área da saúde mental - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUw2RXg5aTVZS0VQZzl5VnZBbm5HbEs0WGgxSTRFMDg1dWYzVHNxVExOOEZ2TmprdVJBUWtvOTBlSGhKejdha253djRYS0lsUlM5TkVEaklFUGE0RHgzQjZ1SjlRNEFBdnlWcEZmc3ZiZkk3WVJaMUd2TUhMQV9TYU5BWXZ5dndjWFFCTjNCaXU?oc=5",
-    "source": "SAPO",
-    "ts": 1796382373
+    "title": "Barcelos entrega a Buenos Aires o título de Capital Mundial da Saúde Mental - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0VMZUVvSEZkS1hSd1JRWWdNZzlyYUpNLWU2b3ZMVFVoVkJzZmd3VVU0akZOMFFiNzR6WW1OREhtclU1RnJPN3M1dUJ0eHpXNFZFdWtvNVNyMnVybTlKNmNOb1VteGk5TExlbFVrTnhyUFg5eF9VRW9IRXM2ODBsd2VYMDhYU25UdXFIXzFxdXdwOVMxSl9KNVdMTQ?oc=5",
+    "source": "Braga TV",
+    "ts": 1796406142
    },
    {
-    "title": "Natal Ecológico 2026 desafia comunidade educativa a dar nova vida ao Galo de Barcelos - Município de Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0ZQZEsxR3ZlYlhiMC03N3B3NUdYN3lRV2VZRnZkUk9TVmpFQS1kT3h2VDVTWWtMejRYSi0xZGI1QjJZa1hsc2VuZ0FRcDdqdGtVUFVqaVV6SEh2dkJBcjl6NElNdUlQNmo1OG5sMUJZT0lNUFYtQThvWGcxN0s2bzFJX0FfcnRNUGR6SXRZU043X2FQbW1mTXprSWh2NGZfZFU5RTk0TVJiNzBFWi13TXdIODA1bXN2?oc=5",
-    "source": "Município de Barcelos",
-    "ts": 1796380432
-   },
-   {
-    "title": "Parque Encantado - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tRG1lWXRYSXZ3aVBFNEludDJheC1XMXFXa2c2MWhtZjlhSlFKVTBEY0tqeVpuLUppT3F6djlNbW5YYTRzS2lPWVUzcm1BQnhWTG11X1h2ZTJKV2NUWk5PbmJVcEMyQQ?oc=5",
+    "title": "11.º Torneio de Judo ADCM - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQXR1N2RHbGU1bkllVUlZYTRpLUZjZXRuRGphREJ2azFHM01SQ2NvQzNsdkIxMmhGanoxd2l4OWRmNTlaM1ZCakRWRFRHYlRMS2tIcFJmdWVKQmJfMG5yYXhZMkJ5b21QV0lxWklYVQ?oc=5",
     "source": "Agenda Barcelos",
-    "ts": 1796378857
+    "ts": 1796401324
    },
    {
-    "title": "Detido em Barcelos homem procurado em Espanha por crimes sexuais - Polícia Judiciária",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanc5UmNRdFdPRFhGMUVFQm92bHF5TG1vQWlEYU1neV83WnY0ZXhLZi12c2M2THNEZXJJSmhsYlRmelZUNkNST2xfNmNJZkJlZTNXMVR4bzUyWU1fQW9VY2M1OW04d0Fvd3RkMDh6S2hhdnBmX29adDBqWkJETE5iYXFmbDMteXlyTHJyaGJxMUR6SVI0MlZrOGRpby1tYWs?oc=5",
-    "source": "Polícia Judiciária",
-    "ts": 1796372105
+    "title": "PJ apanha em Barcelos homem procurado em Espanha por vários crimes sexuais - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdWVhUmVOQU1LcGFqMDNZajFDb3U3VzY0V0xCSnY2aTVYNjVuSGw0REpaSVRJRU9UMjhtbXV5X3lzZ2dEQ1dKWjJJQWlGeWdaYnVDa1RmYWxweDVFOHFqRWYzdjJWVmU2S0lmVDhXdzlEU3hzVThJX3RkNkwzbV9SQkdOanhYbWdwcExwZU1NZ3h4RVl4ZVhnWUpmVkw1UUdMOWRkaGZzQ01YdnV3OVlhcmZtTE9Bbm1JbmRtTTRGVDItNkVIZ0lJalBuTS03VUJBQ1RoeGJxR2hJZS02d0ZHWWdMbTZtVFlxQXVUOTlxNkZta2hHb1hJ?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1796395097
    },
    {
-    "title": "Ex-presidente da Câmara de Barcelos condenado a três anos e cinco meses de prisão com pena suspensa - Now Canal",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMm42ak91eDdIcUt0cXhhT2Iwbm1mV2t1Vl9NRWJwLVRENDhxZWE0S3dnNFZsTWQtbUt5M2RHWlFpVXZhcTQtLTY2ZjM3bGRUT2JiaWVFM0QycG1EVGRnVDB5THQ2R0Rfb21DOE9vdVhhYUhYY1J5MzFsbURZTmFvV282VGJDZExUR25Td1ZMZmVzd21INW8zTW01cnI4TTZSOEl5YTdRNk5kd3BqWnl5WE4zZEp2Y0JnY0dNZ3Rrcy0takFiUFBtS3pWNHExeTBOcjExd2xCZw?oc=5",
-    "source": "Now Canal",
-    "ts": 1796340300
+    "title": "Português em Espanha queimou ex-companheira com óleo a ferver. Foi detido em Barcelos - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeDRrYzZRamZHRlhPUm9TbFkxRDl6elZxeGMtb3BEM1cxQ1cwUUx6WmlxY2NtZ1UwbjFFc0NGci0zOVJYRkRla2FHS3V3ejBLSXdCaHV6d203MEhVQ2o0WlhCLWJkdVEyNkt4ZlZhOWJ1YkFsa2lJZ3hzTDBYbHpSMHpRc3BEMkVCYjJpZzFCTUczYjRDNTJhWlBZRDRnejJkUE1kXzNTWXk1dlFvMENIOWxLbUV4VmR2QU5NMk1FbGgycFVUeDdUZk9MT0Y?oc=5",
+    "source": "SAPO",
+    "ts": 1796393400
    },
    {
-    "title": "Património Cultural Imaterial em destaque no Museu de Olaria - Município de Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjVaMGU2YTBtRkd0ajRnMmRQdVhkWnZsUXFWWDlUZEM0dEtwb1J2WGNOT3poOGtDRUpkSFhQSXNLalA1c2JWSGt2eGE4ejN3MFhhX0FqcXV4Z1NJeFg3aDBrN0JTV0lienZtcHgzMVYtYnF4ZUFaU1drQ3pVQlNXLW5CTjRRd1hMUC1EV3d6S0dNSWFUdW9BWEZwMFE?oc=5",
-    "source": "Município de Barcelos",
-    "ts": 1796317196
+    "title": "Crianças reinventam o Galo de Barcelos com materiais reciclados para celebrar o Natal - Semanário Alto Minho",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2pSM0JCVG5JRVNqN0xrUzdybUNPQU1JRmhiSjVTSGZnSF9DWFJSVXJYVzJoNE9pVGZ4RU55RTBNLW56aENON3cxMk5zcmgyajlWVkt6ZEI1akVic3lqZHBSTi1MU2l4ZHFGcDMzWjlsVFBPVUVSLVFpV2dhS2RVaFVLWWNfMGlLb05nTFBOQmJ1N2lMNEtUeExnV1A0cklTSHZKeWNkM0JxRnVtMi1UelpPMTlZVER5MDJLYW4wY09PYzN3?oc=5",
+    "source": "Semanário Alto Minho",
+    "ts": 1796386560
+   },
+   {
+    "title": "Ex-autarca de Barcelos recorre da condenação por ajustes diretos para segurança - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS3RQZE5EUFQzZ2RjWUVfbGNVWTlNRUxST0ZRdHFGd2pUWGdfS1d0YTZHZHl4b09sbGVpVEpmbWlnZVZiRXkxcWxoOGVQaGhHR09JYy1yWW84clEyeENUQWs1VUtocDVWcjNLQVRzcDdvVVlTMjVmdk42a29Ddy1SbXVOaGYtb0Qxb1Z5M3pvTlJXTWdwUVgyaU1CNFlsNjZXZlpWWEFHUnpWQVJMdDQwdjMwTGhxc1pySlFBT2pB0gGvAUFVX3lxTE1XU2NvTjZtRC1raHotanEwN2l0Y0oybjBuMFJjMVNUbDFGQ3JfNkJUQm05bTZxTE1pMkllR1BXVDZqVXZQSTlzeFFRS0JwXzV3cm0tVHU5bEFkbFlKY2VZTG9SQmFFakJfU21hR3RTTy1QZnloZ1dZMVU4eG1QcTZ4bTN0RjdPb1JZOEdxd2l5WDdpMF82bW0zZ3hwZ1E2dDN5OXNzUzZSTnl0bkMyOWs?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1796336100
    }
   ],
   "esposende": [
+   {
+    "title": "João Lima Apresenta \"Carta Ao Pai Natal\" Em Esposende - ensaio.pt",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BQm1yaUxkQnBzOE91cGJ5Wm9VbXp0bnFjZUYtQVVrUjdnNFQ1SU1HZmdGYjBEV1dVRGJsaTY3NElaVGt0ZzZMNHBYdGJMWTdaQ3lPamFzUGhvZGZiOFlRdThYS2VGcW1tZEU4bml3UGthbGc4WjMzS3Bn?oc=5",
+    "source": "ensaio.pt",
+    "ts": 1796395396
+   },
    {
     "title": "Esposende: (vídeo) Acidente na EN13 junto ao Burger King faz um ferido - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0FJNGw4WGlqaW9Dbld0S1hTWVlfOEtiZGNVLTFoME8zN2xyaWstbXVUcW1IVWNCWklrMGFEb2FMNURoMXF1aklrQkF4WUo0VGdNYXRJV3VYdWlmeUR0aF9RdUlmdkxHbEE5MFB1bmtrX1VoNVRCQzZxNHExUHJWUV9EcUdKaWYxb3Rv?oc=5",
@@ -1682,60 +1688,48 @@
     "ts": 1796338620
    },
    {
-    "title": "Magia da \"Carta ao Pai Natal\" chega a Esposende - Semanário Alto Minho",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXJHNmZWc2xzZUNWaVdkR2dWZTZucndZRnRCdFhQLTNQclN0SDcyQm9MVkd2Nkt0UlVPUlFEU3NBWnctUGNJTDVSOXNVYUd2YUo4OUF6NzJ4MlRSRXkzMXU1ZWpaNDVoeENrQ3F2VmxMaGdhWDdGUWVrbS1CUEx0NVNHeWRjMTQwejlpb3p4OA?oc=5",
-    "source": "Semanário Alto Minho",
-    "ts": 1796320118
-   },
-   {
-    "title": "Esposende avança para certificação como Destino Turístico Sustentável - maissemanario",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0xaY2hMUUFjQmd0cnlvQjFDek96cnFNc2RSTXN0czZ5NzJPREZqanU2SjA2QjB1SWYwUjBMNDlFQzBEU3NiRjdzQjFCTVd5Q25WUm81MU5CNHhhRS1lMTJlQzhRWGZEQkhseHFfZmlDU3czcXMwVUdiblJtdy0xRTN5V2gyYWZZeksyTUVyYmdkLUlCNmhKNTJwZWFrekgwYzZ5bnEyLUQ?oc=5",
-    "source": "maissemanario",
-    "ts": 1796285041
-   },
-   {
     "title": "Município de Esposende atribui mais de 21 mil euros de apoios às freguesias - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWF3Z1lGMUd5VmJTbTBhdk0tcmpIdktiblpnRHAwam44cmVMazR3alpzODdFeEZUVWMwOHFjYV95ODgzb0g5VTRCQnVScUpJMjBuVm5QVVpzTHhkY1djb0c5dDBYOG1RajZXeVZZSHhLdWRjcVotV0xjYmY1clk2cGgwWWpjWmx6aUVHc2hORUVfUnBBMmltb1lNaHdhNnZZQXBJV01mMA?oc=5",
     "source": "TV Esposende",
     "ts": 1796247623
    },
    {
-    "title": "Rotary Club de Esposende transforma o Natal numa ponte entre gerações - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmxJRjBKVjdEc1hGZFlGTFVmcFNuX19nREg3U0YwOE9uMVZVYnRCSHpOa2stNDJXSHNHaWNPMW9MbTE2dTlfVG13OExFOEUwSnlaRUotMFI1TEFJQk5rZFBLWl9HbWFqUjBiWi04cWxZd25reWhyZk82LTFlV1NaY0ZYY1htNkZHUFNkOHlLcm9QQ2xzaHc?oc=5",
-    "source": "SAPO",
-    "ts": 1796226473
+    "title": "Esposende envolve agentes turísticos locais na certificação como Destino Turístico Sustentável - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSFpiS2hpMnJraElfMEU4NnNhMmxtUjV6STZFVzgyY1o3djVSYVJ2X1BhcThrWkF3WGZoT2ltdlp1MkFBY3lMU3p2cjc4XzltR29iTU1zejl1Wnd2R1BjTlR4SnZkZE5jMS1IN2dXVlhIVEphVmZuLUwwYjFmX3d5RFExQjhKY3VTSU9LZ0V3ZzdSdFlwU2RIOElTRGs5MmhpNUp4QW5ZOVA4Ry1yQWJZSk1vMjV4SGFfdjBwQ3QtV3o?oc=5",
+    "source": "TV Esposende",
+    "ts": 1796219218
+   },
+   {
+    "title": "Promocional Terra a Terra_freguesia de ANTAS - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13b19Qclg1OG1Tc1dHZERpRG54YXlwVV9RVFp4QlhEclg5NUdfZlhqMU5LbUhJNjBMSXZfSVEycFJaQUFmTHUzTGQwdEpmdW5xVW5ERU93Sm04R1VpcWZwdGwzeXdVUU5UTVNCaDNMeEtLOHQ2ZkNjaDliUlZZdw?oc=5",
+    "source": "TV Esposende",
+    "ts": 1796212710
    }
   ],
   "mundo": [
    {
-    "title": "Modelo Abby Choi morta e desmembrada: ex-marido, sogro e cunhado condenados a prisão perpétua - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdTR6ZUNEMkNOemZ5U2dLMmx2NWhDMXlLTVV0QnZHa08tVm0zZ203ZW13ZFFIbjBMTENQbnZnVlZhMHpzeTZwLVJoUW1Id0oyenhLSTVhejZhQ2doRzh3UzNEYVgyNndfMmM0Zm5JeWNielVZcTJ0Nm5TNzlkOEdHelBaZXYzZmpKYUdjbDhKd3QzT294dmV5WVlhV2VqRmp5TUdISE9CaWRmQ1BOQTR4OFlQTVZValnSAasBQVVfeXFMTlpFT0NaN3d1eW9ObGZnNThqR0tqdjdkU1JKbnBRYmRkaEUxb1RaN3NyRnVrTGUzWlVkeXJnLVNwV0JkakozcHhKQjlYdUtZcEJSWmFKdjI3Wk5kVlJZeWZSaUU4TEppZUo1NEUwa1lyclJMSFRsLVhvLTVUZ3hzMGFsODJMemd6cEhlWlN4dUhyd1U2TDc0SHJBTlVCUG5TMXpBQUZFVWF0aUVV?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796378520
+    "title": "Advogados pedem ao Governo que reavalie decisão de pagar 12 milhões em vez de acolher 609 requerentes de asilo - Público",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVkIwX1kzZDZ0b29BMGJpS1BqMDJBdkFvTmZLdFQzNUVMdUJwVjJ2Qzh5cW9zSXd0UmYyT1BpMllPM25YMWNrQldJZFdaUmhuWDh4WjdlbERuNFNzdTFCUE54Ti0tYmtjRHFLVnNYZE4zM1hobmVnRjJ5dlNiWFQtNDB3dWVKN3hlZGs1Y09tSF9FdGZmamw3V1hNV1R6TThLa0Y2czlfdTNlYm5zR2lUMUhYcFUzS29scGhweWRjTHpkRWJpTnBsQVBhWjVpdWVGZlptc24wOC1TYkFRQVE?oc=5",
+    "source": "Público",
+    "ts": 1796392130
    },
    {
-    "title": "Rússia convoca embaixadores de França e Reino Unido após divulgação de transcrição polémica - RTP",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUJsMVREVWlQVlN0R3VWWnExdVRlRTBrQkdrb0RVV3l6amZreU9abkJGbU9SeVZPZkt5bTBHVzRfTTBHVXh4VURaNXBmd3V1eHlRZHcxRWhab1JjUkk3TW02MXQxSTdIRlpYLUFpeEdJWU5TZ29kYTZxaUdBcFgxcXVqenR1OEdOUmgzWEoyRW9QeXh4ZlI4TmhnYUtmSDZaVnVwUk9VWE5ZeHBLYThiTVZINmN3V0MyMTlxSWo5QmJLMmU2UnR0amhMMlZ1NUE?oc=5",
+    "title": "Rússia. Incêndio em centro de investigação nuclear faz pelo menos cinco mortos - RTP",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQUpsRXNVR19mNklpQThTY2ZMNWV2Y2tJZTBUTDh4eXZxN3lQZXdvaVRFYXJLbkg1ZG9fbFJOenlyc1hDcjhQVWsxMF8zZmdtUmF3MUZaRUE0RjdPSlVuR1NGOW8yaWpBVENuUzhFa3RRZ3kzNHJKdUU1VzI5Z2tlLWVfeTg5OUpRbmZfOTJtWnhlQWNuUFlhR0lNZUpBUFIzSERNWnJQbFF3dkFjNUtoa3Y0QlI3SWtGUlNaUQ?oc=5",
     "source": "RTP",
-    "ts": 1796376747
+    "ts": 1796385228
    },
    {
-    "title": "Huang teve autorização para aceder a segredos nucleares dos Estados Unidos - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1VWaGpneFowV0xGSk16OEI3UmZ5SGpuUUZGOWhGS0ViMjBBRHNuN3dEVTUyQTlrbXBWYkxybW1QTFhjcVhDaDg3V0F0VS1KZEhPbFJjSGVWbVZLV0FtOERPVk1KRS1DQUp3V2pUYXRqMHRDZGN0NFJyTjNPOThMZksyTHVNNlQzdXp6NkV3QkpjblV6bjhWR1lMT3lWNlJsQ0thTUw4ZTVNSXNIRmhmX3VETkvSAagBQVVfeXFMUEY1b0NfMWtMd1JTOEU2LXFNQy13VUpJX1lmamFiMjBLbjk3QlFaQmdzd0ZfakhLTGQzNWdfZE84SVlhcHpCRzF3dWdvcjVKeGpjVWdyNTZUX3I0cU96eVZZTzlTMlZfVEw2YjJHdVhGQmFHdDFlT2ozUjliYTQ3Nlo4QVNkQjR1enBXWWtuY01JNXhSVFpoaDBoX1AyOEowMmREem9ST2RB?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796375160
+    "title": "Transcrição de alegada conversa entre Macron e Burnham usada por Moscovo para provocar crise diplomática - Diário de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUJ1RjE3QTMwYWQ4MUI0cHZwWGdrVDN6ZkphUnJJUE1hWm5SZE02V3huWDh6RW9yWnlzTEY2YmZtN0VPemhQb2ZhSkV2ZDQ1V0x5VUo0QlpJYWRESnN2dy11cm0wVHBUb0Q1d0huOXdabWFfOGhlNV9YaUNYMElhbWZuME9fclp1OWZVb004ZEVPM2NBeTVzZkQ3cl9hQ1JVWS03MC1lcGZOQWZjemFKdVI0RzJIV0xkUncyRkNn?oc=5",
+    "source": "Diário de Notícias",
+    "ts": 1796383845
    },
    {
-    "title": "Incidente em instalação nuclear russa causa \"vítimas\" - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWmtIZUVBQkc4STFFQzhUNjhab0VJdmFqRzMzZHlpU2VDX1IwblRPVlRtVXZ4ell4S1BVNF83X056LUQ0bG0tNFdKWDE4c3F1YXd4akxXNE4tdTFUa0J5RGtEMllIT1VscWxGM3RUdVFhZTJDaWgySkNqNy0zektibkJDaUVhQXkxb0N5RURuZnpwQ0JTRGfSAYoBQVVfeXFMTXJXWVJoVVdLTnZfUXlMdHQ5d2JndHJrdG9oX3pLT3FlQWM1RjFlLWRLS3ZTZlBKYzhneEVlUXgxYXhQN3pJajR0OHdrekJ6cUIyLWZzN19zT25Hd2xIWDMyRnBEcmlxNnUyaXE0NDJZazVGV3MtbDdZX1NKdklNb3Q2MmhQb3NXVVdn?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796374140
-   },
-   {
-    "title": "Sérvia: partido de Vučić boicota presidenciais e abre caminho à Lista de Estudantes - Euronews.com",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajF6aXBFbXVJQmxwc1pYWUh0S2lfM09SdG9MSHlEa0pNNDQ0Q1JUUWJQb0RkZGVRZm1QY1pqYUpEQVRpeU5JYmZHZVBkVVhwTkNMYjJQd2pIeS1ZdW52cnBlNnhVSHQ3eHNzUTdEX0VESm1UWThHUEJocE8wLVE0S05jQ3V4Szg5X2w0WW4yM2JiZXZEMTRtaFN6QkdRYlpmbHpMZHM3N19PanBMVDh4MktSUUExZ01P?oc=5",
-    "source": "Euronews.com",
-    "ts": 1796371063
+    "title": "Exclusivo CNN: Jensen Huang teve acesso aos segredos nucleares dos EUA - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVRzY1JRRkNfek1xNmNEeDlhc0NlbEtTM1FwTW5nWE9ZWkI0ZV9qZGRLbzZmaDRBNTFWMlhsRnpqVm9nWGUxN2lEcFgwaWxFYmc1cUxLaGlOeTN3SlpwTjdEUnRmeWNIWkFEbDlXc2lXRFB0UXhnbVllNmtYUWQ5aHdXdlVsWUlEZUtVamowcnFrYWxFYm1FcFZHNF8zNlRia1ozWnJ4dmYxQlNOSHVFdTg2dC16Z2x6N1JncENzSjFOU0hzMHBwWlJvZ3pzeWQyV0g0bVNrNUg2TXZnZTNBblEzd2I?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1796370757
    }
   ]
  }
