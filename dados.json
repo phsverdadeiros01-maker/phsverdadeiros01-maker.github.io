@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-05T12:00:08Z",
+ "atualizado_em": "2026-12-05T18:00:02Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-05T12:00:09Z",
+  "atualizado_em": "2026-12-05T18:00:03Z",
   "dias": [
    {
     "data": "2026-12-05",
@@ -1632,10 +1632,28 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Presidente da Câmara de Barcelos recebido pelo Embaixador de Portugal na Argentina - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRk8tdXVMWTYtR2JxVXdwb0lmNEVpSGo2Sm15T2dpSWFiYThIU1p0Q1dvWTNURC1ZQ0k5Q1dZZXJQUmExOGw2Wl94cFpiUzhvRlAwS2RjR04xMjFubWNBS0x1Ni1Rb296RFJySnVIc0xkSGZFa0k2UTRRUnh0TlJoODFwdUIya1cwVFBra3ZHTmZ5NU5ER3ZQUExraHVPZ2VrMnhYOXBSaw?oc=5",
-    "source": "SAPO",
-    "ts": 1796470912
+    "title": "Natal Ecológico desafia instituições a dar nova vida ao Galo de Barcelos - Correio do Minho",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXVlUFA3WU54aTM2bEpBZ09zM0J6X1pzeVh2dFhYaWVXX3I3UlNweEFhYjdwVVpJMHJnM0p2VHdFOUN1ckFZZ1lhNWVRTnExS2Q4eXJWZ3pKTUpYczM0SXhNeGlEVHhxTmlyMTItSWFNU0VYS2Rlam81ejAySXExMXZSTFBJZXpzNWJ5dkNOc09mOEMyWWo0V3JWM1VXOVBkRXBkUGloUzZMc0ZnVmRJclM0c2E?oc=5",
+    "source": "Correio do Minho",
+    "ts": 1796487755
+   },
+   {
+    "title": "Edo Bosch estará no banco na visita do Sporting ao líder Barcelos - O Jogo",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTE8yRHJLX1dhN2tOdGYxSDJmSkZCYnNyWWJHaTRSMDhyeDVpdVFqdnJSbXB0aTl0bEw2ZVNsMlNpX1ZHcW9sUFo2Tld2dnYyTnpYSjM3NlhKYk9VdVRvMFd0ZTl4dTBUM0I1cXNqRE1rVkhmVjhIV3hlOXlhSURqcWVLNXhaMy0waVRuRnNUZDZoTUs3ZDZvS1VNWE5QdkVjSkdlbTVyazFWdlBPTElSMjZ6WEg?oc=5",
+    "source": "O Jogo",
+    "ts": 1796483760
+   },
+   {
+    "title": "Barcelos reforça cooperação na saúde mental em encontro com diplomata português na Argentina - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObWhJbW5CYjMzeG9CNEhKR1BBOE9vQVMxNktNOVRBbzdybW1zMl93SFdteXgta1dfS1YzUzJJVXBSZ1kwcHJCcG9iLUlOUkduaTB5Z0VYQ2Vqb1F4VWdxSTdVUHQzVko2ZmdEWmdXWEpUZnE1aTFCUkVBWGZJYmlqOFhNTThWbDhXZGlpZmU0bFlRSUtfNmJaeEIwdFVra2NLWUU1NXZxM09Ic19URXBHYVB3?oc=5",
+    "source": "Braga TV",
+    "ts": 1796477805
+   },
+   {
+    "title": "Famalicão: Supremo manteve prisão efetiva para líder de bando que assaltava em Braga e Barcelos",
+    "link": "https://ominho.pt/famalicao-supremo-manteve-prisao-efetiva-para-lider-de-bando-que-assaltava-em-braga-e-barcelos/",
+    "source": "O MINHO",
+    "ts": 1796473422
    },
    {
     "title": "Aldeia Presépio e Mercado de Natal - Agenda Barcelos",
@@ -1644,42 +1662,24 @@
     "ts": 1796470432
    },
    {
-    "title": "Casa-Museu D. António Barroso abre ao Público em Remelhe, Barcelos – Semanário da Diocese do Porto - Voz Portucalense",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQzgteV8zTTdtazd3UjdOV0Z0SklRMldIY2pNX0dUSzlOTUlreEJJcHJnYldDSEZnbllSREJNWVk4TFBJT29YRWhPcS04eWdFWnYwTjE5UHBmeko2c2dkcWk5UXJuZE9HQ2JTM3VBd0NnSlZZTkhZR1ZCME1kY29xZVlVX19kQm9jZmJPMW5aLVFJT2lGclNkWWlkQTVTMTNDcWticGRnNm8wMDQ?oc=5",
-    "source": "Voz Portucalense",
-    "ts": 1796458739
-   },
-   {
-    "title": "Voluntariado de Gala em Barcelos - Semanário Alto Minho",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLbXYxZEE4N0dhakhsY1g4SlJmd0xDaWtoTEhiQzdrUHNmUWxhdmd1d09VbXpJbzNvS21xOG5tX0hWWlRmcTR3dGxoTTNaci13NjdZM1QxcWVManZnbkNqOVZNN3VIb2RzaG5JTHVIUkxwamNrUHdLYUI4UU1GUQ?oc=5",
-    "source": "Semanário Alto Minho",
-    "ts": 1796416953
-   },
-   {
-    "title": "De Barcelos para Buenos Aires: Capital Mundial da Saúde Mental muda de mãos - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0U2T1JZUENHOFcwYTkwMVVxN2RvTFZMS0pBNmNZVWdsRm1NQ25tMU0wVHE1WmZkM3RJd2NrZjJwVDUyd25LVGRkVTRCdW1xdC1lXzZqZTBFekxueGkzQVFpOW1scy1vNUhiQ3JEM0ZDMkFaT0h5NTlyaHRhUkRFUzNKSjZ2eHYxV1QtUHMyZXJFZnpWX1JjeA?oc=5",
-    "source": "O MINHO",
-    "ts": 1796408460
-   },
-   {
-    "title": "Barcelos acolhe iniciativas de Natal ligadas à tradição dos presépios - Arquidiocese de Braga",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSnVLV3FoNjNZa2xjVlUxSWFMWlFZZDNsV2FpakdxR3NkaWtwWEgtX193MTczZWgta01JU1ZzZjBIR0FyaDdyeEZUM0ZQQUJ0TGRvdEFMeE1DeTlsZmk5cjdjcnc5UjFzVW8xUVY3ZzdjcDB4ZXRXeWVsWEwycnBJYTU3V2Q5VWFNOVpjMVBOdUk1ZXduR0ZUV2xZYzAtSW1vMjdKTU1kZXQ4Q3JxR0h0bEZsbzRsanU2M0RDUC02Ql8tYmwtV3c?oc=5",
-    "source": "Arquidiocese de Braga",
-    "ts": 1796406123
+    "title": "Presidente da Câmara de Barcelos recebido pelo Embaixador de Portugal na Argentina - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdndNUGE2bGl3eGtubU1zWWktcnQ4TlltR0d4Uy1tc2J6YWExdWJ1UzZab0w3NXdCMG93bjM4Z1RtU3VCMU1JdWpaLVZQb05mVVRUQXRaYzQxOWNfUWNjNm9XdV9Hck9hdXUtV1Y2b3lkYlN5ZjEwaHFaRjI1cHJDS2Rienc5d2oxLXFrQVJfNTNFSHlnbGNIZUMwd2k1QVVuNHRsWllDd0JDUlZhOVZFd1J1UXhqWXhPM1VVQzRtb0lacmFMeFpHeFF3?oc=5",
+    "source": "SAPO",
+    "ts": 1796467260
    }
   ],
   "esposende": [
    {
-    "title": "Funcionário de concessionária encontrado morto na A28 em Esposende",
-    "link": "https://ominho.pt/funcionario-de-concessionaria-encontrado-morto-na-a28-em-esposende/",
-    "source": "O MINHO",
-    "ts": 1796469470
+    "title": "Esposende: Encontrado morto em carrinha de sinalização na A28",
+    "link": "https://e24.pt/funcionario-morto-carrinha-sinalizacao-a28-esposende/",
+    "source": "E24",
+    "ts": 1796476876
    },
    {
-    "title": "Boletim Unidade Pastoral Esposende Centro - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LYWMwM25FRFdKVzBlWHlLUzhLQUYyclczdi0yUmtSclZWYzkxSzMzSkZOTUFkRXZTTGl0NnRPRW9KZWZFVGgwSHFqYmxrRWtNQUstVWNPRnFhZGhfbFprOFVNa3c0LW1EZGtNeEFpaFI1bWNkX1BqUDdET0VTejA?oc=5",
+    "title": "Boletim Unidade Pastoral Esposende Sul - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnVm5hNjM4QVBBYmxEVS02QnVoS0d0anpyM1h0Nk5yQVBZYlZWOFJUc1BXR04tRElGZHVXRVRMblljLWNreGVZdXdVeUdJU3gwX2VTNFJZeFByLThkWjdlMzBxeENJakxkZ1NQTmN6NnRJalpTM1g5ZFZGOA?oc=5",
     "source": "TV Esposende",
-    "ts": 1796459229
+    "ts": 1796460437
    },
    {
     "title": "Boletim Paroquial de Marinhas - TV Esposende",
@@ -1700,13 +1700,31 @@
     "ts": 1796417204
    },
    {
-    "title": "João Lima Apresenta \"Carta Ao Pai Natal\" Em Esposende - ensaio.pt",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BQm1yaUxkQnBzOE91cGJ5Wm9VbXp0bnFjZUYtQVVrUjdnNFQ1SU1HZmdGYjBEV1dVRGJsaTY3NElaVGt0ZzZMNHBYdGJMWTdaQ3lPamFzUGhvZGZiOFlRdThYS2VGcW1tZEU4bml3UGthbGc4WjMzS3Bn?oc=5",
-    "source": "ensaio.pt",
-    "ts": 1796395351
+    "title": "Câmara de Esposende atribuiu apoios a Curvos, Mar, Fonte Boa e Rio Tinto - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGxtUWltMTFLZkZpa0s3VVphN2pCdXZZRlBud3htWjlvN0Jicms0NENWaVVONUJ5bzdHdG9aTzhsVFdQZ29QR1hzSG1GOE0zLTBtcHJZamhNcjBwVVJ6NndSWi1lcDB1c0tZRzEzdEs0MkFHQko1eHUtcmZacG4tSE9mS0JPbVJLU2pQY05SNGt4YjBzYjNadXdTMFU?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1796369543
    }
   ],
   "mundo": [
+   {
+    "title": "Venezuela. Caravana de Corina Machado atacada por grupos chavistas a caminho de peregrinação - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUTlCN3NCZV95SkdLdGo0LUk0c3BHQlc5T0RMVkFVUkFmZ0NvVFEtc1Q3QWhiRzJxaExrQTBKUlBfc1dRbjR5MFhyNThJRUwzSDJ6RGhRUl9oa0VyM2FCOWt2dkxDeXd2WldWcWJ3bWF5NGRQQWVHVWVCdmlOZ1Vycjl5M2JiaGZuNG5XcW9Dckx1VjhrcjFSLXcwZjVTbVlFUFdaNjM5ck8tVnBvM0I3SjBIbGxPS0xwNjBZWlFpeGplMTIxSUNmWg?oc=5",
+    "source": "SAPO",
+    "ts": 1796483760
+   },
+   {
+    "title": "Mísseis e drones continuam a atingir a Ucrânia. Zelensky promete retaliações de longo alcance - RTP",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN1RnaVVEcjJiMjdwZlZVM1k0cmo2dEwxdWQ1QzRZbTczbk13R1k5bThTc1B4OHg4N1lQMG1aSkpOdUx4bklkVjVZRkh2b0NBbzBMVk15QkFLdzBITjJCeUpzaHVFTFRVS0diLUUxYkZqdGRidHU3eEJMbm91SGc5Q2VoT2t3M0FhekV1VHg3eHR5M3BUVF9fSTc3OXlTZFNRRUJZcGNDNlE0dTA5Y2RBWl9qX0JUUVRQaWNZZXZpdEJ1VFdtZE1hSFpubnMzSlIx?oc=5",
+    "source": "RTP",
+    "ts": 1796478203
+   },
+   {
+    "title": "Mais de 600 mil soldados russos mortos desde o início da guerra, segundo serviços secretos britânicos - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0Y0ZHkxS1Rrd3RxOWx1cW5VMkVlSmdmUmJodXZwUkkwMjAwMy1tQlVRUnpyMGkwam14dXhLNWZyYjk2czJUbkgxU0ZoRFlUT1AwNWhoTy13U1J6LWtRbURoeEF5SkpzSWljWm95c3dHRUJrTGZKb1JFUlkyTm5NV0hEOE10UGNzSjFldTBhR2dBMkJOYkV2a3R3TElYSGFmaW1nSnl3al84dnpVYk5OZm5PTWtsekxKUkZldU1fdllSRDIzRFFIZnZxNEVEemlwOHFBLU5SNXRNczdZQzJMdWhR?oc=5",
+    "source": "SAPO",
+    "ts": 1796470800
+   },
    {
     "title": "ONG classifica como \"barbárie\" execução por fuzilamento de Nidal Hasan nos Estados Unidos - SIC Notícias",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnJYajc1VmExNEdGamVTc01Sc1FCZmNaaVVRcldIX1Bqd0dPRDVYSjU5enM1aVB0cDlGeFBzZ3F2emVXaEotb09GcWdqNklzR1RQZDF1Ymw3QXRvbXNjYXRpRU9rTFRDdmxzYkZZUktLQ1k1SThIaEVLQ2NES1FlMDFTTEZ5T2RhN1EtQkZnWWZJVHNOQ1JFZV9yZFN1cTRUSGU5ZE83djBOSzcxUTZtLXZuMURiaEhMM3NNT0NKR1B6ai1tYnZIcEJFX2I0R0lPVEE?oc=5",
@@ -1714,28 +1732,10 @@
     "ts": 1796465838
    },
    {
-    "title": "Irão diz que queda de caça dos EUA foi devido a \"fogo amigo\" - RTP",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEZ3U2xfWmlaejY2QWwxMlYtN0p5Sk9SemxLQXRmb1EtNEZPRWpSQnBqUDh4bW5RMHcwNE02dHEta1lUQ3ZMSjdWVWc5dXRwU05mZEV3VlAyci1FSDFPY2VncFVGMlFrWVNLeElHbkt0QnZtMm8yU3p4ZG5RLXJlWV9NdFU2Vjljd2tmZzlBVkRETG9wWm5IUkNvemZTTk83c2Zz?oc=5",
-    "source": "RTP",
-    "ts": 1796464432
-   },
-   {
-    "title": "Trump escolhe Michael Waltz, ex-conselheiro e embaixador na ONU, para porta-voz da Casa Branca - Público",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFhTd0JSM0wxSlJwZWM5aXZSU0N4b0ptRW9TbXhKeVRKUTdzdy04a2E3V2oxZjhWbXdzSExGX0ctWjBXanJFbUtXZ2N3NFE5UmNjOGJQaVV4N2haVmJOM3B0ZEkwdVdOWFpvdGlLWndfN3Q4TTlzR1IzN183dXB6R2cxVW42TkNYSjRLZmY0TkFtVURMUGRLZU9HTnlqMzNIaEFRWnFlcnpEaVhGdmozT1NaVVplRTlXWXRKc3VtM3RkUHVzRE1wTm40SWZQQQ?oc=5",
-    "source": "Público",
-    "ts": 1796459568
-   },
-   {
-    "title": "Ucrânia: UE, Reino Unido e NATO pedem à Rússia que inicie negociações \"sem mais demoras\" - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUE9SOUFkRWZZOFJHNEhfRWJCQjNMQUxtOHlUQTE0NzJTd0pVMmYzME52OEgzV3piYzl0eHhON2RwaWlhMXA4LWFtX0xxMXMyOTQ5cjlNM211VzdITW50a3hkVWZDVmE0VVNuTzNaRHBQMFRKY0JhSEYyN3F6WG81SHR5YVNzTVlBVjFBbHV5OVVGeV84ZjBrODlSNjNyLXB0Y1N3UG43TEJ4ZnVTRjdPYUNrdWp0T2xUY2NuU1JsRC1yM0w2YjZvMmRrWHZQNW1ubGJtcHFB?oc=5",
-    "source": "Expresso",
-    "ts": 1796426139
-   },
-   {
-    "title": "John Bolton, ex-conselheiro de Trump tornado seu crítico, condenado a seis meses de prisão - Público",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVE5RaXBVNlUxVEhaSzEtVVcxUHJ0bG1vclBtdEpRdldJM0tyUDllRC1BS3JZNUhMa1VxNW44c1B4VGZNQVdvV0JfcWQ0emE3a1ZNemJIQ28zT2dhSnZ1bS03QW5ZS3pSdVFyb3FjTTQ5bUZoRzl1UzZBZ1JmTGV2M25jSlpUbHZfUXFsM1RLWFNvOGNsOFJScjZ1dERPZ19tWmFpUmVfdFh1ZjIyVjVTNEo1aVNnSkpBTjk5OHpONUNRNHJSSXhGd1V2TQ?oc=5",
-    "source": "Público",
-    "ts": 1796410064
+    "title": "Divórcio de ex-secretária de Segurança Interna dos EUA finalizado. Kristi Noem vai receber mais de 460 mil euros - Observador",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc3hLck5OQjFJdFUxcUtYNE0wSHlsZEh3VzNXaUJLUkRsMFBadVVPYTRXN2ZfVEdCSUtpVHJLNTJQUFdTdmxSUG55d1A4aC1oY1dZM3pXWTlxbHNOeUZnQ2ZqTDJiMkRtd3RGUEY2ckxMN3VjWXlIbjJocnBXRDYxRHRpZkpIUFUxQjh5NXhJMGFnMTlIUjI1a1p5RkEySG45d3dYdGVEWm5XNnhmRmZiTUlRLTV3b3VXeFFzUUotN1cxZjE4eTIwcHlKLXRWTFB2Z3huYnVkbnd0Yzg1Zmc?oc=5",
+    "source": "Observador",
+    "ts": 1796465340
    }
   ]
  }
