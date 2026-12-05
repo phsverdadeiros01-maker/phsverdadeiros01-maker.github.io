@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-05T00:00:08Z",
+ "atualizado_em": "2026-12-05T08:00:02Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-05T00:00:08Z",
+  "atualizado_em": "2026-12-05T08:00:03Z",
   "dias": [
    {
     "data": "2026-12-05",
@@ -1471,10 +1471,16 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Encontros Comunitários 65+ - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10alBSdjNrM2s1Ny1uQzVXckJBeHVIR1BMYy0wbERWQWw0NzVIcWpKdG5KNC15MmJUR21oWEVQYmR2Mkxjb2NCQkhRRFVORzBWdFVxdy12ZDFWNkJlRW1CMGRuYmVUeTRtRlBzS1ZPX3UxZw?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1796423002
+   },
+   {
     "title": "Voluntariado de Gala em Barcelos - Semanário Alto Minho",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLbXYxZEE4N0dhakhsY1g4SlJmd0xDaWtoTEhiQzdrUHNmUWxhdmd1d09VbXpJbzNvS21xOG5tX0hWWlRmcTR3dGxoTTNaci13NjdZM1QxcWVManZnbkNqOVZNN3VIb2RzaG5JTHVIUkxwamNrUHdLYUI4UU1GUQ?oc=5",
     "source": "Semanário Alto Minho",
-    "ts": 1796416988
+    "ts": 1796416953
    },
    {
     "title": "De Barcelos para Buenos Aires: Capital Mundial da Saúde Mental muda de mãos - O MINHO",
@@ -1486,7 +1492,7 @@
     "title": "Mercado de Natal - Agenda Barcelos",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vRnhVNFFzWFhiSUpPWE5rWTRvTkhWS0ROSzFJQXBRemJxWnl6UVJ2ZXlyZ2hkbDhobjkwWF9sbHlWRE9CdWJISmZHZFZNSF9FS0ZHa1FRbld3YjdmczBZTHJFTDJEUQ?oc=5",
     "source": "Agenda Barcelos",
-    "ts": 1796407329
+    "ts": 1796407312
    },
    {
     "title": "Barcelos acolhe iniciativas de Natal ligadas à tradição dos presépios - Arquidiocese de Braga",
@@ -1499,15 +1505,15 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDFNdU4yeXdYek5xRnJ4dUhZYkd2TUdLMThFdjdxQzBYSFZxalQzdlVHLURQd0JoRHd1Um9MWVp4dm9uUDJTcHNCMFltUlJEYUdiZnEzSUdGNGk2WEdKTEYwQ3hDdHNTRHJaVk5QRjNNYW9RSFpIVDZhY2h3WEI5c2xSb0cwTVgxVlI2dUE2c3JyUWtuUHpIbElpdUF6UjE4dkF3QUtMTzlpNl8ta3JZ?oc=5",
     "source": "Diário de Notícias",
     "ts": 1796397022
-   },
-   {
-    "title": "Ex-autarca de Barcelos recorre da condenação por ajustes diretos para segurança - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS3RQZE5EUFQzZ2RjWUVfbGNVWTlNRUxST0ZRdHFGd2pUWGdfS1d0YTZHZHl4b09sbGVpVEpmbWlnZVZiRXkxcWxoOGVQaGhHR09JYy1yWW84clEyeENUQWs1VUtocDVWcjNLQVRzcDdvVVlTMjVmdk42a29Ddy1SbXVOaGYtb0Qxb1Z5M3pvTlJXTWdwUVgyaU1CNFlsNjZXZlpWWEFHUnpWQVJMdDQwdjMwTGhxc1pySlFBT2pB0gGvAUFVX3lxTE1XU2NvTjZtRC1raHotanEwN2l0Y0oybjBuMFJjMVNUbDFGQ3JfNkJUQm05bTZxTE1pMkllR1BXVDZqVXZQSTlzeFFRS0JwXzV3cm0tVHU5bEFkbFlKY2VZTG9SQmFFakJfU21hR3RTTy1QZnloZ1dZMVU4eG1QcTZ4bTN0RjdPb1JZOEdxd2l5WDdpMF82bW0zZ3hwZ1E2dDN5OXNzUzZSTnl0bkMyOWs?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796336100
    }
   ],
   "esposende": [
+   {
+    "title": "Esposende prepara-se para a chegada de momento esperado - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORTRTdG5VX1l0WnlOc1pQUi1EMXJVbV9VSlVNbmFsZ2k5VFZHWUV6Zkx3NGZ3YUlJU2hZcGdoTEd4MDNpT2s3UURZQVBKSDhQeHc2UHkyZV91WTFzVEZUdTkzUzVkd2xPT0JCYktYaF9odnBCMmYwcjBzRkpyZVRZYnVhbTh3c1I4?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1796429545
+   },
    {
     "title": "ESPOSENDE TERRA A TERRA – Freguesia de Antas – Esposende - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWtIdnZvMTNlZU8xdkM3MTljQVhJOUxfMEMxTjkwTVQtZVN5T2hGUVNfc192QkxlQkYyVHZkXzVYTWdBU0lsZEFkVFB0MktWckFKa2NmblN4aFl5Z2ozbWdueE5lRUNFNlZNZDNmUkZWLVBDRlZiOVc4Sl93UHViNi1sVkNJOENf?oc=5",
@@ -1521,31 +1527,37 @@
     "ts": 1796395351
    },
    {
-    "title": "Esposende atribui mais de 21 mil euros às freguesias de Mar, Curvos e Fonte Boa e Rio Tinto - pressnet.pt",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM19IQ09wZkRXUTRmWHFhd1VoT0plS0VGakVKNUxMNEdxMzV1cFRjNFJnNGdYb3JNM3BCODF4ZlZHcDhBeDk2YXdadmVBVzAwVlV2Y2d0ZzlFUmNnbVotZEJnWDlwUDhNQ1p3NGhWc3FDUUdlUXlJbHBYZ29hQ1I2QUpLSjRwbEZ2eU5KdHlaZXVPOGF6Nmdac0l0TUJabl9QOXZqeGYzQTdKMUIxc0VkeFBpa015Zlp4dlFIWFd1WQ?oc=5",
-    "source": "pressnet.pt",
-    "ts": 1796372663
+    "title": "Câmara de Esposende atribuiu apoios a Curvos, Mar, Fonte Boa e Rio Tinto - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGxtUWltMTFLZkZpa0s3VVphN2pCdXZZRlBud3htWjlvN0Jicms0NENWaVVONUJ5bzdHdG9aTzhsVFdQZ29QR1hzSG1GOE0zLTBtcHJZamhNcjBwVVJ6NndSWi1lcDB1c0tZRzEzdEs0MkFHQko1eHUtcmZacG4tSE9mS0JPbVJLU2pQY05SNGt4YjBzYjNadXdTMFU?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1796369543
+   },
+   {
+    "title": "Câmara de Esposende distribui 21 mil euros pelas freguesias - Correio do Minho",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVpFcWNDbjl5dVVaRnJreVVSYlRZWjBZV0NBUl9VS1ZNM1k0amk3bGtBTGtoYlFsU1lFVllYS0JteUNnMW5oVWx2WFJ2enFzTkV5b2tFYkdKWTdxME0ybDBSeFB5WDBtblFuSW5aRzdvS1hTbldiSHRoa283cENTWmdqNmh0WFp4X2N3Sk1FaUdEQzMwWDUzSWxDNmxvcF9KclBj?oc=5",
+    "source": "Correio do Minho",
+    "ts": 1796364124
    },
    {
     "title": "Esposende: (vídeo) Acidente na EN13 junto ao Burger King faz um ferido - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0FJNGw4WGlqaW9Dbld0S1hTWVlfOEtiZGNVLTFoME8zN2xyaWstbXVUcW1IVWNCWklrMGFEb2FMNURoMXF1aklrQkF4WUo0VGdNYXRJV3VYdWlmeUR0aF9RdUlmdkxHbEE5MFB1bmtrX1VoNVRCQzZxNHExUHJWUV9EcUdKaWYxb3Rv?oc=5",
     "source": "e24.pt",
     "ts": 1796343941
-   },
-   {
-    "title": "Dinamarqueses da NKT expandem os seus cabos em Esposende - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzVWRV9SbkpTYWVCQ19SeS1IbTVTWW1yTWVZSFBQSjFSTTJUYnlsMlRFNVBrVFFZcHMxNkxWTGtKenl1NkdRVjJGNFNPdlpFem9qTTdra0xlME5Uc09uOGxoMDItcDhTMUtNYnhNbEhIZGtsTnNNZHBnSElUWXpYUkRjLTc4VE0yaDJiUS15RWlMT1FhQjRkMzRUUnBMalMxRFFDeFp0YlU?oc=5",
-    "source": "Expresso",
-    "ts": 1796338620
-   },
-   {
-    "title": "Oftalmologia da ULS Barcelos/Esposende estreia cirurgia especializada à córnea - radioondaviva.pt",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnE2cDFtTHNabHM3dG5yTGdaWEJFME9PVjVWV05NVldkVHg3Sk5PT1BtbWxyWDBBZENYWktCdEpGSFZqTzZaMG1oLV9EcmV5RU1XNU04aWYwZzcxeEI3bHB5WVpKNjNQV1pwOWJSYzhjTzAwc2k3V2E1R1gwYW11YW5Wb2Q1djA3NXpjRnNjZVRtNFZEQlNiclFTenRDTTRuTHItVEI3UQ?oc=5",
-    "source": "radioondaviva.pt",
-    "ts": 1796283244
    }
   ],
   "mundo": [
+   {
+    "title": "Vaticano investiga violações nos conventos - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWExqb3hsLUxKWFY5QV8zTF9KcnlqOWRtSHRqUnJGRW1walM2dkNrZTBhQUI2RDgtNllzQUxsVHJKN0V0azNnMDBfMVN4elN0aFRSTWY1NE1fSWZjMzFfeVM0d05NT0w1VVlvZWNkbUdHQ0JKa0UzOTI5MkV0WHlHT3FkT210MHE1dFJXcdIBhwFBVV95cUxQNVhqYXlJOUg5VWZjcUV3UlpKdkNGTGFRN0JIZ3JWNFkyRW0xYTUzWWw0bnFXMXp4b21uTGx5OXdFS01QUTBXVmRHR0U1Skh4RG4tSnV2azJpa2pYQ0tLX2plc2wwbVp2S0hBVFBKZUtTc0Z1dlRDY0s0MmxwQ0tVdEc2X09IRlU?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1796430600
+   },
+   {
+    "title": "Caça F-16 dos EUA despenha-se junto ao estreito de Ormuz, piloto foi resgatado | Irão - Público",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjNBVHpqVEhyRVhZZG9MYkZNa1ZfRFFPb0xfdy1zM1hwQV9KWlpZbDI0VjVQeW95WlJ6Ql9MWDctVWg1UWhqRm1IM2R0dHhmWS1yeTM1MGtkUURndGotOVNkbHl5WlpUZWlYVmQtRGRWOW5Qa3Jzb2Z4azdfNTUwVnJQejFzOV90RVBSRXBVakMzcERjM2tBaDVxc0NJY3c2LWJ1TkxEdFRBamhocU5hZnI3WkwwbXM2?oc=5",
+    "source": "Público",
+    "ts": 1796428505
+   },
    {
     "title": "Trump diz que decisão de abater mísseis russos cabe a Varsóvia - Euronews.com",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWNrR3NDOG4wV3pQZnZ1TnF6VU9mQlZEeWFkcnIzc3J6Y3ZLSjFwOWRYTDA5ZVE0SjRyS2YyQlRfdHVDaUtCZ0YxRDduZVlSTkVmRXFtZzdmamdhN3ZNbnNCNkZGZ0VZWWdwMFpXN0ZOMmRTbnhLd0xTYjYyZV9HWm5XR2k4NjB6czJMQ050WXZsLVpDUHN6d3dUUUkyZw?oc=5",
@@ -1559,22 +1571,10 @@
     "ts": 1796410064
    },
    {
-    "title": "Países europeus estarão a usar Roman Abramovich para entrar em contacto com Putin - Jornal de Negócios",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNUhwSXo3bkpnUkk3b2RDLWJTYWtZZGFrOVl6LVB4Sl9rSGN3N3lHbGk2cXd1cE9tX1VJWldwY1B6WjY2Z2tRcVEwdUJuYmE1NUxwVmNYYTZSd0FyaTdIWXVYbV9VNHVVdTZFQ2hIOWc2N1FuTnpoSEhIRXpDa21VVUZUbThsc3RsX2gyT3Q4RExsb0kyelhsTlY3RHBhdzZNbXFtVDNJUTJjaHVaX2sxOHRfcjVDcGtpRThZajhKMDU2R05KUHNCa1pB0gHEAUFVX3lxTFB4aXVkNXpodjI3OURaTDVvcDkwcmVsUUU1QWhXT01HdW5BekpJOEhvdF9LTFotcVppWk5XSWlvNU03MmlicEZuUlg5RVpzNTl6U3B2eU5KaVBPdkdVa2NmeTZUSzUxSUZlNUszLVRWLWZ0RnU2RmZPem1oWmFZa1Z0RndqaW84OXBhVVd6QlRwWTdpNnJRNUZMaEpxZjhIa3FyckxOWW81cGdNODNaWTBkV1NrZkgyTmUzWG1IWjVtZWw2anA?oc=5",
-    "source": "Jornal de Negócios",
-    "ts": 1796409104
-   },
-   {
-    "title": "França expulsa Andreas Malm, detido na véspera de conferência na Sorbonne - Público",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU0JTc2dScjRJd2xST2ZyakJpajM3RU5WellLb25LUzNFU2RjemJPM3d5clRXLXNHVFh3V1BlZUhNaE5XWUdQbVB6clVmc1BwbnNHSEFtMjZUZGxkTFQwS05VSF84SEpNUmxKUktsUmhLb0sxbG5ob2pQbXVEbXdtSjBsUjQxeThTaVpKR0tvd0V5cXJaWjZVQnVHUFBObXBzZ3RYWFJFbFdOc0ZELTJIVnVrSU5mOFdMc2c?oc=5",
-    "source": "Público",
-    "ts": 1796404767
-   },
-   {
-    "title": "Rússia convoca embaixadores de França e Reino Unido após divulgação de transcrição polémica - RTP",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUJsMVREVWlQVlN0R3VWWnExdVRlRTBrQkdrb0RVV3l6amZreU9abkJGbU9SeVZPZkt5bTBHVzRfTTBHVXh4VURaNXBmd3V1eHlRZHcxRWhab1JjUkk3TW02MXQxSTdIRlpYLUFpeEdJWU5TZ29kYTZxaUdBcFgxcXVqenR1OEdOUmgzWEoyRW9QeXh4ZlI4TmhnYUtmSDZaVnVwUk9VWE5ZeHBLYThiTVZINmN3V0MyMTlxSWo5QmJLMmU2UnR0amhMMlZ1NUE?oc=5",
-    "source": "RTP",
-    "ts": 1796395885
+    "title": "\"Outra vez a falar do que não sabe?\": Ventura e Leitão Amaro em bate-boca sobre 12 milhões para não receber refugiados - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQT3llY19KcHloeXJ5anNjbjExVmpkcUJoRmlXVUxSdnJHSmJoOU9Xcm9zNzdXcjdPQ1hWdDhCYUZGQ081OVFfYkFqUXZyTk43R25ucEw3MDl1ZlhqTnZodXZ4M0RJbHk2UnpMRTFaNXZWVTZlUGVGaExvRVM5eVN3NnN2dlQwOTE3ejlqZ01UTkp4UUhwbzZscjlGRkZzM0R4aVA4OF92ZkVjd2Q0QXZ2aHhhRFpDTUxMY1FNbW5wd0VIUU0zMUlCbTc2Wk1sTU0tQVhNUUV2Z1pxQXZ0T3NMeWZOaGZXNHdTNTFPaVhZal9hS1pKTU1PZWtmNUhxMjNQNnc?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1796409635
    }
   ]
  }
