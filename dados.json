@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-06T14:05:14Z",
+ "atualizado_em": "2026-12-06T18:00:15Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-06T14:05:14Z",
+  "atualizado_em": "2026-12-06T18:00:16Z",
   "dias": [
    {
     "data": "2026-12-06",
@@ -1632,6 +1632,18 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Em direto: siga a transmissão do OC Barcelos-Sporting - Record",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3c5TS1uYndybDVBcDJCWldJSFZjbUdfV0c3dmZ6b083TWpFRGJsQWNrSGt1aUxZSDFFeUNBYlp1T0tBOEtTQUJGem5SV0c2eUpLa0VmdzhQOG9UQTZ0ckRpeTlrYUxuelJXQkc4WkFWenNzaVlNZVFIR2xVd0w5QW9lV0ZGcDg2YkFwNnVxSEVlYm52cDBBdG5RemJPak5SYVM1ZHpOcFVNNG_SAasBQVVfeXFMTm93OU0tbmJ3cmw1QXAyQlpXSUhWY21HX1dHN3Zmem9PN01qRURibEFja0hrdWlMWUgxRXlDQWJadU9LQThLU0FCRnpuUldHNnlKS2tFZnc4UDhvVEE2dHJEaXk5a2FMbnpSV0JHOFpBVnpzc2lZTWVRSEdsVXdMOUFvZVdGRnA4NmJBcDZ1cUhFZWJudnAwQXRuUXpiT2pOUmFTNWR6TnBVTTRv?oc=5",
+    "source": "Record",
+    "ts": 1796577600
+   },
+   {
+    "title": "Presépios que unem, gerações que partilham - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR01iZ3VxRGxWbDg3MnR2TmZLOTdyb1ZFaENFZnEwMWZBNVY2akRLcXlyNW9yNVc0Wm1VQVNrVVgwTFltVWFwQzY2NF9ZSDA5TWdRemFtNFpNaTFLcEM2N0h4MlpRWHg4anBfMHNibHlVVE9WMDZ0bVhLVXNWVVlsYWhxb3lxNnM?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1796574782
+   },
+   {
     "title": "OC Barcelos x Sporting CP em hóquei grátis na DAZN! | DAZN News Portugal - DAZN",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb2MwS19MSWI1LXlaRUlDYnBOX2FVUS1OZ0dGVkdrdDRmRjhpNmhCVnVQVzFZZWY2UFRfZnl3a1MwZVlkVVE1LTVleUtTcFFjdVE3MHpxTTRNYWI4OVhPcUJGWXhaUnBjZzlBY3BYVkVVd0JlYmZ0VnNGY2pSTjRBdU1MNXBoOWFtQWFqSHRyTDV3MHFPa3UtQ3RpbHl1R1ZfVDNEZERSX1NIQnAzaUEtOHdXSTN0dnU2MVBqOVozZk9xdTg?oc=5",
     "source": "DAZN",
@@ -1644,12 +1656,6 @@
     "ts": 1796562157
    },
    {
-    "title": "Natal Ecológico 2026 desafia comunidade educativa a dar nova vida ao Galo de Barcelos - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUN5VkFCdUFDbk02QmpkY3ZQMUVzRzB0UTlvU2lkUEZkX0dyV2RHZWstTTFjaENlV2hVbWM0RVhrRmRWclpXTGgzNUF3SWotNzVRR29fRFRfOWlkeV85aVJtekNPYXN0RmdlR3BsVi1Ib0VKQ3dOZldMalhWQlRCUDdzanpCel9ZaHdWWVR4NGk3LS1tVnRMaldPNkhoTXNPbklMWXY1ODhaV01aRFhaUmZkb2h0VTlqcmNfVDdRQUM4a1ZpaTZ3ejBCNU1yUQ?oc=5",
-    "source": "SAPO",
-    "ts": 1796549700
-   },
-   {
     "title": "S. Silvestre de Barcelos: Triunfos de Nuno Fernandes e Ana Caldas - Revista Atletismo",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU1dta2ZyNldqeF9KLWloTUh6QjZkQWV5VDF3ZVpnUWxMank0X2VGVzIwcXp5dVRPOHZYeTR0WjRrNHZvZDFHQ0N5a0x4SFVjUzBNWk9tRkxMN24yMlBYcWNYNFY1MWE4RVZteWJVWkNaazFyaEtlQ3NIdGs5RzRtRDZhY2k4U0ttZjdwTTJwT1VWSktkUmd1Wg?oc=5",
     "source": "Revista Atletismo",
@@ -1660,15 +1666,21 @@
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Sb1ktUVIxR2cxbFpXbjRpbUw0V09lWG41ZGs0ZGl5UnNxSWhGc3VxTi1xTkpjSGdicGJhR1FUZ3hjOGoteE85STlaQmkxUW1ndkRDSzctYngyOE0xUDN0RHQ5NFRDVzdnWEVxMGVCN2tub1ppRnFJVA?oc=5",
     "source": "Agenda Barcelos",
     "ts": 1796537057
-   },
-   {
-    "title": "BARCELOS POLINIZA - NAS ESCOLAS - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EdDVFUVhOejVPVmNVcFliZ0pkeVZMM192QUdYeWdSSjdRV0JFb04wRTZ1RGVqdjZHQnBRS0l6SnJKdXREd0JwbllYaWFWWDRreU9qU0gzanFKZDhvQzFMdzhhN2hnWHlCX0JVZjlzbTRZd3ZCeXBZ?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1796523222
    }
   ],
   "esposende": [
+   {
+    "title": "Esposende vai ter ambulância do INEM a partir de janeiro - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbndtQzI0WVdJVnZpaFZ0TkMyR2FuaDZ4eXhJa1I4eWZEODQyc3lzYm9CRDRHZ05VUHZmaHlPd0M3dURtVGFVVGxhbkQtU29aVzBnQWFLMzV2d0VTNkxlMUVEU3J2cXpael9VZUp5TUowZXl3WmtqWDZCQzBTeHEtRXNKZl9Fa3pjSVZFT21YNjZGdWtfSm1DcmpFONIBkAFBVV95cUxNbktWbGtTd2d6ZDFyWmdFMXpFajFST2FRSnJaZzJTUDVvLU5nZ1lOSGxNUXB6VEZtcUxaVmpqQmdhLVIxLWd2ZUZESjdKbWFlNG92ZTdXelF1ZDQ1bmU4YjJGU3cwaXRrZUk1ZjR6bWx2cmlGX3B5MkpPamgwUWVDNUoxamlKRnBjTlpYanBzbUQ?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1796573520
+   },
+   {
+    "title": "Esposende distingue 132 atletas e destaca investimento anual superior a 800 mil euros no desporto - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVQwTjlvaW9JSkZUY285OW5EWE5JdzZPNXZIMXl5eHQ2aVNOM0hLQ3BHTUllZU45VlV4WU53eTdVdEI1cFNJRGMtbW1rWTkwOHNzc2Z4dWxCZ2RJMnRDREUxVkU0OUdaNzdIM2lCZ2Z1MlhaTWFnVC1xdE5ZOWpvN2RwWWpDTUdqTWJSSmxMZnBkZmZ4SU1PYWQzZVA4Sm5XaDdTTkxFN01waTZQMy14VDFENU1BWVRK?oc=5",
+    "source": "Braga TV",
+    "ts": 1796571646
+   },
    {
     "title": "Mistério na A28. Homem encontrado morto em carrinha de sinalização - Notícias ao Minuto",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1pqSnJMY1RuRkMtWDlzX3JNTVVIbWdfeVMwMVN2R0ZCYXJISEJvWjd2WmtNWnFQSUtYTC1EcGFlQ1FoS3pJcVNEaXdzUmV2YWI3Nks5SzZ1SXNfaEJuSThob3g0S1hDTEVXTG85T29nNnhOMVY0RkROQWN3SDg2TXdaQV9fZUdZMmlhb1J0ekVoTTJfM3g3OUM2ZFhFMDhabi1mS2hHOWx4WXpXeWctRmJR?oc=5",
@@ -1676,22 +1688,10 @@
     "ts": 1796559720
    },
    {
-    "title": "Esposende distingue 132 atletas e 21 equipas na XVI Gala do Desporto - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXBGYXJjdkZPNXZ3THNWOW4xRW1iNkVXWk1wSUlYSGZfdTUtUkp1TGJlMFVzeVI2NXdubm5xQ3NPTzQzVy1BbFNpNFo2bUFTODFUQ25nSW9Rd0gxTzg1MXA5dUFMS3ZSeGp4cEIxdmx6Vmstd1JaU1pHeDI1UkM3bXhZR0s5VlhFcjZLNXZka2EzNDIyQUJnY1NvOUlJZ1MtVFNrYlBpRjBjU03SAaABQVVfeXFMT1I2SC1fV21jV3RjZ0oxUTB5NkU3aWFMZFIxQjFKZ3BFTFZGYS1uYUNsMDR3eXdvNEExU2Uxb2pNT1Y1THBFUUVBcThmeHFrMkxueU1kNXZGcGhncEkyYy1WVlpUeG12NllfOXFEWkpaT0RjS29uVzhmNzhoRGZ2U0pCbXJoNkpsSFhiNjZQWmQyaG94b0MzZEtyVk51NnAxbw?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796559000
-   },
-   {
-    "title": "Esposende investe 150 mil euros na ampliação do cemitério de Apúlia - radioondaviva.pt",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMlp2U3p0VEtKSkkzR08xbloxVUFmTnBjVWpmQXU0LTEweUV5Zl9HWXhoY3psdndNTUpKR0RJdzE0Q1VKeXhDMnFENGJ5R0hSWThIRy1hZUlTMzNQbnZIMmpqVE1rVFZTMkNoRzBwLTlvVFlrWWdvNXNnQkxVNWZXYjFvQ0c5ZHhmM1gyX012REg2aS1oWHJtcA?oc=5",
-    "source": "radioondaviva.pt",
-    "ts": 1796483301
-   },
-   {
-    "title": "Boletim Unidade Pastoral Esposende Sul - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnVm5hNjM4QVBBYmxEVS02QnVoS0d0anpyM1h0Nk5yQVBZYlZWOFJUc1BXR04tRElGZHVXRVRMblljLWNreGVZdXdVeUdJU3gwX2VTNFJZeFByLThkWjdlMzBxeENJakxkZ1NQTmN6NnRJalpTM1g5ZFZGOA?oc=5",
-    "source": "TV Esposende",
-    "ts": 1796460437
+    "title": "Boletim Unidade Pastoral Esposende Centro - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaXFWeDNGVzRaSS1oU1NRNHBuMXBSNU9Fc2JlV0NfSWFvRzJUU1czb2F3VGpENW52Zkxld1N1dUtWN01YR2pBQWgtZmJITmNPYlUyZFl5TVl2RnhiWHF6RmZzVXlVeVVsUVJpcDlZQWt2NDJfMzBjcVhWUjZndGN0M1JqN0RMb2hVal85Z2RBOTEwYnc?oc=5",
+    "source": "SAPO",
+    "ts": 1796455440
    },
    {
     "title": "Município reconheceu mérito dos desportistas de Esposende - radioondaviva.pt",
@@ -1708,34 +1708,34 @@
   ],
   "mundo": [
    {
+    "title": "Alemanha anuncia reunião com oito países para tentar resolver guerras na Ucrânia e no Irão - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORFd4UkltaVZYSmM2YlhVUkRTQ01CMlFzaGJjYnZQWENQMHJkeEVmSmlzZ0taNFRNdThjUDgzQXd5VVFPRjJOZjNyXzFidlpGOVhGZWVGT1hHZktCM1g4OEFxUGVqX1RuQnNIUXpGMElwcWJma3NndjNOMEJzSzVyN2gxcE1xMzB6eTFvZFVqdlZQb2Ytbkttem9TWEFjYXF1WU5VLXl4MXJIRGpVQzR3Ym9pOEJQQ3lPbmhkTC1Za0xSa01KbGU0NzlyTTBQRlVkOTVkN09PNzhzSDZ4dVJNdU4wYXNaTHdvSGR2UjdWZVlVYWRrbjBIWA?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1796573943
+   },
+   {
+    "title": "Feijóo negoceia \"prioritariamente\" uma coligação de Governo com o Vox - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZWFWNWQ4Y3NBUUQyWGZkanZKdUxqMEx5MlhOYU4zd1dOTkN3cUQzWnV2bDEtT3I3VFVPUGxXdTkxNmhhTG96SWE0RVY1M1BlSnExU0RlV0NpRkJpME1QbFlnNnpoUXVEUkpuR24zNS1zUzVyTGFRaWVyemFVd0J1MWF1SUVPUVNKeUM4bTMwNmVjX2F2VTI5dFl5b3VaZzFGLVJGX3lJOGJDdWhDTGtDVFFsa0h5Zw?oc=5",
+    "source": "Expresso",
+    "ts": 1796564367
+   },
+   {
+    "title": "Zelensky apela aos parceiros para ajudarem a Ucrânia a defender-se depois de ataques maciços russos desde sexta-feira - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSFNFTXEzYlV0RVNjUEw3cGxVQ1g5NmJjS040Ri0wczI3Wm9TSnhjNS0zUGFoemNzZnpJekJWbS1hcV9XbWNyR25KRDZHWHRDcWx6N0RwcUtRWk5jc1ZhbHJMYzB0MlFmSmF5dE44eDFMQUEwN1BlRVVCV1ROX05lZG80ZEhwa1JjbUFzV0JfejZpSHFWN01fSGZlbjlfdkhZNUo1ekVtWEZmRElDdHB4dXVQMFlCZkdITnh1YXhETU1ndDBXc3RyWGJISVZOYnZIYTBDWWtSX0tHMW1TWUcwTEl4ZlRZVl9taHdGNS0yNE9SU3hGMHZVWktQMkJiU3FT?oc=5",
+    "source": "Expresso",
+    "ts": 1796563476
+   },
+   {
+    "title": "Israel anuncia morte do chefe militar do Hamas em Gaza - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTDFzdHVuaXlEWTA2LWZGQ3RnU19KM2MxRUo2M2NDUlFUN2t3UE80VGRJNGE5cTFjTDFfc1JCMEpubm5jd1RtZmpmRWw0TEJ4Y1BNYkNmaEZheDdvbm4weURwV2hzSGZMSmljRmRqbmRtb1AzOEd2ZTE1cm9QNFZKcDRZdHpHVDNNVmgySnktVmdSazh6akVFbzE1ZER4OUhmQXMteVBrRERNTlJXeldsN2RlSUVLOU5t?oc=5",
+    "source": "Expresso",
+    "ts": 1796546372
+   },
+   {
     "title": "Comitiva de líder da oposição venezuelana Corina Machado, atacada, Delcy Rodríguez, apela à calma - Expresso",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa1lBaThMb05oZWJnaDBIdm9qRlNlSklhYnVVZUd0Z1dZWUpQbmhpNHA3NDBiQTZpcW1VVkVONURVdXl2c19CcmFzeERfOU9LR1JQNDRRZUZzQU9UNUJseFV1aWFRYV93dmE3OWJPbHRMNDJpYV9oYzZLWTFEVmlhaFlDb3RUeXFwbEt4NVVGYTVrUGtEX3pHTVFWVExlQ3czclFFcEZWTVMwN2UyRExiMnhrcEdGNmpVOHpScHhxdG9XZFlkcTY0aVhSX2ppSHRSbUFWSEZ5UldnMzV6MGdmWGZ3?oc=5",
     "source": "Expresso",
     "ts": 1796545975
-   },
-   {
-    "title": "Alemanha devolve à Grécia quase 9 mil artefactos roubados por arqueólogo Nazi - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGRmaEFVSnFndDFsNjl1T2pTRmZxbVY5WnhHWGhpanBrN19nRWpYT2Q4WDVYVVlmMzdrUEt5V3BCYVZVbmJ1MTluQXNIbEF2R0doWHZ0dUd3Q1M4LWR1emVzWGMwbXQzT1dvLWdROVo0UUNJRDl3cWZNNVRkZU5Ha3hZWUdpMGhMOG5BOHJxSzZvXy1Da28wV0RVaHAyUGZOUjhJaWRCLVlveDJKOTdQUWhOT1BERkp4WnlSWkxvb1YtSHBEUWZXR2EyQnNVQ00?oc=5",
-    "source": "Expresso",
-    "ts": 1796510058
-   },
-   {
-    "title": "Exército dos Estados Unidos executa Nidal Hasan por pelotão de fuzilamento - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkl5MU14NTloc2JxSXRGdGFYUE9KVDFoVDl2V19XZWREd1J4WHBicTNpRklNNnBpRzhITWVUU1N4MXBUbUJ4T3pFc2VkalBqSU8yR2pNSWYzRnR0UWpDblpLd0Jpb0RicGQ2ODZBQTdoZ3FIRm9xQmNuUUpLbUxFcmlmbDJLSlptYVFTSU5ZT1R2NFhBVDF5TTIyUHgxQVNlUDl3X2lLQ3AzY18tMVVnaThORjdKdlR1aXd6bWpCTndDN0toM0E?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1796499347
-   },
-   {
-    "title": "\"Deliberado, cruel e absolutamente cínico\": Zelensky critica ataque russo à praça de Natal na Ucrânia - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOR3o4TERzQlpVMmRnMFhsQ2d2MjVYNDZ2RlJBdWx5VmRlVmFXMWM0STE5bVNJSjFYUnNyNVRUQm9WX2lFd2pQblYtZjhHNW94bFBRMEVTWXZ2Q210VzZvekZvUzZ6REx4TWtGQVFXTGNsU1lSQm9zXzB3U0VfZ1cxaXp3RDJNTVlDTlJ1R2sxQzk0WVJLcWc5MTUyRTB2TUtKb1ZCMkEtSXJLQkw5eEhEMUNmZkJnN3FXQUhfeHZHRktHMnVOSVFfTG9HNGRHSG10SmpIQUZjd01OXzUxcWpIQVZTYnVCS0dadFNZcXc3UDFNRlJRWEVtc2FSNzFyZnNPNUE?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1796490452
-   },
-   {
-    "title": "Guterres defende direito do Irão a enriquecer urânio e navegação livre em Ormuz - Público",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOWl4NDh3YlBZUUlDME1VMllXT2pkSm9Ta3pLc2JEeEliZi1JUHVXeEVRVll5OS1TTnpHX2lMbzJWQjR0REJjVXpuYXFDTFRBU0dhX0M5R3JCN1FiaUJIUDN1VGRxRndaZERDclljT21RVkxQNEZGZGkzcWZDdXdhS2FkRzN1dl8yOXB2c0JqaUktMVBLa3FNVGJMZkJWUmd3dXpaT0tFdmU3TjVJQTExYURrc0RKMnBfWmtLWS1GRVZxdjg?oc=5",
-    "source": "Público",
-    "ts": 1796488490
    }
   ]
  }
