@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-09T12:00:15Z",
+ "atualizado_em": "2026-12-09T18:00:15Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-09T12:00:16Z",
+  "atualizado_em": "2026-12-09T18:00:16Z",
   "dias": [
    {
     "data": "2026-12-09",
@@ -1632,16 +1632,10 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Barcelos decreta Dia de Luto Municipal pelo falecimento de Júlia Ramalho - Fama Rádio e Televisão",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3UzY01PQlFiZ1VFNlpDcXRpTVFfUktVZ04zTTNCb21Cc0ZLT0xad3BTSXlyODBkeUdEQTRjcVdwNFozcmpkYk1qQ0dKYmFIRnk2UnZFQ1FNUFRGU3JnOUlneWJLdzVNcmZyNG9aRTVyX1VlMkVMS1l3ZjY0bVh0R2xfSXd1YzR1MU14REV3dVhjOTBwZTR5QmJ0SXhGQWlQMF8yMkVFUlpwMFgzd1ow?oc=5",
-    "source": "Fama Rádio e Televisão",
-    "ts": 1796816925
-   },
-   {
-    "title": "Atleta de Barcelos brilham em Tomar com oito pódios e segundo lugar coletivo - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRGhoM0xIdkg1alRyc0w0RmJkV2c5WU9KZi1IZDB1R0JuYUtqazlRU2JpUjBFVzFrYS1vdnJpbkNYYlQ3bnZJX0FYX1NnaWNpbmhnSGx6NEJSSkJRemstTnM2bzdTMjN6LU9Hc3dsakhOeDNiSnpmX2lvSHVLUjdEUDZQYWxUanFWeUlUTEZiczQ4SXl2TVZMaDJCOWI?oc=5",
-    "source": "Braga TV",
-    "ts": 1796816372
+    "title": "Presidente da Câmara de Barcelos decreta um Dia de Luto Municipal - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHQwUTlBNDFzbV9VYU5kai1sbTlTSkZ2blBrSDlYT0VIZHZxakZwTl9YazhCaTFZWjF6ZzFDeWNNRkZ2QlVKX1p0eVNsN0hMTXZHNGxINHdrd01xdTBfak13Zk9RYV9JRjZnb3ZxcGstamJ6YU5SNV9rOVBXc1YzSWxrMHQ5NEp2LWpPc3lCMHM?oc=5",
+    "source": "SAPO",
+    "ts": 1796836440
    },
    {
     "title": "Câmara de Barcelos acolheu cerimónia de entrega dos Prémios de Teatro PALCO DE TERRA - Município de Barcelos",
@@ -1650,25 +1644,43 @@
     "ts": 1796814024
    },
    {
-    "title": "Nuno Fernandes venceu a São Silvestre de Barcelos - Rádio Vizela",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3UyZS0yMXNGOUV1SXVOSHpKc3A2MjE1NXNHWUhrZllFLWN6Q2RCNlhiNWZHcUZOWnQ1OUJxdGVEVklNS291TjZQY2tLaWxWM0c4bWNIQWcyYzg2UmlVMEd6OGRSczdGQnltUHczSjVrb3VIT1ZtS2RqNkFPRzQ1NUt2SlRhQ242c1lRUEl3?oc=5",
-    "source": "Rádio Vizela",
-    "ts": 1796803260
-   },
-   {
-    "title": "Ministra da Cultura lamenta morte de Júlia Ramalho: \"Deixa uma marca singular na arte popular portuguesa\" - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeUhsbzFYOHMzeTA1V3k3dkpXeTBtQkUwb2o1VWJUaXg5bnlCXzFpZ0l4U3FSMXlaRTlyR2dzek16RjQzZHNhb0RmQjl0bXhERko3a1NMZ1ZENUtfQV91akhpVU41UWVyeDhOajN0bS1kT2RXZmZCZFRGYVpNUktOSEdDeTFOdFF5X3pnMDFVcnFxRGtRYUkyd3hvMFVEOGdrUlZqeldwUS1zbFZNUEdKaEpjSU81MDVURE5acWlBa3JJWE1KVzlqRFhHaw?oc=5",
-    "source": "O MINHO",
-    "ts": 1796765880
+    "title": "Barcelos: nova ponte liga Arcozelo a Tamel S. Veríssimo - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5M2lGMDQwY0VEd0VXWGI1bkhaM25LemJMVnQ3RGhfQVI0VUI3eUtySDhsLXlBMDlHVzk2ZEx2VmVja0d6N1E5UFAzcGpBZHpfTXJ2Z2k2Si1ZWmRoTmV0TWlFNk84RE8wNnAxdFVuaWwydw?oc=5",
+    "source": "e24.pt",
+    "ts": 1796773901
    },
    {
     "title": "Barcelos tem nova travessia sobre ribeira das Pontes - Jornal de Notícias",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTUtYNFRPbm02MFJGem1TNlZLak4ybEgwaXFIdGJsS3JZelYxMWVPOG03MlpiOThseU5TNldzd0lkMTd3UVhiZ2FPZjRrdmVYcjViVVVHUVlIOUdsODNyX0pBdkxiTEY1UFRSOFlveXU0X2ZVbTdQODlxN09YQTFBc1dtS3F3cE5KS0NUenlKSEZpcGdVMnfSAYsBQVVfeXFMUHlxX0w4dl85TTQtNlJRMVdIZXdCQkFnMGVDRkItQ0kwZHZZNkpRTjJ4WXVCNHEtRUdVUEtpR1Z5YjU1Tm1IWEYzV01oeFhIQlJ4dVBQZnJGbGtLNllJVk5relJRcXhSbHVUWUMyVDFxWkpfTkR5cVExQVgwSWExbThkRTNZc1FlZVJHYw?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1796763780
+   },
+   {
+    "title": "Barcelos inaugura oficialmente nova ponte e travessia centenária passa a pedonal - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDA0NE9HMWUyQTFLSlF4SEZ5VUVCa1lfR0ZrblA1U29uT2xRSXlTVXdReU80Rk1POTc0aVBELS11dXloTjd5c3VQS2VXOXhJOWZ1NjJxN3NWd0ZieVBxWjF4RTFyWFN6WkRRV1FFZy0xMVVYOU1CMzZTeGpwNUlhc0gtUFlOT0VrUGJJNFpYUVNNVmJ1bjZIejZPdlRiWlQy?oc=5",
+    "source": "O MINHO",
+    "ts": 1796755740
+   },
+   {
+    "title": "Iniciativa Liberal quer esclarecimentos sobre segurança da Ponte Medieval de Barcelos - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDNXSDJHc1lldlRZam5PRngxZ0tyek9STXN2LV8wa0E2dDYzdXRDUG5YUFdhX3haTWtTcF92T0p2aW0zMG9IV1JLQ1ZyTjE5OE1YZWZmcG9ueGdTUlNPaF9tU0xZeTFLcVhoNHJOQ19qUTJfXy1uREJtTTBYemFDQW5wNm1Lc1U2a2t2ZzVjQ2FGMXZZWlZ5bVNrTFVYZzVydjMzR09zeno?oc=5",
+    "source": "O MINHO",
+    "ts": 1796726460
    }
   ],
   "esposende": [
+   {
+    "title": "PSD de Esposende retira confiança política a vereador",
+    "link": "https://ominho.pt/psd-de-esposende-retira-confianca-politica-a-vereador/",
+    "source": "O MINHO",
+    "ts": 1796832372
+   },
+   {
+    "title": "Esposende, um ano depois: Que futuro estamos a construir?",
+    "link": "https://e24.pt/esposende-um-ano-depois-que-futuro-estamos-a-construir/",
+    "source": "E24",
+    "ts": 1796820126
+   },
    {
     "title": "Faleceu Cândido Dias Miranda - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ELXduLTlmSENLNkowMG5qZlFMaVhEZFhsXzFRbG9aMlZyZUZtd1dpVGRqZzU2OHM0RDZyRjZNbTcyZzc2RjVVeVAzWEh6UDZxV1pKTTBnRWRScmRreDhzSkh3YjhzOXJZ?oc=5",
@@ -1692,50 +1704,38 @@
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaTJNbkZVcjJCelIxT2diQzBNSjl0NU1iOTEtX0ZMYTRKWkhwSEpqWjA2aE9fMTIxdXZVNlMyNzNaUkJWQlJKc0xudHJBRnl5TFVLZ3RpVEZkQkM1VHE2UldFUEJXNHhSSjNCRnFndnM2NWYzVFRPa3VfYVRpUzV0WVZhY0QwNUFnZnJrY2RmVkVmZw?oc=5",
     "source": "radioondaviva.pt",
     "ts": 1796605386
-   },
-   {
-    "title": "Esposende: Homem resgatado após cair de mota de água na barra do rio Cávado - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80STJpR2JCU1lDNEVncTNCcTZpdTN3aDRkOURQNjd0YTVycWNhS0JoVUQtWXNiSjdUbWc2R2twYU8xRTlVNTdUTkhoX1M1bTlicWhHVmQ1MXRJR3R6YnZobTYyYmZXLXBnZlo4aml3a0ZLM1B3c2lR?oc=5",
-    "source": "e24.pt",
-    "ts": 1796601621
-   },
-   {
-    "title": "Esposende vai ter ambulância do INEM a partir de janeiro - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbndtQzI0WVdJVnZpaFZ0TkMyR2FuaDZ4eXhJa1I4eWZEODQyc3lzYm9CRDRHZ05VUHZmaHlPd0M3dURtVGFVVGxhbkQtU29aVzBnQWFLMzV2d0VTNkxlMUVEU3J2cXpael9VZUp5TUowZXl3WmtqWDZCQzBTeHEtRXNKZl9Fa3pjSVZFT21YNjZGdWtfSm1DcmpFONIBkAFBVV95cUxNbktWbGtTd2d6ZDFyWmdFMXpFajFST2FRSnJaZzJTUDVvLU5nZ1lOSGxNUXB6VEZtcUxaVmpqQmdhLVIxLWd2ZUZESjdKbWFlNG92ZTdXelF1ZDQ1bmU4YjJGU3cwaXRrZUk1ZjR6bWx2cmlGX3B5MkpPamgwUWVDNUoxamlKRnBjTlpYanBzbUQ?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796573520
    }
   ],
   "mundo": [
    {
-    "title": "Mariana van Zeller: o sucesso e os perigos de Na Rota do Tráfico | Podcast - Público",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSDAwTkdBajMzX2tyYXJLMmR5emFTVmZmSk9ONVRfQWJTb1VkQmM1UnBzRmduZmRnVmRFQl9ZUUQ1d3ctei1yY081UlRnWE5aTm04d0dDaTZEbGFVVFFhMVM2UUJ0VTFXem1BYnI5Uko5OEdrRjNlNXFRdE1pWE5UUnR2MThTRHQ0Z0VvNWRmaXZsbzlCZjgwbnluVHNpVkRZZUh5N1lR?oc=5",
+    "title": "Putin diz que Rússia será vitoriosa e vai impor as suas condições - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY3RVNWNTQ2IwZ1YxZVpBZjRuc0J0UGkwRHpXaWZ2VXg0VlE5bW5lZVJEQzJyMkRMWGZ0NTdvRGV6RXRYb3NyRzZmcnpPc3JoYUpzTVB2ZkRZSXVoZjN6UWphYnRlS3ROWVZoeHlHY1BuQW5tLWJoQ2tBTHBPcG1vQ1JBSTJZUXpuYkt1d3cxS2xaZ2RUa3F5QUNvZjI1cWF2RU8wYWZYaXDSAZwBQVVfeXFMT2xRVlVxdExrM0ZpejRCX2NuZEVoeFdFNG85d0pidzV1endlRzgyMnZ0YWxPaWEtZk1KUXl2dVZ5QzI4Ny05ckVEYm5MTnpnU1RoZ3VwbXk1Ynp5TUh1ODdrTkV3Qlc4czhHT1FVaGgzV29CVGdrU0dPWUFrZDFLLXZvNTFpdlc2YmlwTkdSUXVPTXJIRzNIYUoxb2Nl?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1796827500
+   },
+   {
+    "title": "Alexandria Ocasio-Cortez prefere Senado à Casa Branca e abre vaga nas presidenciais - Público",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlFCMU9jdXUwMlZtOUwxVTdZSUVBZDVTU01neHVGaGR4TnNTc0V1SUJJbndMYXhfdDI0ODBlYXJSXzhoc0l0MUlkS1liazdjUEpReU9nQjNnRjd1Szc4SEhmMEpoRHpud0pXZlMxOU1qdnJMeHU5VlkwOWNKUDNxeUtORHhHeHMtSjFDbnp4Nlo4YWp1bVZiR2g2R09ZNXk4WjVJQTVSS2prRmViRGRCSnJGaTQ0dw?oc=5",
     "source": "Público",
-    "ts": 1796806800
+    "ts": 1796827189
    },
    {
-    "title": "Houthis atingem conhecido arranha-céus em Riade e fazem 13 feridos - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNclVJS2x0UnE3dWNQcTBPMkRsTHdyQVgzVFd3Sy1NQk4wRWVYTU1IaGxaamthQmdFQ0trZ0dlN0xPbGZHdjRwVGJGWmVEd0QyYzZoa3BpbWViSEJpU1JWLTNBZzBveHBlOHBEU1haUFBfQjh6S2dNR3RZX0ZBc1dpMGVQSVd4UnlGSUp3QjhiM0NRYUI4bHFwOGtCbDQ0X3FLNjV1dVEwMVpGX1lKcmhETWJDeUVDdkZKREdsaUx2RlpubjNacTVsSg?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1796799602
+    "title": "Islândia alerta para \"ameaça existencial\": colapso da corrente do Atlântico vai transformar o clima da Europa - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOV05oa2xEcHhPUDJNZ0p4LVBOYTE4RHZ4UTJVbjBxclk5bW95X2YyZjc4RHRVZk5QbkktLXBnQzh3bGhvcV83QndVbnI5dHI4Tlc0Rms5YURIb1ZldEM4WWl4Y2I0eWgzdEJGcHNqMlZzY01Gc2hqX0VITWUxSmN6MUdNV2xSR0dmY2k0ekRmVWVuVHJqUkVpdE1tQmtZalcwTElYczNBbzVEV3QwMUJFUTU1M1hqbDhLbGpfZkVDX1UwbjE3UjJCbjZkT0ttS1QzYV81RHY5Y3dwaF9LOUhjRlZid3lhRUdENVZhZ0pTSXhES24xUG5EdGxPV1h1eVFVNUZlcEU0T1k3NGQ3NFlDREpQZm9zUXNqV21xSGtIbG0zZw?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1796823859
    },
    {
-    "title": "Democrata Nancy Pelosi despede-se do Congresso dos EUA com defesa das classes populares - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZnNhNVlkVlJ3b00wd2w2SFlpc2Y3TUF2UE9sRmdsLW1Pbi1XSlVHZ1hXUnFQZklJeG05NjFJZTZnVEJCZ1gyNlVFU2p2SnpLV0xrOUt2MHRUZzhtelplcmJvLTF6WXg4TlZ5a3Iwbkc1bDNGM1JtQU43dmszVXBaYW8yNkhqMVpJTkpid3c5UXAtazZyeU82cDhhOUJ6aEtiTUpHZEhUMG10S0ljdjZXUUFvbExrOHBVV0I3emMzZk1WMFHSAb4BQVVfeXFMTk52ZnRhbEFZU2ZUV2JON2lOd0F6UVFKZzRvMjdvSFlzd2NHZlRWNmNqQTZmZm9YZHdNUFBfSkVWc2o5MWNmM0tBX3FGQm8yZDNOZzduUzByU0ZfVzhXX01lOTJqY1VtbnBaUkZDTExQWkZldnZWd0I2TVpHRDZUTUdxcXp0RnNnaHF0V3FGMHRhRlRicTQ1XzJ1aWhkaldLcVBGTWVsTVBkUWQtdGNyWDFmQXNGX2dRbUVxUExDUQ?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1796793540
+    "title": "Supremo confirma absolvição de Dani Alves em caso de violação - A Bola",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajRFZVZENkt1OHFJbzhvR2tBa0NYQndnTXVsMVNSSkl3SV9DS0FwQ1l4WXlyN2lGZ1FuRDNNTTg0dGNlYVpVZ2xPRzlVMkUwVE10TWVFRE1qTTBTbVZfSDA4MVZVRllFT3JDc0s5azlyZGI1X085dzBua0poNFVjUXJrVGxtS0RMbHlpTHNWTXdmNmdfcU53MmR2RnF4Y1paNVZRMUU1c29kRWwtRVl6Ng?oc=5",
+    "source": "A Bola",
+    "ts": 1796820900
    },
    {
-    "title": "O Muro caiu, mas a Alemanha continua dividida: a AfD foi travada num estado e vai governar noutro - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcDVGMThBdWxGamg0WDhUakxsTmVObHV1aU44cEpzUDAwRzBSNmlpX0hja2FuMlpHV3pWUXhCU3E4c2d0YktSMU1sSzlJakV4RG1pMU5PQnBnejkzSHpEMlR2RjRVWGxiMkYyYURsZG5nYmZmbGdELXQ1d2VITmpPcjE1dWNUOXc5UVk5NUVjZE0xRzc2bFhqSDNCNHhWWFUtN3I4bFZieWFIUXZxV1dsdF9RSDJEQ3hoVUo3bHdSTTI0eFRvU1NNQ3RkMVFLbjNiRFVlLTBKdThpQ0li?oc=5",
-    "source": "Expresso",
-    "ts": 1796768084
-   },
-   {
-    "title": "Alexandria Ocasio-Cortez anuncia candidatura ao Senado e afasta corrida à Casa Branca em 2028 - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLVc4UDF3dnV6X3BzSEc4ZnRKdE1fRHFpRHNNUFlPbjVvVHUwYmtrMjhtR2N2bHhXOVd1QVpwX1hWalNORG1Jd0lhbG9jZThTRmU1SWNnS0ZHb2pmU3NaeU1sWXVOejRzcVFNU005cGpmYVZXQ1BoZGZtOU1ydUNUZWw2cEFpV2lwdXdXTWVRekNTUlI1SGJzWUFxc3VIbFFlODcyVGNNUWFoaVBOc3lSTUVHWUE2QTVLc2Z6ZDRKWWtyby1mVFp1LV9od3c4MU03TjFV?oc=5",
-    "source": "Expresso",
-    "ts": 1796751350
+    "title": "Sánchez recebe Feijóo na próxima segunda-feira entre acusações de \"deslealdade\" - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ0hyaENLa2pfUExDdFpKX3hYcnNKOW5EOUJtOElHRUYwXzhzcjB4eFdhYnUxRWpGdHFfbmtzaGZlVmc4MGZTS181Z09lRlY2MWxpd2toeWRUM2lFd0VDdTRUZFp5VXgwcjJrcktaMERCRkVqN0NWMzA5LTJTM2RsTDVJR01pVkhycy1DNEJ6RzVGeE1QRnZUZHc2aGFGVjlNTDlXNHpaMzJwcmlmX1hDQWFUSXhSc1JGeGRaNkdWa2NkemJXQjdCMU5n?oc=5",
+    "source": "SAPO",
+    "ts": 1796819340
    }
   ]
  }
