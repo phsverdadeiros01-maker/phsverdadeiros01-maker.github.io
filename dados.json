@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-10T12:00:16Z",
+ "atualizado_em": "2026-12-10T18:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-10T12:00:16Z",
+  "atualizado_em": "2026-12-10T18:00:14Z",
   "dias": [
    {
     "data": "2026-12-10",
@@ -1632,48 +1632,66 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "New in Barcelos: já chegou a primeira revista de lifestyle à cidade - NiT New in Town",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFNzTXRFUEcxSE8zcE42YWxkS05jaEZNdnN3anVBYUgwUHZDOFlQaEliQUEzaVlNel81eGdFODNNX2xVM1pTcTRncXpUN0k2UDB1azRNVEU1YS1KTEZiZVRPMVhlUW1TY21haTBpeWl2NV81SXJMMTJEU0laN2NldlN2TThnYWc1SE1QQmVURjBWMDJnVWdtaDNvLVViMFdiMzg1N1dJLVBBZmZG?oc=5",
-    "source": "NiT New in Town",
-    "ts": 1796899440
-   },
-   {
-    "title": "Barcelos: Amigos da Montanha levam 40 utentes a semear biodiversidade",
-    "link": "https://e24.pt/barcelos-amigos-montanha-40-utentes-semear-biodiversidade/",
+    "title": "Barcelos: Incêndio destrói três ecopontos em Arcozelo",
+    "link": "https://e24.pt/barcelos-incendio-tres-ecopontos-arcozelo/",
     "source": "E24",
-    "ts": 1796898239
+    "ts": 1796925030
    },
    {
-    "title": "Sanjoanense prolonga fase sem vencer em Barcelos - Labor",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZk9qMEJsTy00bENoMXdIZVdpakhwQzE2M25RQ2FnM3RNVDVXTzlpNjJrZnVsTUViSmRCZ3czOUpSYjREYW55UmY4d3JHWklvbF9uaUpjUzRuaHJpSmZFcVBiY1RMZHcyY1VsNU1Ecnl1UExuVVQ5dnZ6TzlwSGZxTFNHNA?oc=5",
-    "source": "Labor",
-    "ts": 1796893293
+    "title": "Barcelos: Jovens de 18 anos dão vida a presépio de 200 metros quadrados em Courel",
+    "link": "https://e24.pt/barcelos-courel-presepio-200-metros-jovens-18-anos/",
+    "source": "E24",
+    "ts": 1796924805
    },
    {
-    "title": "Barcelos: Jovens que fazem 18 anos cumprem tradição e constroem presépio movimentado de 200m² - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUk5iN2JQUXZTWE55c1VtT3ZMMGs1TUZUcWdOVjJOZUsxSG9rQXRMQ0c4TnZyWV9wV0ZIUXNKenFCS2NPbTdXU2VMTWxzcFZyLVdqcG1oTWtGY1RpTTMtdU50aVRXN2p5anBlNTd1c1BoN25jNlQwMDZMbjhRUXE3LWthNmdGMDFZT2Rlb0RfVkVmZEpYM0hLdGFraGtFR0phU0JCVWxZclYtVDNHeFZadDdZc2d0NFE?oc=5",
-    "source": "O MINHO",
-    "ts": 1796854049
+    "title": "Sporting: Paulo Fonseca não conta com 'reforço' para o ataque em Barcelos - A Bola",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0hMd3NjVllSMHFDTGtTV3pKdlBWcnd6T0tvRGJiT0l1c3lyY3d4bS1UcVRpd1IzOHdDVVk4d1p3c2puU3lPcGlrRUI5S09fV2FfU3V5N05CVGVMa09CeFMwWVJkQ1ludk9WdVdSLXI3cW0zajFVUWpuSmNSSG5fcGhnTVZGRWFvTkJnUzl6ZExDejdkRmVpa3RBZ0M5aWNpLU9aSHR5aFp2cU1Yd2RtVU5SWlZHQ2lKWDgteg?oc=5",
+    "source": "A Bola",
+    "ts": 1796919120
    },
    {
-    "title": "Presidente da Câmara de Barcelos decreta um Dia de Luto Municipal - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHQwUTlBNDFzbV9VYU5kai1sbTlTSkZ2blBrSDlYT0VIZHZxakZwTl9YazhCaTFZWjF6ZzFDeWNNRkZ2QlVKX1p0eVNsN0hMTXZHNGxINHdrd01xdTBfak13Zk9RYV9JRjZnb3ZxcGstamJ6YU5SNV9rOVBXc1YzSWxrMHQ5NEp2LWpPc3lCMHM?oc=5",
-    "source": "SAPO",
-    "ts": 1796836440
+    "title": "Barcelos assinala 50 anos do Poder Local Democrático com sessão solene da Assembleia Municipal - | Radio Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQazJySlpVclh3SnZBMHJkWTFheDc0aC1LbXFJSWFUbkNmZnBLdTFXWkJmWlpsWEVWbU9VQUc1ejk4Qzltei16RkhxU042NmxDdE1OXzVsYkhfNHZFNDEteUhiU3RpanEtczlCa3EwY3k3d290S3htczVyTmRKYVowTGNYU1lBM3pjaWtucjRaTFE5RjRNQ2ZUcHRLR0laYXgySXFqVHhlbGRDalZPT25Cd2dTczF0a1hLMEVlRA?oc=5",
+    "source": "| Radio Barcelos",
+    "ts": 1796919054
    },
    {
-    "title": "Misericórdia de Barcelos reforça respostas sociais na região com o apoio do FRDL - Santa Casa da Misericórdia de Lisboa",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGZKTHRFR1F6T0lhRG0waHZ3QWQ1NlJwQ1NSZ3JsSjk2cFh0MGdMbDc4VWxWRmZVczdpNWU4Nl9xeDVQa29yaDgzSklMNS1jTlRNWTkyQ3RNdHhzQlVJaGRTZmtXenBkYWY1QkhBMTBuaW83Y1hoeHpDelUxRkJxN0lpQXpqZDRobzhhUktoVDJyQUYwR1NWNk9LS1F5c2Uzd1hQb055NnFTWXZqQTJCWHBmQ0hhNEJGQmc?oc=5",
-    "source": "Santa Casa da Misericórdia de Lisboa",
-    "ts": 1796827646
+    "title": "New in Barcelos: já chegou a primeira revista de lifestyle à cidade - New in Barreiro",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDdVdk1pMVdKdDVZVkVNLXdWMzRaSzhzS1ZnS2tUSFQtd2p1R1hMSTh0cE9KMHFwN0EzaHJkVVhMVXdHV0I1MGV0U0hGTDRycFpvODRtem93Mk5PUHZFSzF6WEwyMFlXNzMzTTN6czQyZld5aGhtNWRmQ0Z1Z245aWVjdm04VkdzRUtiRWZ2cW9qN0hPenZEd05HLTg4eGV3WFJwWnhrejF1a0Vj?oc=5",
+    "source": "New in Barreiro",
+    "ts": 1796916660
+   },
+   {
+    "title": "Amigos da Montanha juntam inclusão e biodiversidade em Barcelos - Semanário Alto Minho",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlpzbzlscXkyX3Z6LVZXNFlhOE4zM2ZncEZrSU4wVUJKVnN6c0FMRmpSdXh3V0ZjS1pOOVRya1dvWTlPcFBnXzVaWGNiZk11VnpmX2ZlS1FYa0FzY05RVnF3QmlYZWVob2lRNU1LY1NVaWFid3RsV2tWdXhFUzl6SFFJYTItZlNxZ0JTVnpDWk5qbGZNUW54LWtRTkpMelNCM2NJaW5GVQ?oc=5",
+    "source": "Semanário Alto Minho",
+    "ts": 1796897862
    }
   ],
   "esposende": [
    {
-    "title": "Esposende investe 246 mil euros para reconstruir muro de defesa da marginal de Apúlia",
-    "link": "https://ominho.pt/esposende-investe-246-mil-euros-para-reconstruir-muro-de-defesa-da-marginal-de-apulia/",
+    "title": "Esposende: Cuidador volta a ser condenado a 16 anos e três meses por morte de idoso",
+    "link": "https://e24.pt/esposende-cuidador-16-anos-tres-meses-homicidio-apulia/",
+    "source": "E24",
+    "ts": 1796925054
+   },
+   {
+    "title": "Faleceu Maria Adélia Monteiro da Silva Afonso - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByTmlJZXh4bldRSnhNdHFsaU9PaEh3MDBMajU4N2dQMEhNcFhrRmRhQ0Vfb2pYSVJxc2tqTjFEU0xjV0ItY2xDUmY5eURPeHd5OWxwMi1ZZ3k1dV9UOUotSWkxZlhGVmw1Q21fLV96UlV6LWNCcmRRRlZ2YTYxYnM?oc=5",
+    "source": "TV Esposende",
+    "ts": 1796923778
+   },
+   {
+    "title": "Esposende: Ciclista ferido em colisão na ponte de Fão",
+    "link": "https://ominho.pt/esposende-ciclista-ferido-apos-colisao-na-ponte-de-fao/",
     "source": "O MINHO",
-    "ts": 1796899970
+    "ts": 1796920839
+   },
+   {
+    "title": "Esposende lança concurso de 246 mil euros para reconstruir muro da marginal de Apúlia - Diário do Minho",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSThVTEdmYmtPRFI4YW1lbXd4Q2V3TC1uMWE4ODZ6cGI2MUVsSjR0R19aM01xeXNQVU5EcXhZOV9jWkZ1aVpyTW1LNEVyMXlDZFUtSjdkREtnblZVekVQUzZ6RWVxQVlMWUlMNE45Nm5zUkxvQU5tclF4YnZGU0hTR29xT3BUbzV5bk1ycUtpMnJRM09YOGpudVI3WTZyQm93VlNtTndSOVQyUk5NTjY0ckNXeU9fZFlLQVBTMlJhT25ocEtkYjVmUF8zY2VJV0VpaTdoNlItNWk0SF9jNDkySTRQVS02LXZ6NTg40gHwAUFVX3lxTFBoR1kxQVRqWXFLVU1Oekt3MDVIRl9iTVVlUHZCcHk5REt6QzhfTHVSa0k0SDhtMFRUMFNIMUl2cDcxNEZab3czWlUxYzF0NDBaVmJDdEdPZmxUcllpUjdsYVNfTnkxRmxtbVRaYU9BQzdiamI2V3VvUG9WZG5oSUdOb1ZzMUs4WllDZlNLMmFlaFBXOC1jRHh2RWNPV3pWTHVWMUZzX3JBSlRCTlFkRVVxV2d1Xy1BVzBBWXl4djBRSkNHTmQtNFZnNV9GTmc2NXkzSmNSdkI5Q1dyd2ZJSjBPemVuTXhyMHdSaE94NFVITg?oc=5",
+    "source": "Diário do Minho",
+    "ts": 1796910120
    },
    {
     "title": "PSD de Esposende retira confiança política a vereador - O MINHO",
@@ -1686,24 +1704,6 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zRUpKTEhiWmRxQ0Mta3ppc1dXbzBWYjhiUnJjQ1E2UF9ydDhIVVFqRnNjNnpRdHVTTlR0NmlUODNQbGhHWVV3Zy16RVhBdF81STJkTmlwUUd2dlc3Tk5JQjdDeWswNGF3U1JIX2JuNzZVU3Q0V1QyamdR?oc=5",
     "source": "e24.pt",
     "ts": 1796820126
-   },
-   {
-    "title": "Faleceu Cândido Dias Miranda - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ELXduLTlmSENLNkowMG5qZlFMaVhEZFhsXzFRbG9aMlZyZUZtd1dpVGRqZzU2OHM0RDZyRjZNbTcyZzc2RjVVeVAzWEh6UDZxV1pKTTBnRWRScmRreDhzSkh3YjhzOXJZ?oc=5",
-    "source": "TV Esposende",
-    "ts": 1796809623
-   },
-   {
-    "title": "Esposende dá mais um passo para a criação do Provedor do Munícipe - radioondaviva.pt",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTFueVlMSllibGdJRDZmTXhRbXZBcllXWlZpWXlNZmxyRmdjeF9oOHV5REtBOHAtVXJVOGtSNUIxM2J3cnpKQWdQM2w3THVOT2F0enZFOFMtMnFRcEZGbFlGQmx1NWpkbXBkY1JEWXhvMy1BNVoxS0ttSTM0UWNieF9WRGdyaFlLREVFMlZNTXo2ejIzV0E?oc=5",
-    "source": "radioondaviva.pt",
-    "ts": 1796780963
-   },
-   {
-    "title": "Atletas de Esposende reconhecidos em mais uma Gala do Desporto - Correio do Minho",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcE9tOVhMck5NbUlGTF9MM1VIUkRPVjQ3X19JSlY4Zm5DLUk1UnNfYzYzc1ZNY2IwbTNDNGJEZWFaUTF4Q3N2ODZ1TTl0Q3lqSl9FMkFDRkJRUFpkdXl2N04xcWp4bXUyT1BRTGhzYVU4MVZNQVFjekhoZ3dBSGFyZkxNZVgzLUtYM2UxNEtkQk5Sakl2OW90SDZjRXEtR2hwN1lNNWpVRQ?oc=5",
-    "source": "Correio do Minho",
-    "ts": 1796661675
    }
   ],
   "mundo": [
@@ -1711,31 +1711,31 @@
     "title": "Putin ameaça responder a ataques a navios e acena com poderio nuclear - RTP",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSW9NcjRhZE5iOHc5THlCX05OanhQeGtGN0ItX3FuWmlRUTVGMUtQdnpoOUwxZU9FNlJaSWdsZWRrZ3owRzF4R0pjRF9PNUhPdjE1Nm80bFJBdHhZNHR2QWFDYktyUTRKMDBQNFNIRjlvRDJVSjR2eUZDbUpvMmJEWnE3YVNGMENhYnprUndQN05SZjlfdWQ1TngtY1JneEJ4bkx1Z0syZ25BcG1EWm1xZ013?oc=5",
     "source": "RTP",
-    "ts": 1796902044
+    "ts": 1796913119
+   },
+   {
+    "title": "Polícia incrimina diretamente Marrocos pela crise de Ceuta num relatório apresentado à Audiencia Nacional - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTlhzeTdZX1hIYTBkZnZ0NEQyVXhveFo3cGhlYXJtSEhSbVRFUU9PYkE1N21fbXJjZWVnamhEMTZ1RmdyWkdwUXZxdkc2VWZodDVLbDdndHpmOWcteFhUY281UlFpWkNaN2VHckx4ZG9RZXZZVEZtS0dZeHkyVEhaaTFnYklpZ2dyVENkNWo4dGQyYkxjNEVwdnlPOFZKTENpb1RvVnNnR0V5dnRqckFFZWxlQU1CUzBMazdPMkc3TmdtaTQ?oc=5",
+    "source": "Euronews.com",
+    "ts": 1796910569
+   },
+   {
+    "title": "Precisamos de falar mais sobre casas de banho - Público",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0b1NnWkRTUEVDb2NYNHhXb0ZWSUJwUmZWWXRuOFdydFJJSVAtQ2VjTDNEZV91SU5KUWY1OUp0OUU2Y0c1dXNmaTB2S0NGX2YxeVVrUmZTa2pTZzEwZGc?oc=5",
+    "source": "Público",
+    "ts": 1796906668
+   },
+   {
+    "title": "Copernicus e Met Office. Novembro foi o mais quente de sempre e 2027 pode ultrapassar máximo de 2024 - RTP",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHl2bWJva0pqYXV1cGVfckRVOWc5T0lMNkFfU2gwU0ZBQ1hVQTVqc2diZ3ZFRjBvTFFUamo5T1dydE96emhTcUFiSHAwVWU5YnM4N2pVV3JiUkxURmZTaGY4bTFIRXl4bWdYOFNCQ2o5ZFVnVUMyeXhEWTJoV1dtYjFNSjJWU01Uak1kV3o3WFdTS3dNOWpuM1lmVEV6eW4yUmU0UFVteW8xSEJWVENMeXAtQ2F1MWhHRHRlblhJZ19hS2xVSHVpNVVHaU5SVjNWUlFSb0wzcTI3dw?oc=5",
+    "source": "RTP",
+    "ts": 1796900771
    },
    {
     "title": "\"Passaporte único\". Acordo facilita mobilidade de exércitos entre países-membros da União Europeia - RTP",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3d5cWZ5WHI1eU9PcHhHNmlrZGxEQzdtTGNNQjVlZDNNMXU4bnVLYUZrYWV3aXZDdTZYblh2cVBVUWVYR1QzWEVkckdxRVdQMTNIWFlHb2lnYVluUWNLX0Nkd3dGQmd0N1ZPcnBSSDZfN3JJaFJCZDNybTBoY0djaGUtX2ZNWGJSU0tZRDk3WV9kTjJhZVRFY1RsLUZHLTBwOHdXXzVza1A0Rl95bjJJQTFfOUpWN0ttbS03cEtFY3BMQWFRYTlGd0NERm9CVjRlNlplMw?oc=5",
     "source": "RTP",
     "ts": 1796898111
-   },
-   {
-    "title": "Rubio acusa Zelensky de \"ingratidão\" após declarações sobre envolvimento dos EUA na guerra da Ucrânia - RTP",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUUZQYVJqLWlEU0ZlSkJtai01MTF6XzliTl9wSDhMLXdhWVd5bmxRTWRKWlJTRUxjUGdYcjJTLS1mRUNBamtRcHphTWxSZjU0dW1GNUxZREJFcTZFTUppRUZINlVGQUk1T1ZfSkhkaTV2VTZJWW1DT1N3RTFrMU9QSmx5eXR5OXdHb0ptaWk3bHozaXhSdV85VU81aTFPd0hYQ3ZVdWNhUWo5NXZuS3M2UWlWVWtMUkdZaFhCcDl4eFdrYVZrV3B3dzA2Yi1GNTVGMWd6ZTJhejhidw?oc=5",
-    "source": "RTP",
-    "ts": 1796891366
-   },
-   {
-    "title": "Nobel da Paz que levou Trump a sancionar TPI entregue esta quinta-feira - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUEd0dEN3MnpxS1FQNE5xU0Nnb01tUVFIbGo5b0NpWGEwdXdvU1dndnBKQnJ1dmRXTl9hY09wQ2JUX19xc2lyOXc1MUE2RVdFd3JHUE1hOHE0a00talVueGwxaE5abDNMSm1PSjZvMEhfbHFJR3lOZC1qTWl1cmJmWVVQanhUdkZyazMwUkVvaUFVa2FFMEJUV21UeUhRQVNkYTlIYTg0c1dSbHE3YzZNc19XODBoUdIBqgFBVV95cUxPVEdXeHdFU3RRVl82c3NOUjdEM24waFJFUnhob09FeTFJempTTlF4bHNpTkw3ck53VHE4aWxlTXRrRkVHeDV4YWRqaFRuRHBlenJBZWtpNk1xb3FFYkF3aXpiczN1dDNZbmdCN3NYVGJuT3J4UlB6WmtyZ1RnREh5SFBsMkhUSDdhUGo5b2ZFemJGNjVtOV8zRWFOaWZNSGtlZ0dOVy1RcmZHdw?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796888520
-   },
-   {
-    "title": "Rússia quer tomar toda a região de Zaporíjia, EUA pressionam por negociações de paz - Euronews.com",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekVValhOMjgzWUx2Zjc5eVAwRnZrNXp2TTIyQ3llLWRlSS04QmR5WWdnaXdkWURobFpLd0tSdkJyVDg5QmhJZmtWY0dsVm5fSmw2dG1aTWFwOFkyb1E3WWVwR04wRDlqV2k0eEJMc1p3WE5JR29za2lKUUJ2c0xsT0tfTG5IRW5TU25vaDZCV1JqQXdPaTJwZXpRNnZCQnp6S1dRSzBlLXpwTTVHaG5OX25kb3JvV2xW?oc=5",
-    "source": "Euronews.com",
-    "ts": 1796884272
    }
   ]
  }
