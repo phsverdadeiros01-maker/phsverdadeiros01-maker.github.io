@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-11T12:00:13Z",
+ "atualizado_em": "2026-12-11T18:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-11T12:00:14Z",
+  "atualizado_em": "2026-12-11T18:00:14Z",
   "dias": [
    {
     "data": "2026-12-11",
@@ -1632,54 +1632,66 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Prata da Casa volta a ocupar Barcelos com consoada musical - | Radio Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0RNRk9QYjFXTmUzeEFpQ0d1bkV4UnpvSEhZN0pIY3RJRTlkTFVGRDFxeUZRZDB4eVBrdWktZDYxTWxQX2ZfODN4VXlmTGRSaHRYM1pCZXdpWGtkNWJkbmdWWjFpb0piamotZXdmRHEySVN2eXp6UmhFaEhBVkh4elJ3cWo4MWdNUngxYg?oc=5",
-    "source": "| Radio Barcelos",
-    "ts": 1796986759
+    "title": "Barcelos:  Mostra «Para além do olhar» junta obras de pessoas com experiência de doença mental e peças do Museu de Olaria",
+    "link": "https://e24.pt/barcelos-museu-olaria-expoe-arte-para-alem-do-olhar/",
+    "source": "E24",
+    "ts": 1797010000
    },
    {
-    "title": "Consternação em Barcelos pela morte de engenheiro em acidente na A7",
-    "link": "https://ominho.pt/consternacao-em-barcelos-pela-morte-de-engenheiro-em-acidente-na-a7/",
-    "source": "O MINHO",
-    "ts": 1796985639
-   },
-   {
-    "title": "Rasto de luzes no céu do Minho: (vídeo) lixo espacial de foguetão avistado em Braga, Barcelos, Esposende e Viana do Castelo - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01SmVWSzRBdUpMdy1qTVBCb2I0aXR6anJ3NERQUnZIZHZvRmlUMkpEdTlEYWdhZ09rZnZKS3RLSm15Z0NBN3BpdDd6TkhWN2Q4SkVjLTYyTjVfVlM2c3ZjN3MyQ0t3RHJCOFZGRm45TE1ZQ0dLenZV?oc=5",
-    "source": "e24.pt",
-    "ts": 1796950997
-   },
-   {
-    "title": "Hóquei em Patins: Benfica e Barcelos brilham, dragão tropeça em Itália - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOam0xaEliekp0VXdwUUhFVHRGbmJMNmRvY09wVVViNzdDeVlseUtwNmxtdjl3aHZWTmlqRF9IZDIwVFUxYVY3aVNsM1dGbERYd201MHlWVUo1ZEM4UFRNZmJrdTcyUDdRY1ZyQm5UWk93SmNJYUZfb1haOUhvMjM4T3BRamlBZTVtYUFQcFh4aXJvYTN4clB6V1dJTlNnd1NyRl81MVlrVWNFYkptT0RzatIBoAFBVV95cUxPbFZRWW1PLXZCWE91TmFkSlNRMF9MQTFid0czM3huaWEwNHJBYkVBd0gteEQ2QUhvZU5Hcm9FWVJMR3p1R0lQQzMxT3UxNFZ4eUEyaF9mYUdMZW5PUE9tMi1PSk1SQ3A0QzFwZUUtT3lGTWRqQ2N5RTVXZ2w0TVFGVVQ3RVlRUy1zU3RjemI0MTV0eV9xNHVwYk4xTFE3cGVV?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1796948820
-   },
-   {
-    "title": "Agribar Natalíssimo - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiSTV4OWJfaTd5U2lRSHlvbDhGbDZ5RGJtRGE1dUpIQ1V6WkJDLU9PS1FpSVloSXNFMVlOd3pCSDF3SEY4V3NJNVU3MXAyQlVTT0RrYTNBWTMxWGJkQWJ3dEFfV29uNTRBakE?oc=5",
+    "title": "cluB – Clube de Leitura de Barcelos com o escritor Paulo Moreiras - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkFZSDhsTU5ZVUpNSmxaRHRZYWpYR2RNVWl6bDlzeklwb3Z6U21qVjRjNVp6NURZai0xMnk5Y3lWSVB2LUkyNXEzUE5McHF2VmtTYWZzMk9mSFY3aXh3bTF5elEtbVFQdDVWU2tGNVY1Q2lSMlAzMDlaamNMOTdvRGVZYVdpXzh0dUhkTzlSOExzVlZtVUd4N2VnbGt0RW5DRmRHYg?oc=5",
     "source": "Agenda Barcelos",
-    "ts": 1796932546
+    "ts": 1797008875
    },
    {
-    "title": "Condutor morre em Barcelos após sofrer doença súbita - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGVCVTRxZUZjdXRWTERqaVAydXg2S1BaYmxMU3VVbzJCR25XOXRyY20tRWpwNWRxVGJtM25zVFQzLXZBdGpkY2M3Sk8ybVZWVWEtd1JuQ0oyaGRhYV8xZXAwNHplZXlaNThURE5pU0tQZ251dkZOVXQwWWdGVGZZbjJsVTBLajB2THNhVkhHN1pxTDU1X3h1btIBkwFBVV95cUxOV1FRR3JTM0F5VUNhNFphd2NEMVJSZV9BN1haVVEzb1pnbXFGOVMxZWVBbHBmN3NaM21ZYXVYZjk0cmx1MGpLYUxPRG5iekthTU5WU3VvWV84MklpSVZKM2Nta19rZUtLOFUzSkF6dXBaaXFNekNoSEV2cG55ZjUxNkduZlktUnc2bklIWFMwNlNDVDA?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1796928960
+    "title": "Luís Pinto: «Sporting com três centrais em Barcelos? Não acredito...» - zerozero.pt",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1VDbVpvckY2YkF3cDFpMU16cm91Wk93aXd5QzZlMV9wVGZtTE53Y2s1cGlKdi01MzlBMXhKR0tUdEpBZS05N25ZX3F0Ml9lVjRlbFIyWTdwS0xkUGNnaVZScDJxNUdIbHJ0RlVuZXBhYzhiVFBZQ3BPQ3YxNUFITUdiOGtxeU05SU5ET3Z5d0s4SEltcjlndndhd3h3SnVfc1dxNURpVQ?oc=5",
+    "source": "zerozero.pt",
+    "ts": 1797005760
+   },
+   {
+    "title": "Conselho Municipal da Juventude debateu mobilidade no concelho de Barcelos - Município de Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmI2ZVNFb3h1N3NGcmpMZkFsUkNxS1JSLXNDcGpydngteng1MDJaZkNjYVVWanktQW8wcWFMTHpzWHZ5b1g3NHRGTEQ0VE9lWWVWaWt2SWc2OXVoaE05YmJBek0wcWx1WVA4eThUb1NsaDNONHlYeWJ2MVRHNDhVSWt6cWcxbHk4RzVwd1pQNXlvVTUzaHc4ZERUdG4xODY5LWRSUzlOOEJVQ0lpN0dV?oc=5",
+    "source": "Município de Barcelos",
+    "ts": 1797005079
+   },
+   {
+    "title": "Barcelos assinala 50 anos do Poder Local Democrático com sessão solene da Assembleia Municipal - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMk9qQjN5THcxUlBVd2paOFQtN1pxeWRsaTFacUJVbjg4OWVYTVRQc1NCU0JlTnRSUEVwZEVPa0dZM08xMWNaNjVwVVFBbGVSY0xMWVE2TzVtOWZZS3lfU2hWVlR6YWhQMm03S2x5bmdUMFNLeTNTNDBuanlSaDhfaXF1Q1A4TVNONnRsOGg1OVN2bWQ2RmdlVVN2ZnpIczhael91TEEzcnpWT0ttbDBRVGduU3VlcnM?oc=5",
+    "source": "SAPO",
+    "ts": 1797003844
+   },
+   {
+    "title": "Consternação em Barcelos pela morte de engenheiro em acidente na A7 - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3BsdFNiMjRQMTZzSWNWanVXajhfdkF4SFdtX1gzTnU2LWlMVkdxMUZZM1JDY2FCNmVKUTdIbnFFMTFCMlplTmpCb3dRSjdoV3BQcGF2OEdWWTUweFRRbzR3OW1IckV4Q0ItTV9Gc2NGZ01LMEU1VHVYbU03THNsbnA3MjNIVm5wSm1JdElxWQ?oc=5",
+    "source": "O MINHO",
+    "ts": 1796982000
    }
   ],
   "esposende": [
    {
-    "title": "Dois jovens feridos numa violenta colisão em Esposende",
-    "link": "https://ominho.pt/dois-jovens-feridos-numa-violenta-colisao-em-esposende/",
+    "title": "Dois jovens feridos numa violenta colisão em Esposende - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yMi00cjNCR3BUejRaQVlkZXB0dWNFeV9NLXVZZkw0b1dwNFAwc2dneGF5NVdOS0JjTTFkMVFZNmlVUXFDaEtuS2J0cDFKVVFjWGY3MWIxd1NscVRhMUpTNlZqX29Ma1hOUjAwQTdoQi1DS0Njay10MUNhUWt4dw?oc=5",
     "source": "O MINHO",
-    "ts": 1796982980
+    "ts": 1796979360
    },
    {
     "title": "Esposende: Cuidador volta a ser condenado a 16 anos e três meses por morte de idoso - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PWmJPMVRMX1hMTlkzQVREcXJZZnFrNE1DMFNxQjhvVDdSV1VYZEhUcjIwMDlIOUFDMGZOZ2liTWFfd0paY040dnhiVVhXV0dMY3o3OHJ6ME5WdkwxVFNZdUJQdDU5djNSVmhoTjdIR3l6N1NiRS02Q0pR?oc=5",
     "source": "e24.pt",
     "ts": 1796958058
+   },
+   {
+    "title": "A28: Mulher morre atropelada na Póvoa de Varzim - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rcWJQT2pHbHBvTTZwaEhLTTlldFR6M01tOExhcDJkb2MtWFdncEFDNlVWWFJkQk5GV3BpbWNZUk9vbkxmSXRBUUk1NXBiOE5HV2NiUXczOTVabGptYkMzRkRFeGtJc1k?oc=5",
+    "source": "e24.pt",
+    "ts": 1796957337
+   },
+   {
+    "title": "Rasto de luzes no céu do Minho: (vídeo) lixo espacial de foguetão avistado em Braga, Barcelos, Esposende e Viana do Castelo - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01SmVWSzRBdUpMdy1qTVBCb2I0aXR6anJ3NERQUnZIZHZvRmlUMkpEdTlEYWdhZ09rZnZKS3RLSm15Z0NBN3BpdDd6TkhWN2Q4SkVjLTYyTjVfVlM2c3ZjN3MyQ0t3RHJCOFZGRm45TE1ZQ0dLenZV?oc=5",
+    "source": "e24.pt",
+    "ts": 1796950997
    },
    {
     "title": "Faleceu Maria Adélia Monteiro da Silva Afonso - TV Esposende",
@@ -1692,44 +1704,38 @@
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSThVTEdmYmtPRFI4YW1lbXd4Q2V3TC1uMWE4ODZ6cGI2MUVsSjR0R19aM01xeXNQVU5EcXhZOV9jWkZ1aVpyTW1LNEVyMXlDZFUtSjdkREtnblZVekVQUzZ6RWVxQVlMWUlMNE45Nm5zUkxvQU5tclF4YnZGU0hTR29xT3BUbzV5bk1ycUtpMnJRM09YOGpudVI3WTZyQm93VlNtTndSOVQyUk5NTjY0ckNXeU9fZFlLQVBTMlJhT25ocEtkYjVmUF8zY2VJV0VpaTdoNlItNWk0SF9jNDkySTRQVS02LXZ6NTg40gHwAUFVX3lxTFBoR1kxQVRqWXFLVU1Oekt3MDVIRl9iTVVlUHZCcHk5REt6QzhfTHVSa0k0SDhtMFRUMFNIMUl2cDcxNEZab3czWlUxYzF0NDBaVmJDdEdPZmxUcllpUjdsYVNfTnkxRmxtbVRaYU9BQzdiamI2V3VvUG9WZG5oSUdOb1ZzMUs4WllDZlNLMmFlaFBXOC1jRHh2RWNPV3pWTHVWMUZzX3JBSlRCTlFkRVVxV2d1Xy1BVzBBWXl4djBRSkNHTmQtNFZnNV9GTmc2NXkzSmNSdkI5Q1dyd2ZJSjBPemVuTXhyMHdSaE94NFVITg?oc=5",
     "source": "Diário do Minho",
     "ts": 1796910120
-   },
-   {
-    "title": "PSD de Esposende retira confiança política a vereador - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CUU01SlBjazVZTFRvdFJvR0NXY2tXZmdETXhZeW1UOEFGdjlLNS0zZjZKMlVMckN4dlNRcUd3T1M2d1hEbTFHcmZ5clpMUnJub2pzQ2oxLTNGZ3dtOEpJdjdmRlpUbnM2RHh4cHFOUEFkQmVQak9aVnhZRjQ?oc=5",
-    "source": "O MINHO",
-    "ts": 1796828760
    }
   ],
   "mundo": [
    {
-    "title": "Morreu Punch, o macaco que correu mundo abraçado a um orangotango de peluche - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWJEY2JLVlVrZUxzT0dxVC1yVnFheHdIdUlnUVlkX3NmZEVfa3lraTI0bmV3dWlWSE9iTHE2czBTVHE5MnJldktEcXZqNDU3dzRhZjduNHhzSHBHaFg0eGg1dDlYSEdxR21PRF9rOVBPSmFLS3F2cWt3cTI1RU4xVkF1Z2N6eTgtLWVzOTFrdEd6NnNYU0xjUG85ajBBc3pJaGxuelpMRW1MOWVnbUhsQWt2OXpjZm5WVTN6MlVUUTJMRXFLN2twR0xGRllvd0JIWEZScVZsYS02TkQ4bXpN?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1796980900
-   },
-   {
-    "title": "\"Do Paraíso ao Inferno\": Detida em Bali, a neuropsicóloga Carolina de Freitas Nunes temeu nunca mais ver os filhos - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeWtMaFNsbjRqbkpkdFZ4MEFuWEVpbTJ4MnlvaVhRNkNlTnF3ejVSNUg1YlkyRjY5bGluNThoanVNWGtrTUZ0UWJGZ3VjZVhVa0dJVjZhclZtS25RVjFqeGNyVjhLM3FteTBYUEV6TXFyc18za2tyN3o3VlZ3RFhUU2VCVlpjdmZobkZOSEpvWE9aS3hSUDd4cUpFZmxOWEhwQ0h6bVVnWHNpc1Y4M0pkaXFycUc2QW0zM3NWMXVybXJ1NFVVWkVRV1I0blRIWGtwUzEwa200NzJUUHJZV2RzSHZMWTBQVDVRMG8wUWYtcw?oc=5",
-    "source": "SAPO",
-    "ts": 1796977020
-   },
-   {
-    "title": "Despesa do PRR que veio para ficar pode chegar aos 2,3% do PIB - Público",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV01UOWlqMWtJOEZzWFRNNzd5c2RhRmRBVVlNVEVWMEdKZ1ZsLUpOSDktYWpBSTZ4QkFTcmoybU1GM0hqUGdQSDdLR3dYY1J6VXZoZE5WcmhrQ010Yjk5RzM4OEdCdk1hR2RMN3BKN0pNQklvdW9WVDEzZGl3VWV5RVNMZXd3VGRlU3pROTRoaFpPOFpMQ0NIVGpOVQ?oc=5",
-    "source": "Público",
-    "ts": 1796969280
-   },
-   {
-    "title": "Alemanha procura \"traidores\" que viabilizaram governo da AfD - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlJtQVJvNG5JenBERVUwVTFhcFBRcU82bk4tb2FIZW5rOTNrNXkyQkZ0bUNGbmtuN1E0UW1Fczl6X1dleW5TTE5CaDR0cXU2N0Q2NTlZNnVrWWNtNHJrdWRrajJLcXhHc3JsM2FaQWRvQk9qNDVCa1dURXlUQzhJMnF3X0NjMWlDb0t0ZFVMVWo3VThVbHp2NzV4aUjSAZcBQVVfeXFMTW84bjNBQXh0S0hsU1QxVXF5Mjc3ZnJFY0U1ZEtFa2o0bjdXTVRzZTFJRGdMV3RzYlJCdnhpbVZWeEl5cS1oYldUT0p4MUdIOVktOGhiSF9Cb0thdDhLV05id0VGTUNSN2pLLVNNMlV6VzhtWDA2Q3ROUl9kNk54NEtyeUlJREtzWGFtY3haMzlVNFozTTFlOA?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1796949000
+    "title": "Reino Unido. \"Hacker ético\" expõe dados de António Costa e outros líderes mundiais - RTP",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdDBMVkRpQVZKc09TYXBxWVk1SkNKVUVTNkU0X000UVA0aUJHb1UtclMtR1ZkREZ1dUhJT0JEaXBIZkk4T1UwZ0F0WUJhc2xoM0FRc1NncFFyTnNQX3Z5NDFLQ1NNaC1jTWgxUmEtS25aamUyY0lRUmpvOWFHaGE5a1RhVWU5WnBkMXRmMXQxTmtjSkdOSlA1S1lGLTMyWENoLVRTcHV4a19pSEdHMUhPRURDMWtfU3ZQdHpLenA0UQ?oc=5",
+    "source": "RTP",
+    "ts": 1797001520
    },
    {
     "title": "António Costa adia decisão sobre próximo Orçamento Comunitário por causa de Espanha - RTP",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzNvbjlmcHZ1ZEE2UDNCMHVwYkFjUXIwRV9FR3dOMTlmdVQwdG9Ia0IzMkVvNmhIbGhzS3l2ZWZIeWJfRXllREF4UVBLamItd2ZaUVp0RHV4OEQ4MXQ2RHBwQkkzQmhVZUVYQmFocV9hRVF0dGhSWDZTbmlHMkxDQUxlTGd4UG1KTjNkQ0NXa1pWaFRuRWtsa3hjbmtvdEwyOEFTa3lDTlYyRkVSVkg1RF8ydVlLakdZcHJ1MXYzQ1NDWjYxUlZzZQ?oc=5",
     "source": "RTP",
-    "ts": 1796938404
+    "ts": 1796997124
+   },
+   {
+    "title": "Japão instala mísseis de longo alcance perto da Rússia. \"Totalmente inaceitável\", diz Moscovo - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWZORktNZzQwSlVYQmVCekhhQUZ3b0JGckxhTkN4UVBGRUV5UHBFZEgwbkt6cmpJQ0d3bkRoY0RwMFJMc1ZjSnZXS083YlJmVm1sUGtON29PQnNneXVyT3JmaGtsMVFvdDhIeVlNYWRPdWhjbnFQclBLVmN4NGtVTTY0S1Y3dFprZUJkTEs3Q0Utb29UREw1NC13NVN4cV9RSXhHM2JHTjBfQ3V1VmxBQWVrTzZEQzdLaFdHZVBncUFWaUQ0UHM4eldSU1FOMnZoUjBZ?oc=5",
+    "source": "SAPO",
+    "ts": 1796994900
+   },
+   {
+    "title": "Portal e aplicação dos Jogos Santa Casa “em baixo”, prémio não será afectado | Euromilhões - Público",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlY3X2lVYmQwTmtLRTZqTzh4elVyTWJXcVdVcUhlTjRtNmx6dktSX0drZm9NMUQ2TnZoVkdZNk9jOUhvLUhzZFNvYW9xdkg5dHRoVXVPR2dJNG5udTZZSWdiQ0tFSTR6cTREYko1cWZJczEwWkY3S0Z1NlNyQ1kyWXRGTG1TQUI2Q0YzTjNCMHVMeXd2My0xcjh3cEJlQ19DT3ZPbHdEdjJKLTJPTHpxaHJKVnJXVXF4WFlEQjg1bno2UQ?oc=5",
+    "source": "Público",
+    "ts": 1796992862
+   },
+   {
+    "title": "Ucrânia: três chefes militares entre os quatro mortos na explosão de carro em Kiev - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYkE1anNnTHdzQVFXQ2NkMzROUEMwVVo0YW5mNlRLVE14NTZ4M2FfSFY3d2FrSXNMdUJ2ZlVrYVA4dzNVTDdvb3VIejVCdmY2T2V5aTFCd3dzSlJTcVdCUVVRQWlMaWN2WVJkMUd3eVowU2VfMGF6REVMQ3ZwbnlvVG82ZURBUVd2V3VST0tuUjFaOG1JMFM3OUMtbk4?oc=5",
+    "source": "Euronews.com",
+    "ts": 1796988546
    }
   ]
  }
