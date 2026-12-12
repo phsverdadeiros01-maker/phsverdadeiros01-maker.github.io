@@ -1,10 +1,10 @@
 {
  "host": "pi",
- "atualizado_em": "2026-12-11T18:00:21Z",
+ "atualizado_em": "2026-12-12T00:00:20Z",
  "resumo": {
   "total": 7,
-  "ok": 6,
-  "falha": 1
+  "ok": 5,
+  "falha": 2
  },
  "servicos": [
   {
@@ -20,7 +20,7 @@
   {
    "nome": "OpenClaw",
    "detalhe": "gateway",
-   "ok": true
+   "ok": false
   },
   {
    "nome": "Tailscale",
@@ -44,14 +44,14 @@
   }
  ],
  "metricas": {
-  "temp_c": 48.3,
+  "temp_c": 47.8,
   "load": [
-   0.6,
-   0.21,
-   0.12
+   0.37,
+   0.17,
+   0.1
   ],
-  "ram_pct": 68.5,
+  "ram_pct": 69.8,
   "disk_pct": 26
  },
- "ultimo_push": "2026-12-11T12:00"
+ "ultimo_push": "2026-12-11T18:00"
 }
