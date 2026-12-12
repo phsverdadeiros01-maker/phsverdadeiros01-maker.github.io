@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-12T12:00:08Z",
+ "atualizado_em": "2026-12-12T18:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-12T12:00:09Z",
+  "atualizado_em": "2026-12-12T18:00:14Z",
   "dias": [
    {
     "data": "2026-12-12",
@@ -1632,46 +1632,52 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Barcelos inaugura ponte entre Arcozelo e Tamel S. Veríssimo - Agência de Informação Norte",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQURlc2VDU05kYnVmU24wWlFNeEp3V0JWQVNKakJJaHN2emh6R01LVE5xWE5jRlc1b1VSTVI5RHpWNXVPSVN4LXJXcDJRb1ZJd05URC11b1NBNzRiN3BseU5iY2lRQWpHbVJuMkFjT09CQ1dBaUowZlR6YXlUVmFpWF9WTXd2dEhLY2RQT3FrTXFDWWRtVC1hV2w0UkhDX2dJ?oc=5",
-    "source": "Agência de Informação Norte",
-    "ts": 1797069851
+    "title": "Morreu Alice do Sêmea, referência da gastronomia de Barcelos",
+    "link": "https://ominho.pt/morreu-alice-do-semea-referencia-da-gastronomia-de-barcelos/",
+    "source": "O MINHO",
+    "ts": 1797095407
    },
    {
-    "title": "Hoje há Gil Vicente-Sporting em Barcelos",
-    "link": "https://ominho.pt/hoje-ha-gil-vicente-sporting-em-barcelos/",
+    "title": "Herói em Barcelos e Alvalade, João Guilherme também já dá pontos no Fontelo - A Bola",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRS1uN1lzdW0zQmNwcjRoelQ0Q1pmRTl1bjlOSERoSmR2RDV4TDJUNmVkNnJQNWJmNDRuaVItdFV1cU9EMnRlMTctanBsVFdnQlFVMEhpV0dSTWpFYTJ1Q0hnbVhKazNUa0JoRjU1YmNTcVgxZmVDN2V3NW92MHkwVmhhRnVSOGNjRmZJaGZwNy00Z3cyMjdzdDdKbFJYT2RFTHNnNmFlS2VoR0NKaG01bVFqQzVWaVNmV0pTWXhYS0lhUQ?oc=5",
+    "source": "A Bola",
+    "ts": 1797091980
+   },
+   {
+    "title": "Antes do duelo em Barcelos, Sporting recebeu uma visita especial - Notícias ao Minuto",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTTF0LWtwQ21LNHd1NDRsTUVvQmR4VGZRYmRIbTluWnlfZkh2em84Mk5FOVRPN3JEVjN2alY3Z1o1OVZvaVFEZzE1ZnFrSnBwZHo3WjVKUk1GQzZEZkNSd0NyNGpVVVp3ZmwzWXhIWjVLTWVXbXlxUHQxdXF6WFJRR0p2S0t2YWx1N3YtVnJCUVF4YkU4SFp1djIzMTBLRU9mTS1MM0ZFdWFzOXF6dWctY3kyMA?oc=5",
+    "source": "Notícias ao Minuto",
+    "ts": 1797090420
+   },
+   {
+    "title": "Jovens de Barcelos pedem melhores transportes e ligações ferroviárias - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbXhfMkk1Zld4N0I3a2VPY3dQc3JEVDJjcTNlRTNZUkx1MGxSUDB5TjJzeWxqcllzWUlpY0RHY0JhS2lBWk5Jc250MWp2SnNUQ1NJbUlkc1lCRzF3b3lpVHlRNkUxalpMTTQyQzdxSVk2QW1DQ1BnZlBNMy1jOU16VzR2WGs5eFJJcld2X3dFZW5FVG8?oc=5",
+    "source": "Braga TV",
+    "ts": 1797086244
+   },
+   {
+    "title": "Hoje há Gil Vicente-Sporting em Barcelos - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxb05QY2Q2eVBNaS1BNUhScnE1bEk2Uk1Od042V1RCT1VYWkVSSVdVZE9IcDEtQmMxZEZRYVJPOGNWWVVWWGsyWUUtZm1IUnJySlkxMEpkdjdJV2lCbnB1ZVRnNmtWbDYtRGF3?oc=5",
     "source": "O MINHO",
-    "ts": 1797064262
+    "ts": 1797060660
    },
    {
     "title": "Uma certeza, muitas dúvidas. O onze provável do Sporting em Barcelos - Notícias ao Minuto",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUFdUbVRyX2pLUmFTV08xLU1XSFBpZkxfcHRXWEpPekNPSWoxQXFvOEYxbW1Cel9yOVRwbmZOOHFzSkZodkVIYktlemt6SEpnclI0WUtZQ3RuZERscE92eEtoU3h2eHlhS3NJVjZhdjlRbGt0M1hIUVVhU0tlWVpPVFNFV2lVd2xmUzdRZGdhRXVPYWVNNXdmelBMNUVEcEd6dHNLd3BkaGVJaGxMT0JyVExOWThlSlE?oc=5",
     "source": "Notícias ao Minuto",
     "ts": 1797060060
-   },
-   {
-    "title": "Barcelos:  Mostra «Para além do olhar» junta obras de pessoas com experiência de doença mental e peças do Museu de Olaria",
-    "link": "https://e24.pt/barcelos-museu-olaria-expoe-arte-para-alem-do-olhar/",
-    "source": "E24",
-    "ts": 1797010000
-   },
-   {
-    "title": "cluB – Clube de Leitura de Barcelos com o escritor Paulo Moreiras - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkFZSDhsTU5ZVUpNSmxaRHRZYWpYR2RNVWl6bDlzeklwb3Z6U21qVjRjNVp6NURZai0xMnk5Y3lWSVB2LUkyNXEzUE5McHF2VmtTYWZzMk9mSFY3aXh3bTF5elEtbVFQdDVWU2tGNVY1Q2lSMlAzMDlaamNMOTdvRGVZYVdpXzh0dUhkTzlSOExzVlZtVUd4N2VnbGt0RW5DRmRHYg?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1797008866
-   },
-   {
-    "title": "Luís Pinto: «Sporting com três centrais em Barcelos? Não acredito...» - zerozero.pt",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1VDbVpvckY2YkF3cDFpMU16cm91Wk93aXd5QzZlMV9wVGZtTE53Y2s1cGlKdi01MzlBMXhKR0tUdEpBZS05N25ZX3F0Ml9lVjRlbFIyWTdwS0xkUGNnaVZScDJxNUdIbHJ0RlVuZXBhYzhiVFBZQ3BPQ3YxNUFITUdiOGtxeU05SU5ET3Z5d0s4SEltcjlndndhd3h3SnVfc1dxNURpVQ?oc=5",
-    "source": "zerozero.pt",
-    "ts": 1797005760
    }
   ],
   "esposende": [
    {
-    "title": "Boletim Unidade Pastoral Esposende Centro - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50cS1uUnRNWGhHVnZHNWV3ckpnX29yOXp3MGdJRFdWUVZSQjk5N2ZfY2xjSjFSTjU2dmNNa3dhd3BOVFpaTGZ3Y3RHdThCMUtJdXdZcl9vblRNWU5OVnYwR3ZnMEkwaURUbHZleXpsR3ZJb05yN2djVFZnTkUtZms?oc=5",
+    "title": "Esposende: Cruz Vermelha de Marinhas assinala 36 anos de serviço à comunidade - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzR3QVdMVjEzUEJGeEtXdEw2X0ZyaExna1ZtaElpM203TDc2cnR0a2xhUXRYOUtjX1BQanFHMWNLUXRCLXFQVnJyMkdveVliOG1fQno0UmdxN18xVkFockwzOTBpWUFhaWNCTFp1ZmhneW5QNUc5Z2tycTZ5MDJTMTZwZ2pGbDhiZDdzYnFFaFdpQ2ZFS2tiX0NlYjU?oc=5",
+    "source": "Braga TV",
+    "ts": 1797087443
+   },
+   {
+    "title": "Boletim Unidade Pastoral Esposende Sul - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WUlZ1cExtWi1xeGJEc3h6OVg3NjJrVVVtU25GR2otSi1CalBLbEowT1dSZUMtUXdKR0hfeWRBeTBJX3JDaDZ1cjlCdENsd0lIWDJzN1JaVmJEMjU1cnhsaGJYZnlScTlaQnZhUURNSGxNSzhsZTVMZURyaw?oc=5",
     "source": "TV Esposende",
     "ts": 1797065397
    },
@@ -1682,10 +1688,10 @@
     "ts": 1797063950
    },
    {
-    "title": "Natal Encantado ilumina o Monte do Senhor dos Desamparados, em Palmeira de Faro - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOandMYmxJVFZTdFZJVnlCS0wySDVlZE83UDVhVjBrY1Rlc2RYQ2tOM3ZRWnZubzFwc3RaY0NxSGNpVW14SXhKMl9FMkNETkozRFdDNVI3cW1HTjg2YndsMy1pQ3JIN0YyWTh5d1Q1ODluc0ljd04wa3laOG1vMmNxTUM1dExiMDU4NDdhOEFpUmFyMFcxMklZZUZsSmtpNWRCRkNmT29Ma3R6U0k?oc=5",
-    "source": "TV Esposende",
-    "ts": 1797031005
+    "title": "Natal Encantado ilumina o Monte do Senhor dos Desamparados, em Palmeira de Faro - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2hrVVZhdk9zNjYxZXYweHBiZDJVZTdlQVVWYzB3VXpkM1BaTTlhZVFaY3NLN2NxcGZjSXNiM0NwMEE4T2t6aEE2MXNJd3RvUVN6TnN0Umt1cEM3dDM5NmRUSWROcHNDTFhQdER3UmhjVFlCMHp3eEVnYVZKNVM1S213SmFNUldxTW1KTjN5ZjhKdzJ5Q1c0VnctOEM3T29GLU5wcDRZbjlTaC1uU2ZaWEpiMXg0Um5xSUhsSUNwV25jXzNR?oc=5",
+    "source": "SAPO",
+    "ts": 1797027240
    },
    {
     "title": "Dois jovens feridos numa violenta colisão em Esposende - O MINHO",
@@ -1698,44 +1704,38 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01SmVWSzRBdUpMdy1qTVBCb2I0aXR6anJ3NERQUnZIZHZvRmlUMkpEdTlEYWdhZ09rZnZKS3RLSm15Z0NBN3BpdDd6TkhWN2Q4SkVjLTYyTjVfVlM2c3ZjN3MyQ0t3RHJCOFZGRm45TE1ZQ0dLenZV?oc=5",
     "source": "e24.pt",
     "ts": 1796950997
-   },
-   {
-    "title": "Cuidador volta a ‘apanhar’ 16 anos de cadeia por homicídio de idoso em Esposende - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb1ZkOXNFZUtZN2NFb3pRUXhfSE1hdUR1X1pOV2pYMzdvWVdrUVJidVg3WDU1Y1lPd1dmUjBlZDJKZFVjS2w2MUpYVnBTRnZIN2pvcGZ2WndLMnJUYXRxTkxKWF9qczZVLWRrODR2aDRtSGN3LVRvR2JQVVVZczVwV1o4ZmNBYTcxaXQtdUJkWEZRclhMYlFKQVEzNGxCZw?oc=5",
-    "source": "O MINHO",
-    "ts": 1796916480
    }
   ],
   "mundo": [
    {
-    "title": "Puigdemont regressa à Catalunha para reavivar sonho independentista ofuscado - RTP",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZmJKa2NqRHF0b09MOUhld0NMbDNQQjBVRkNzeEw5SDVzdXU0MHpWdm1WYUlRVmpqa3dyOGhjSm90cmgxOGdXbWJIdU4yOWhsZTRMUy1ieUQ1c3EzRXJVN1FZcFZlMnF3S1YwNHBCbjdlZXROQTVwZzRNODFkTTQzNVhJWm9odmlvdUF0YS04d1dDc0g4SGVsT1NBM1FZbmxSREFuTUd0elVQbVM0MElDNXY0ZTA2V1gzbU5z?oc=5",
+    "title": "Papa: \"Quem denuncia abuso não trai, mas procura o bem do próprio instituto\" - Vatican News",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjhPMi03S2lhMmlIZHM3czZMMmt6Nm1JVFlpa3dvU0djbFhuOGFsVmgyTXM5QmdNTHN4bDFuYTlwcWZHWkFHdTVXS08wY01wbVZwV1RzZms1T1l1MVcySDRXNWp4MnlDN19NdVdQR1FWY0oxVDVERDBnd0k2dU5FUThsVjRoT2ZTaHVZNWpwTTZITEpibVVPMERIQXk0SUlaeXU5SXJkV1l0a29CM2dxeF9tMUlQUl9P?oc=5",
+    "source": "Vatican News",
+    "ts": 1797097323
+   },
+   {
+    "title": "Explosão em fábrica de explosivos na Sérvia faz mais de 1.600 feridos e vários mortos - RTP",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZDhjUFZCRkNXbnQ3MHlzYThJNVhuRmRrZjF6dkpnSXB0NG9aMUlaeWFXUTRVUlQ1ajN3bmZ5dmxzTnBMczhTNjRxNlM3THlEdDdtOVg2SERIVEdNeUJfM3o4LXgxcVdQWGM4N3RBazdESnBxVVhVcGM4cVl6bDctWGpveFhiQ0E3djVneWFVMzhmeERwRTJOcWFsSXpia0RQSEx0SkNNWWZvSjRSMDRMMDRqcTBic0hiejdtT2hMOWo1M2hRNTlB?oc=5",
     "source": "RTP",
-    "ts": 1797070966
+    "ts": 1797092095
    },
    {
-    "title": "Explosão em instalações militares na Sérvia faz pelo menos 700 feridos - Público",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTlTcUJpdEhJY2xTREFLV1pub0tTRHlrX21naTBrcEdjZjBhalZOYXZFd1ZPeWp4ZmFlYldQdGNmR0JnVHlVcDVSQ1JQX1A4LWR4WGd0MkVHOVRJSTVzRUdYajk5MEZjWkNpQkptOG1hZ1B5TmRaQ2NyTURLZmxuVzhOaDJnVXpmS0RiWmJVNXZsc0tHYmR6ZDllSlFUQ1g5aGxPQjBORXZWcDJ6dlA2TA?oc=5",
+    "title": "Governo belga cai após demissão do primeiro-ministro Bart De Wever - Público",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRURpV2o0UUlndlhhTVlzY2dsdndtUzBNN0ludlJyQ0l3aFpVRUI2a1l4NGhfTnhIaHJiQjVtdWFITXlSNU4ycm5RWG01NGxNMVVYa05CbzR5UkJod1Vlc0RWZjlkcTRWMENWaTBDM0NDVDlKWUVZUlExMWs1azF4NnJMU2V5ZXE4b1ZCeG1EZTRTOG9KdWFzZ3NTY1d2QlEwSjFZd2tHRGRBTDluM0w1dHFfUncxZw?oc=5",
     "source": "Público",
-    "ts": 1797069958
+    "ts": 1797086705
    },
    {
-    "title": "Morreu Ethel Caterham, a pessoa mais velha do mundo - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUNpOVgyLWVnRnJKUk15WHhmenhDSHlHbnhoV1l2NTdBdGR1M3ZYWXNXTmxfdGVVclBpUFE5QmVvUnplTnZBODBIQ2J0S2g3VF9Mb19LUFdFR0lNdS03QzBpdFdGZm0wdUhMQ0xuVmwtbm85NFM0ZmpkRjZJUVhLbUw5U0djbVZHUGJZUVZxakl3MDkzOTFRcEpwSW91aGxaSTlUSHQySk9IM0M1cG1sWQ?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1797029372
+    "title": "Puigdemont regressa a Espanha ao fim de nove anos de exílio | Catalunha - Público",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFRqOE82SUJhRTExM0VWVUhmMmFsWkV2Qlhhal9kdk5wRC01V3QyS0o1dUNKbVVLNGhweExuRXBsMEt2bjZOY21tVU53TjlOczFodXlodEZOM2lkWmdvLWRSQjhvU2ViRWRrVW9RaWlnZmE2MmlQc1BWQ0k3T3ljR2RXNDRGWTlnSTNWdlRmOXM0M0ozc0NDU0kybFpWVnRvRDZEZ2kxYw?oc=5",
+    "source": "Público",
+    "ts": 1797084398
    },
    {
-    "title": "Eisenkot avisa inimigos de que não haverá tréguas durante a transição de poder - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNjdqbUV5aEExN3I2MWRpaVRNd1RnUDBjVUJibTJseHZtRlJSeU85WDQ0Rm42a0hIWktuNXRVbHJfNDdXTnBqQlZEMWlwV2E2N0x1VFMtWVdrcUJuRGZodUNlODY1TmcyaDhiaWc5UVRPMVFuSlJ6MHJaekJraVVlYXoycnJ4SFZmRW5fTHR6WDZOcGxVbTlIQUxxQTc5Q254NTBXb190eURHa0p4UVVnRXBVUDI3cjFwTXF3dk9QUUkySExuUDhGNzBuWXJtX3hXLUpNWW5kcTI?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1797016444
-   },
-   {
-    "title": "Trump anuncia acordo com Putin para tréguas na Ucrânia em dezembro e janeiro - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPemg4Tm90Y19yUFVKVlFaTEhzUTRKNDBfbnpVSGJ6X19JNnpra1BueW9COEg3WDFINXkxY1RZOEhCeVhWRExrcWJ0dlI4eDBpMF9rUjMxVm14NDJJcnBudUZrTE5QNmhTcm1lM3Q2LV8zdlRZcmpQOUI2cVYwSW90SF9UQUtLMHVNZUl0WUdkSUdTeFYxLWNsNXVlUFFZWjZIQ2lIeEFXQVpKLXdDcVQxNkRNY1JBWllwOGRKX3hObE1JWDRuMnBnd3l4OA?oc=5",
-    "source": "Expresso",
-    "ts": 1797015846
+    "title": "Guerra na Ucrânia. Zelensky apoia proposta para cessar-fogo durante a quadra festiva - RTP",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPamNDNDJiYWZWNFBnR19FcTdxeWxCODlqVDlWelduY1RycS16SjhZQ1NpU0k3Z3VWalM4TGtQbGF1a2R2V0xES2w5YWxiaXRLaFVqTjFzUG1DZFNFbDJxdlJ0VmRzRFJUbnhVQ2JpYk9VRzZyTkV0SE90NTM5NWtwRmkwZ3ZKLWFOUnJvMkROcFdvSmpqUm45ZmwyRlZfMmNPOC01aDhFS1EyOXd2WUtFMkQxM1ZTclZ0amZPZVlENk9oSHg5cE5n?oc=5",
+    "source": "RTP",
+    "ts": 1797084013
    }
   ]
  }
