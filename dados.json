@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-12T00:00:13Z",
+ "atualizado_em": "2026-12-12T08:00:08Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-12T00:00:14Z",
+  "atualizado_em": "2026-12-12T08:00:09Z",
   "dias": [
    {
     "data": "2026-12-12",
@@ -1471,10 +1471,10 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Polígrafo. Este camião despejou água do lixo na via pública em Barcelos? - TVI",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTkR1NDNfb0xPLWUyb1V1MnExM2dzWlhSTXQ5MFFtOVhZOWxfM0V3RHZBSXVEQkkySGVPdjl6VVpVOWFVV3AxSUdVMHpYR0RrZFhjdlBYei12d0dOS3FoWmwyZkpVd19ySGduQnVxR2JsYTh6SzItOGpNWFlJOUtnVklGLUs5dkZaMjRHcjdyc3NydkpvWVI2NzlCbE81NW9ZXzdibVlBdTctRE1OZ1BxWkt4YTBwUFloUWFHUHBpQnpNbXFuVkNhQQ?oc=5",
-    "source": "TVI",
-    "ts": 1797024600
+    "title": "Uma certeza, muitas dúvidas. O onze provável do Sporting em Barcelos - Notícias ao Minuto",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUFdUbVRyX2pLUmFTV08xLU1XSFBpZkxfcHRXWEpPekNPSWoxQXFvOEYxbW1Cel9yOVRwbmZOOHFzSkZodkVIYktlemt6SEpnclI0WUtZQ3RuZERscE92eEtoU3h2eHlhS3NJVjZhdjlRbGt0M1hIUVVhU0tlWVpPVFNFV2lVd2xmUzdRZGdhRXVPYWVNNXdmelBMNUVEcEd6dHNLd3BkaGVJaGxMT0JyVExOWThlSlE?oc=5",
+    "source": "Notícias ao Minuto",
+    "ts": 1797060060
    },
    {
     "title": "Sporting em Barcelos à procura de mais um triunfo frente ao Gil Vicente - RTP",
@@ -1498,7 +1498,7 @@
     "title": "cluB – Clube de Leitura de Barcelos com o escritor Paulo Moreiras - Agenda Barcelos",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkFZSDhsTU5ZVUpNSmxaRHRZYWpYR2RNVWl6bDlzeklwb3Z6U21qVjRjNVp6NURZai0xMnk5Y3lWSVB2LUkyNXEzUE5McHF2VmtTYWZzMk9mSFY3aXh3bTF5elEtbVFQdDVWU2tGNVY1Q2lSMlAzMDlaamNMOTdvRGVZYVdpXzh0dUhkTzlSOExzVlZtVUd4N2VnbGt0RW5DRmRHYg?oc=5",
     "source": "Agenda Barcelos",
-    "ts": 1797008875
+    "ts": 1797008866
    },
    {
     "title": "Luís Pinto: «Sporting com três centrais em Barcelos? Não acredito...» - zerozero.pt",
@@ -1527,6 +1527,12 @@
     "ts": 1796969328
    },
    {
+    "title": "Rasto de luzes no céu do Minho: (vídeo) lixo espacial de foguetão avistado em Braga, Barcelos, Esposende e Viana do Castelo - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01SmVWSzRBdUpMdy1qTVBCb2I0aXR6anJ3NERQUnZIZHZvRmlUMkpEdTlEYWdhZ09rZnZKS3RLSm15Z0NBN3BpdDd6TkhWN2Q4SkVjLTYyTjVfVlM2c3ZjN3MyQ0t3RHJCOFZGRm45TE1ZQ0dLenZV?oc=5",
+    "source": "e24.pt",
+    "ts": 1796950997
+   },
+   {
     "title": "Cuidador volta a ‘apanhar’ 16 anos de cadeia por homicídio de idoso em Esposende - O MINHO",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb1ZkOXNFZUtZN2NFb3pRUXhfSE1hdUR1X1pOV2pYMzdvWVdrUVJidVg3WDU1Y1lPd1dmUjBlZDJKZFVjS2w2MUpYVnBTRnZIN2pvcGZ2WndLMnJUYXRxTkxKWF9qczZVLWRrODR2aDRtSGN3LVRvR2JQVVVZczVwV1o4ZmNBYTcxaXQtdUJkWEZRclhMYlFKQVEzNGxCZw?oc=5",
     "source": "O MINHO",
@@ -1537,30 +1543,24 @@
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSThVTEdmYmtPRFI4YW1lbXd4Q2V3TC1uMWE4ODZ6cGI2MUVsSjR0R19aM01xeXNQVU5EcXhZOV9jWkZ1aVpyTW1LNEVyMXlDZFUtSjdkREtnblZVekVQUzZ6RWVxQVlMWUlMNE45Nm5zUkxvQU5tclF4YnZGU0hTR29xT3BUbzV5bk1ycUtpMnJRM09YOGpudVI3WTZyQm93VlNtTndSOVQyUk5NTjY0ckNXeU9fZFlLQVBTMlJhT25ocEtkYjVmUF8zY2VJV0VpaTdoNlItNWk0SF9jNDkySTRQVS02LXZ6NTg40gHwAUFVX3lxTFBoR1kxQVRqWXFLVU1Oekt3MDVIRl9iTVVlUHZCcHk5REt6QzhfTHVSa0k0SDhtMFRUMFNIMUl2cDcxNEZab3czWlUxYzF0NDBaVmJDdEdPZmxUcllpUjdsYVNfTnkxRmxtbVRaYU9BQzdiamI2V3VvUG9WZG5oSUdOb1ZzMUs4WllDZlNLMmFlaFBXOC1jRHh2RWNPV3pWTHVWMUZzX3JBSlRCTlFkRVVxV2d1Xy1BVzBBWXl4djBRSkNHTmQtNFZnNV9GTmc2NXkzSmNSdkI5Q1dyd2ZJSjBPemVuTXhyMHdSaE94NFVITg?oc=5",
     "source": "Diário do Minho",
     "ts": 1796910120
-   },
-   {
-    "title": "PSD de Esposende retira confiança política a vereador - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CUU01SlBjazVZTFRvdFJvR0NXY2tXZmdETXhZeW1UOEFGdjlLNS0zZjZKMlVMckN4dlNRcUd3T1M2d1hEbTFHcmZ5clpMUnJub2pzQ2oxLTNGZ3dtOEpJdjdmRlpUbnM2RHh4cHFOUEFkQmVQak9aVnhZRjQ?oc=5",
-    "source": "O MINHO",
-    "ts": 1796828760
    }
   ],
   "mundo": [
    {
-    "title": "Pelo menos um morto e \"várias pessoas\" atingidas por disparos em centro islâmico em Milwaukee - Observador",
+    "title": "Jovem com suástica ataca centro islâmico em Milwaukee e é morto por civil. Ataque faz pelo menos uma vítima mortal - Observador",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2ZWUFhFSFBjVmJyYm9mRW5USV9FdThfMjB0enBVSDZpQUs0VnFVeGlKa09hRm51N2dMRVF4YjUtZlZiZk11SUhuOXBmZi1GNDFtV19ySjY1Q3kxelZndW42dVBSV3NfREZZRzA3dFBqemUyUW9LYlBzQVNEOGh2UUp3aVlmbGVmSVF1RUlia1BydENfWVVtT2lXbWJPZllicU1Rbnh3?oc=5",
     "source": "Observador",
-    "ts": 1797026237
+    "ts": 1797030155
    },
    {
-    "title": "Morreu a britânica Ethel Caterham, a pessoa mais velha do mundo - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLUFJQzRrZjNmOWx0d01EblJCa2lWVFJnajZqNVYyVGoxa3EwSkQ5UmF0aU5LSm4yRXo1V2hzV1ZYekI0TktnSkpNYjh0UVZKU2dTWEhLTTl5UFJid0V4aUhUUEhFczFmMF9za3NqZDVqZldJNjRfUUFFeEhudTkxaWVtaGtUUzBlZExab0JSN0RXN0dpVi1hQVRsRDJfc1V2VmfSAZwBQVVfeXFMT3JCbmZfSHdIWVllbU5MWjVvUTZYWUJlVktpN24zNFktVTdlMjNDUmNNM2k2bTdZVnlmVGw3T2NRZklDbXZZX2ZJaklLVTFsSnJTNnpGNkdjc2VLSW0zdzNmcnFTLXV3TnMtUVdXOTEzeGp6YzR3X3U1bWt4NGhyb0dTOU5zZzJFejVpZU1NSHl1REtRMWphdWVrckdT?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1797025920
+    "title": "Morreu Ethel Caterham, a pessoa mais velha do mundo - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUNpOVgyLWVnRnJKUk15WHhmenhDSHlHbnhoV1l2NTdBdGR1M3ZYWXNXTmxfdGVVclBpUFE5QmVvUnplTnZBODBIQ2J0S2g3VF9Mb19LUFdFR0lNdS03QzBpdFdGZm0wdUhMQ0xuVmwtbm85NFM0ZmpkRjZJUVhLbUw5U0djbVZHUGJZUVZxakl3MDkzOTFRcEpwSW91aGxaSTlUSHQySk9IM0M1cG1sWQ?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1797029372
    },
    {
     "title": "Guerra na Ucrânia. Zelensky apoia proposta para cessar-fogo durante a quadra festiva - RTP",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd25PaF9ocWpfejA1UDZwVGplUmQ0bV9tMkJ6NlRMYVlfTTVIODdVTzlfWW1JV2RIZE5WcUswbWZFYWE5SV9xTDhKN180Y1hVaTdHSThDYnlWUkxodi1senJ2RmZxTEJrVXNlRnNUTV9ISVhLYlIwVm0zS1cxQnlzWVFQTzdmNXZWRS1uYUxLUjlScmFYQnJHZTRDakhFSGVWRW5pQUNDRTRjM0tWeERwdHBJVW1FVUJYNjd5N1lLdWxmUmNGU1RnRmJJU1pBaVB6b04ycQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOczZxRmVZSDRxU0xEQVBHME1ZcnpKUlhjcUQ4cF9aQW5CXzljdUNMWGx4OVAzNWZ1LXpSVmpvbm9MNnNMRG9NSDlkN3AtZXZLOURtc3A0R3Y1T2cxNDAyUDVCc0dpUkxkZDdIcmF4ZzRBVGlOWDdaRG9fVkpXemMtVFVPWjMxQTZ3Wld4TkdLczROb2ItWmQ2dHZrMGlzaHdsSEZySTZCcklxYzkxMFZYeXNvLWk2X3FZX2swMTFaVmlLeXdS?oc=5",
     "source": "RTP",
     "ts": 1797025201
    },
