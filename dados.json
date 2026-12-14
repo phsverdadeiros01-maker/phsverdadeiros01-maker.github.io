@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-14T12:00:13Z",
+ "atualizado_em": "2026-12-14T18:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-14T12:00:14Z",
+  "atualizado_em": "2026-12-14T18:00:14Z",
   "dias": [
    {
     "data": "2026-12-14",
@@ -1632,47 +1632,53 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Presidente da Assembleia Municipal de Barcelos condecorado",
+    "link": "https://ominho.pt/presidente-da-assembleia-municipal-de-barcelos-condecorado/",
+    "source": "O MINHO",
+    "ts": 1797269256
+   },
+   {
+    "title": "Presépio de Barcelos ultrapassa 37 mil visitantes em apenas 15 dias - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm1mYVQ3LUpZdXl2M01FWGxZVWZha19QZ3hiQWZ2OFZJWEJSV3F4bThNcE9qTWFhODF5OThoLW9oTVA0cEFPM1dmdmpjOHJrRk5NYmJhYzYtSE9vRy1UVUN1MnB5a2s2QXgtdzlRTlY0eFdiejZmeWxGUFp0a3JfZFMtdk1EN1lSVlVsc0VOSnA?oc=5",
+    "source": "Braga TV",
+    "ts": 1797267588
+   },
+   {
+    "title": "Pol Manrubia de saída do Dragão e provável regresso a Barcelos - A Bola",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3NPRy1wWXpid3M5d2VPdXZPVmJoWFNPclplamI5cllGQmFRM1R4a3puejdOZFVLWU1JOVBrYWs0M0lEV0RTRndqcGl6X1AzV3hWMFZJRDZEcjF3UTJ2clBfLUxTenctcGxYYXdSMUFWd3kyWkhoQ2c3WHQ0S21UM1hRcmRhZGVyRFdwTFhqQjd6djEzZXFqd3hXVjFBdUptdlVQSTViT2lfSi13ZTVSNU13?oc=5",
+    "source": "A Bola",
+    "ts": 1797265440
+   },
+   {
+    "title": "Barcelos celebrou 50 anos do Poder Local Democrático - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wSTZvNTZhLUVEeHpvczU5MktTdTJfbkRRWG85X1lhdHB0QWg1R25xQ283b3BnY3ZxTW1reHJCOVh2VjA4c1RBbnB4ZlRpajlDeldlZ19uRkw1SllUelUwb09VXzZJU2hvaDY4dHZPTV9ILXNuUjM5a2FCRm4xdFU?oc=5",
+    "source": "SAPO",
+    "ts": 1797261701
+   },
+   {
+    "title": "Vitória do Sporting em Barcelos com dois… Paulinhos - A Bola",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVA2QzZLVmhITEhlY3VLUkRIZTFzZlBtYi1KT3ZVTHZ4X0VtRkZLdmVUTjh4LUwzTWFycjlfeGRaTmNUMDdJY1dMWEJvb3BhamdRd2IydTFwYmcydDY1QW1fWWc3aE1UWUI4LWRjNGlBWE80R3d1enZ6RDJEcC15TGV4SXBEYTdEcGVLMmVad2FXN1dkVmVHek5yZzVMQQ?oc=5",
+    "source": "A Bola",
+    "ts": 1797250980
+   },
+   {
     "title": "A primeira coffee shop de especialidade de Barcelos - pit.nit.pt",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaTdFZUkwdFllOTZaLUJELTRjYjBHd1FfR0x1VVdkdEE5ZTd1UDg4S3JwZzVGQzkyN01ZTTFmbFVIeGZSSGlGMVJzcGdZYnZEYVJMeFN2UmNIR0ZwMi0tQzZjMlk5TmJ3d0RPcDU5VmRjeE1BcjhRMGVTaGNZcWNDSnYzUnBPeGc1N0o0ZFJ6S2FtYUwyaWY4cjlKZEo4X0pKRTRSUDZ2NEE5RkFxUDh1Z0V0bzRVTm00VEMxNzdFMG0yZ09pSGV1MDBqWWgyWDZNRlBpQ29MTXh1TGxNc293M2NZbw?oc=5",
     "source": "pit.nit.pt",
     "ts": 1797247275
-   },
-   {
-    "title": "Conselho Municipal da Juventude debate mobilidade no concelho de Barcelos - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkRXMk5ibG1KSUd3X0pyd0tkMEREbWIzSnNlRW84cEdPaWd1VmlBN2N0Z2c2aFNlT2k3YUI2RGhOLWNZd3A5X3dKaXBnLWZEdV9HRl9iQWw4Ny12bkhIcGhfZC1YVktMLTMyTDFQQ015ZHd0Y0VYMndzcUNtaDZtbk5IMENBWDVUUUV6Vjh6YV9CVXpLd1gyTzh4Yw?oc=5",
-    "source": "SAPO",
-    "ts": 1797246780
-   },
-   {
-    "title": "Barcelos: Alerta após tentativa de assalto a casa com moradores - Diário do Distrito",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSHdUVDFLSk1kUEs5NUdlUVdBQzJQSlU4Vk1jNUx6djE0dlhXcjBkWndleW5RTTB0Z3RjR0RqZ3ppdFNVMmxPRlYxMGw5WHdJVWJUakVXYTNYUWszeElmd0k2Y1oxQWktb2xtWE9OLXBHa2VSZlJBTk44bmNfSDExbjFyWVVVUGxWQlFJMWtlZFNHTVUyU0MtNGJUV0prTW9kVDlxckhrbEFGVFJKTVpqUWNsX1ljVXJsWXo4c014enlfVkRWdVVDNXZrV2EwM1ZCeHE4ZUVYcjdBdEY3bXc0?oc=5",
-    "source": "Diário do Distrito",
-    "ts": 1797244100
-   },
-   {
-    "title": "Hóquei: FC Porto vence Sporting e iguala Barcelos e Oliveirense na liderança - Maisfutebol",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRsWHh2MUV5TUlMODA2d0NzaHRsV1lpX3hiSzVfRXFOR3NnbFMxTnJyV2I1VnplZGV4Vl9fU040d0dPZlpSWEhQcDgwV2hjS0l6VExrUUwtZVhwTEVfTWNEVG11dVNBbU91alhuNGVKRGFSUWs1WTgzV081MnU3UlFJYVlhdWtTaHJlMVpEcGJVSkMyR00zRVNQTzdSWF9jQmp0cGJKWFByc29XVG9TT2NDUjFCNFVMV082bF92WXYtX1RY?oc=5",
-    "source": "Maisfutebol",
-    "ts": 1797214300
-   },
-   {
-    "title": "Sporting mostra bastidores da vitória em Barcelos e a mensagem do capitão Suárez - O Jogo",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT256aUkyZ3BPT1RuUWRvSlRRWVFMMG1rcUNrUHJxRmwxVDRvRzhfWUt5cnVWcmVSMThaT2pXV0hLWnNPbzNhazZIb0w5NngyZ0I3ZDNmOVNDMl9qcjBUMEVMbzlObDh6N3lfcFZWX29aMDRZNnpXc3BXOC1TZVRCVTg0X1NYOVV6clEyTUhFVGdrZWxKV1U3YThtX2t6bU9xaXdYMUxaRW1OLWxWU1IxX1ZCbHZHVjZqRjFyelVSVTVGTjA?oc=5",
-    "source": "O Jogo",
-    "ts": 1797192240
-   },
-   {
-    "title": "Barcelos: \"Amigos\" doam 1.100 euros à Associação Nacional AVC - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91UTlzZkhta3VNMktMeTNUUDhWVG94S3Nad1QwQUNSQ05fLUNocnZPaHJ2dXE1Y3Z1M2YwbVVNMk9xTjNVZlBKZU9PLXQzclZqdjRCNUUwXzljSTlBbEtFd19pOGVTYkFzdUNR?oc=5",
-    "source": "e24.pt",
-    "ts": 1797188255
    }
   ],
   "esposende": [
    {
-    "title": "Esposende: Município reafirma apoio à Cruz Vermelha de Marinhas",
-    "link": "https://e24.pt/esposende-municipio-reafirma-apoio-a-cruz-vermelha-de-marinhas/",
-    "source": "E24",
+    "title": "Esposende: (Vídeo) Mercado de Natal animou o concelho e marcou balanço de Carlos Silva - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbUJPOFJGWW0tNloya09fZWZha2o0UVFHNWdVbzBOY1cxbER5X2lLa1FqeW9RQ3g5Y0RmMzhzUmFuSWZEdE85bXdxZ3Myc0JETGhzSm9PVjJ3ZkN0WHIwN0Y3TlVYajZQSERzemh6cXhQM09VWFA4VFFPeGFhbzczVHdtVVBqZ0RwUW9pSHhKSDVuekRFTnAtMmxrT0U4WU1j?oc=5",
+    "source": "e24.pt",
+    "ts": 1797263656
+   },
+   {
+    "title": "Esposende: Município reafirma apoio à Cruz Vermelha de Marinhas - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2NfOU1VT294eUd2WkhiY25JRVVqNC1FbTVqRXNOZDZPWkNoTW1ZQ2ROanJ1LVRHN085cVZnNHpNT3VCenl3ZE9YSGkya05pWlZ3WTVPRU40UnVtZTZKdXpLTENtQVZFd1g3YkJCWlBWbExvNVV2bnlLV0dPdk5RZkJLc3c?oc=5",
+    "source": "e24.pt",
     "ts": 1797243612
    },
    {
@@ -1698,44 +1704,38 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHdDT3lNQ1hJbklTRDI1VU9zTzVPMVJkTVFJVzRYak5aR1JTQTVmZlFDMnphQnU2eXVVYldGdkYxTS0ySWdzOHRyV2t4YTZBbzlVb3FpbGo4VnZwU2VjLTQ1ZE5CYnlONUJmbTVxeXgtR3lxX243ZEZ1UW5wbnJWMHpHNGpQdC01Z2FfQWtHMzl6dHpKUFk3M2RvaVdMN05pVmR1OGpQX2lEQjNreTFMU0hDaHhGUjdZdjhkeHR3?oc=5",
     "source": "Rádio Festival",
     "ts": 1797158400
-   },
-   {
-    "title": "Esposende assinalou 50 anos das primeiras eleições autárquicas - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHYybGtKYVI3ajRWWm9NNy00RUxVVzVrRVUwblFIVHBsTF9obGg3T29yRWJ4aHRTRURUVXdiN1N6eFRaTVN5ckpOd2ktaW14cFVBYXFiNDBpYjliM1RxQkJMSVVNYWdkVmNSS3ZTcnRYRUlHUmhzbjZEUTJkam42UUNVRFRKOS1rcnViYmZLWS1lbGR0QS0yam52T2tyemJINF91Q0JaRWNxRmg2Vm9Z?oc=5",
-    "source": "SAPO",
-    "ts": 1797113760
    }
   ],
   "mundo": [
    {
-    "title": "Polícia usa taser e deixa idosa inconsciente nos EUA. Esquadra demitiu-se - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV3B1ZnlQOHBnbFFzcVJpd1o2UmoydVdJWDk0ZWJOMHRXNVVhNmt4SU9DSi05X1NpNzRLNDZhSjJoY2M2aWFSNkJBWlRGVGlHaHBtVnFKcnkxNWxSRG1BLUZlTmlQcFNZUEZMQXYzWUY2d3ZFVjc1bU1HdUJ3Z2ZtcENGeENTVmhHclQ0Z283OGRWaGZqcTA4Zi1ZV0d0M3pxLUpheU5NRFEyTGJLYm1qUmtkc29Sb0dPQWc?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1797239820
+    "title": "Burnham acusa Rússia de ciberataque contra sector energético do Reino Unido - Público",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUHQxYXJiRUNTRVdsMk5hV3FFS19RaW4zUDA0Ui0zZ0o2c01Ra1dnazFmVnBJVkYybkp6SzQ4R3FjazdsWFJUMHl4cEpTLXotb2pBVjdIeGhoNks5dG1ibjNmaE5FZmxwNkRRUWY4bUprNnBqX1lfREdLZmZnZTQzQ3BNOFFpMmZXWEt0bkVRNFFNRG5oS3pOTjRtZlNKMkhjOW9IeV9vUjY4cTBzX2ZzamdLUk1RNUpydWc?oc=5",
+    "source": "Público",
+    "ts": 1797260315
    },
    {
-    "title": "Com Netanyahu fora e Eisenkot à frente de Israel, que futuro se desenha para Gaza? - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNVZJXy00TmVWblVHRWF3anZBZmsyMzFUUjE2czNjLXhQVE9kNUlia3JRaFVKYi1XbTlHaktqbXlLRzQ1dXpNQUJ5ZVZrWUdrSERtRUxfS3VUaVFYdEdPeWRaX0JMQlVXMEQ4Szl2OXVfMjdqVnd3VHJTVkh3aGt5RF9oV3NQb3dIUWhFZWlocml4NC1xd1g0NVFuQzBzS1UzeFV4bk9BbUEtRmEtdG9SN0dJaFpKbUJvUDBMelQ1alFPdFdzTEM5UzB4Y2JDTEdLRDY4N2pfUDFWQTFf?oc=5",
+    "title": "Moscovo ataca comboios e hospitais na Ucrânia, Kiev atinge depósitos e fábricas russas - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa3RzWTJ4b0FwRlFLRGEwVTFfNVR2RnhUUWg5RHZUeUlURWhISzNlUGNadTlyd0tON2JMT3NiVTVDZnpja3BUbE93Z0VnOURPNTE2dDh2YVpBb0dPQTU2NGhSaGhGaFJCVFBvX25RZTk0N2k3c2VCUjc0OU8xYUU4Mm5ONVlwRW1VdGdPRmZaZmlaVldGdldRR0JNcW1WaW9EdWJFRzVWNG1aeU96ejBWRDRqWEZsOGw2SzFvYQ?oc=5",
+    "source": "Euronews.com",
+    "ts": 1797247137
+   },
+   {
+    "title": "“Quando Meloni ganhou, vaticinavam o fim da democracia em Itália. O que se verificou foi o fim da instabilidade política e económica” - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPTHFxcXRCV3AzSzhLS1hiV3d4VzAwRkhSTVdIcVNueHlKQzJnUnZfOGl3a1ZmNUNnV010bjlFUFc0cWhXT3Y1MnFCbjhULXpHS2xJaXFISjF6U094ZDJ5dFRzMUFNN2NlSDdfWkxwT3VILVptUjljLXVzc3pmVmZYank5ZlBISUZ6dXpxNlpvODZySmlFRG56TFFEcTFjMXU0SFI2cnpTN3Jia2NlMlQ2RTJqWkFsTllvUGlXTF9rS3p3ZE96V09xM3R0dWpfRkNmQXlfM3l6aDBVQ3d0UFJJSGtzUGtCWExjeWNXOTlHTWVFVTVFVU5zLXV6blZ1MHRoUjNOd1NCZEN1aHB5QnJZT1VHczRxMk5yZ09CRUFTcVBWcmtMYkNtdjV1c2U?oc=5",
     "source": "SIC Notícias",
-    "ts": 1797235615
+    "ts": 1797246300
    },
    {
-    "title": "“Não esquecer quem é o agressor”. Zelensky lança apelo na véspera da cimeira do G20 - RTP",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRTdmb25Nbmk4cXMwZTk0YUtFS2Y5UlNkZUMzcXNuNk5saExrRVY1N1g1X3hYSUxCWTZZM1g3R2Q1TWpSVVNSM29FZVdydHFYbHU1WmowWERqSDJSRVVZN2gxV2FCQmlSSnpVTGV4UHluTDNWZkIxM1FBdkl6ek9OSHB2X2kzMUdMeGI1VkFFeHM1dnpZS0tJaXVULW42Tzl0Z2ZCQ3NWSW11cTVieDNUSkhuY2hUSG1UQ05LUkE4LWI?oc=5",
+    "title": "Morreu Pasqual Maragall - A Bola",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nSUtoQzZXdHpIQ0h3OVU0OERpN180a2FfNWl4aGswaW9QVFpmWlFReDZQbTBkZ1h2aUVYdmQ1Ry13RDNmZ3M3TENBQ1pieHpFUUZ6VEJQMEI4UFo5R3ZmVE5XZi1DWlVTUWR5cjIwWS1lVlhBQXFmTEx0Vks3Zw?oc=5",
+    "source": "A Bola",
+    "ts": 1797244440
+   },
+   {
+    "title": "G20 \"visitam\" casa de Trump. Putin participa à distância em cimeira fechada a Zelensky - RTP",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSnVyd2FvTkpRTERYdHljZHo0dTd5bzg2aEVWMDl4OWdfcEdHLWdxbTU2SUpicll0NGdzVklHb3o5QWlUZ19OcDFPYks3MTlVVHpHVGZBTzN5Sk5fWVJQSExNemZ0WVdkRHMzYnRRQ2gxaTVQX2Q1RU96UUhydldIcnNPaktsQlhOTGpOY3FfczEzYnVaUm1xWjB5Z3N3THNMQVZaZzN4bDUzWF9laG9FeUlJaTVWZFZucEpyNjh2ZnpGenc1?oc=5",
     "source": "RTP",
-    "ts": 1797235117
-   },
-   {
-    "title": "Pelo menos 61 mortos em sismo na China - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNnUxZE8xbUwwcWhoSE9ZcTZZRGZCYWZvTzI4dl9NSUk5S1BUUkpTZG5neEZXeURFSHNsWXdyZFJuZ2trY2lkRmxEYnFybjRMcW1XNFBsMXRldEROcjFwdmhNRzkzenNsS3lHY1ZobE1RRXc2RzdraTdnaHNwOGgwcXRWTy3SAXhBVV95cUxNdUJ6WG9RTVI0NlpjYWtuRnI3ZDlxVE54WnFGZEJjbE9KcFF1WUszSHRrbFduVTdXalJnRnM2SWtXcmh6OWJLTl9kNmFMMFZldXhNWDRncnc4c19Xa0RvdHQ5SnFWUUtCYVd6eEg5b1BxWTFGekszcDY?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797234480
-   },
-   {
-    "title": "Imbamba, a surpreendente escolha angolana de Leão XIV para o Colégio dos Cardeais - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRjlWR3QxVC1VQTdyWmVzbjhtT0tudGRBQTNXaDVpbkcwZEFrVTdvc2Q4ZVZsZTQyeExVZ0pSZkJ5eVhuV1VOOWpMT2lHVVAtT2JyQWRsT0RpenktNjJWX1VHaWNJNUY5ZThvVUVRNFFOVlJlVVRwdTBBclBKUXlaU1d0MTZBaXRyZ2dJeUhzdkI4T3gtajZRZjZsMUFiLXp3dklRazN3VkoteWtaT082OThZdXBXVHZ2SXI1VFE4MjBNSi1DaDBvbA?oc=5",
-    "source": "Expresso",
-    "ts": 1797232670
+    "ts": 1797235796
    }
   ]
  }
