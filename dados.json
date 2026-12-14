@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-14T00:00:13Z",
+ "atualizado_em": "2026-12-14T08:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-14T00:00:14Z",
+  "atualizado_em": "2026-12-14T08:00:14Z",
   "dias": [
    {
     "data": "2026-12-14",
@@ -1471,16 +1471,22 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Barcelos: Junta de Moure alerta para tentativa de assalto com moradores dentro de casa",
+    "link": "https://e24.pt/junta-moure-alerta-tentativa-assalto-barcelos/",
+    "source": "E24",
+    "ts": 1797215838
+   },
+   {
+    "title": "Sub-15 | Gverreiros vencem em Barcelos - SC Braga",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rc2VhQ3pPd3A3MU01UVR0clNGYlRFWksxQ1k3TVcyUExKbVYyWVFNNHRFcE1tQ3liUnVDeWJoaE53YnYwczcwOHlXMEtkNjNjaTlLSnoyV2lhMVpOTWdnc1JyaWNzYUV3WUJLQl9WdlgxcU5u?oc=5",
+    "source": "SC Braga",
+    "ts": 1797214500
+   },
+   {
     "title": "Hóquei: FC Porto vence Sporting e iguala Barcelos e Oliveirense na liderança - Maisfutebol",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRsWHh2MUV5TUlMODA2d0NzaHRsV1lpX3hiSzVfRXFOR3NnbFMxTnJyV2I1VnplZGV4Vl9fU040d0dPZlpSWEhQcDgwV2hjS0l6VExrUUwtZVhwTEVfTWNEVG11dVNBbU91alhuNGVKRGFSUWs1WTgzV081MnU3UlFJYVlhdWtTaHJlMVpEcGJVSkMyR00zRVNQTzdSWF9jQmp0cGJKWFByc29XVG9TT2NDUjFCNFVMV082bF92WXYtX1RY?oc=5",
     "source": "Maisfutebol",
     "ts": 1797198241
-   },
-   {
-    "title": "Sub-15 | Gverreiros vencem em Barcelos - SC Braga",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTTEFqUXZ4NjA0LUdEU0lSM21LRXhLRUQ4Tkk5NnJsVHJaZTJod0E1Y3p0QWxlNjZVcjVKVkhtNkc2OHl6NmJLNUVDNlFZbzdoZklIRER1Tm1FSi1meThFN0V5Y2NTaWJDa2tPOXFqQkw3Y1hJ?oc=5",
-    "source": "SC Braga",
-    "ts": 1797195357
    },
    {
     "title": "Sporting mostra bastidores da vitória em Barcelos e a mensagem do capitão Suárez - O Jogo",
@@ -1499,12 +1505,6 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2VRZF9PWG0xRzBXOVpfanhEaFpMbkZvN2xXYkI4d0xYTF9tam8yTlN1R2lVcnQyc0lvcDBOcGpoam9OYW1kczZJb1FiNFZyZmhiYlJ5VkdiaVJsUFIwSVExRDNoNXVGcExlN19FZ3dSNTJJNHIwbjc0bVhHNDZWNi1GZlY3c0JPRzFSOVNBUHJPN0hMZVJTdVZIT01yTEJFUzR4TQ?oc=5",
     "source": "Federação Portuguesa de Basquetebol",
     "ts": 1797179311
-   },
-   {
-    "title": "Botica: este novo spot de Barcelos serve café de especialidade e é pet friendly - NiT",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd1NadWVoSmV4ODFhZkVFMWhRamlxQ0thM3ZEQnY4N25uZ0tpUnZVSFNVYnF1eHQ0c0FMNEtzckVBcWcxajhXYkdPeERBdnBJR3RQV3ZTN09ZdGZLYkZmNVh6eTVhZVBsRjhrdEc3eGQ3T3JBaGkxeURmRUJ4MTdHU2JmaFkxSXo0MjNKS0JfOGxFNWJTakNCaTJTU1c2UFVhTXJJRUtBcGU?oc=5",
-    "source": "NiT",
-    "ts": 1797161400
    }
   ],
   "esposende": [
@@ -1515,16 +1515,16 @@
     "ts": 1797198190
    },
    {
+    "title": "Esposende assinala 50 anos do poder local com apelo ao reforço da autonomia dos municípios - O Amarense – Jornal",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRnIxMDZ1V0lkdm1qcU1EMjhPWlVTLVQtQWJJU3UzcGJXYkJaSUM4YW5oT0V1OGkxSEpCN2drV0pvNGJKbVo4Mm43NDYxNkVDN2dUOUkyR1ZEUnUxcnhWdDRLT3phNlIxRVZZckNxTlp1RkJxc0hfY1RBTERzVU9YLVlHYTRvVTFud0MydExTbC12UEV3dllGWXlPOUR0LXFXQU1HeklfLUVLQ3NOOVA0Y253?oc=5",
+    "source": "O Amarense – Jornal",
+    "ts": 1797198180
+   },
+   {
     "title": "Esposende e Vila Chã em destaque numa jornada negativa para as restantes equipas - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVYzdzdGclI4YW11STNjdDdmSVdIZEhDXzFYRWRKR0FkRWR1VzRNTUJYMFRCM1NJSHB4aDFNWEZNeHlKNjlNRFRFdmd4S0drcUgxVUxyRmxhUlBoUTRZODNpWDF5a1NwY0o4am9HQjVMcG44UVpiMEhBdzdRMHF0VUVXMU5qU0NJOGFqdnJlWWZ4LWFDU1lrVFY1ekxtZkNfV1FaOWN2R2x6OEhHSkE?oc=5",
     "source": "TV Esposende",
     "ts": 1797185837
-   },
-   {
-    "title": "Cruz Vermelha das Marinhas: Há 36 anos a servir Esposende - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUZrNEVuNFZ4SHV1dkVWd2Q5MFdwNzJrV1dfbFpBYk4wX1dxM0s4NGtNdWVUS3dmWHlpcFZheWVSVTlGMnZNRXFlT0lfMzFZVzlLaFNwMFNZY0thRWcydldpU0pzYS1RUW1iMnNva1UyYmVMWEFkRkQxY1E1d3NqdQ?oc=5",
-    "source": "O MINHO",
-    "ts": 1797167820
    },
    {
     "title": "Esposende Avança Para a Reconstrução do Muro de Defesa da Marginal de Apúlia - Rádio Festival",
@@ -1559,12 +1559,6 @@
     "ts": 1797184878
    },
    {
-    "title": "Macron “sem legitimidade” para assinar orçamento da UE - ECO",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHRuRVlHOUZlODhwSWJYS2ZGZG1XT3NPaEhCRF9JUXVVbnJkeUhGTjlkVDk4dTcxWVhySlBtVVctOWEtZjE5cEZ2NmJBMXRRbnpMejZNdFlsWGI1RkJPV01IYkM0YllJSHB0ZTFvT01zcUtNRkl2Ri1NZVhmaXhyR0g0dzZ1NGJYdGE4Ng?oc=5",
-    "source": "ECO",
-    "ts": 1797173871
-   },
-   {
     "title": "Família Trump faz negócios à margem de cimeira do G20 com Ucrânia como presente-ausente - Público",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdW5TdjFIeUVjWHM0a2JJVkE3Q0doYVEyZVh5b0Z5X2UzblptbUsybG9FUlJNZGIxOVp6SVQ0Rm9xS2NMUDhuQmtzR3N4bXJTZlRvVUVUNG16bHA5Vks5QlZ0dVB5TWpPV1JzeUVXSE9ybGhBTFJCX0FyQU5xdmlUX3RCZWJqOC1nSk5jZF9wX3Y0ZE1OLTM1Y0ZVZGVxTWtydnJIQnY0bnNKOTV6MGZGOWxfZHJhTmt4alBxcTlSWG0yX1k?oc=5",
     "source": "Público",
@@ -1575,6 +1569,12 @@
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRTdmb25Nbmk4cXMwZTk0YUtFS2Y5UlNkZUMzcXNuNk5saExrRVY1N1g1X3hYSUxCWTZZM1g3R2Q1TWpSVVNSM29FZVdydHFYbHU1WmowWERqSDJSRVVZN2gxV2FCQmlSSnpVTGV4UHluTDNWZkIxM1FBdkl6ek9OSHB2X2kzMUdMeGI1VkFFeHM1dnpZS0tJaXVULW42Tzl0Z2ZCQ3NWSW11cTVieDNUSkhuY2hUSG1UQ05LUkE4LWI?oc=5",
     "source": "RTP",
     "ts": 1797170729
+   },
+   {
+    "title": "Leão XIV anuncia os primeiros sete cardeais do pontificado, entre eles o arcebispo angolano de Saurimo - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYTBVVDVRYlduZnFGVUxocXVpSlBEcXMwWHlXOUN6bzg4MWxuNVhoZzVObTM5bEhvbXh4S3NIazVUdjZTSUotRkVyQVd2Rkp0dmxLWG1kVUJKZEdnWS1jWFlVck0xSlZkbU1IaTg1NzY5R0htOThEbjEwZkZSd1lkX2tFZDFEZFBaRFpqNWUxM3ZYdzlqc2xnb29VRFBNNm54dFJtenBKbEtyUzFWV1FzNmRJcVpvQkhDRllpWklOR1BFQV9LZWdYZTZyaS1RLWI4SDdnQVRZWDRlWkNELXpQdVlyYzE?oc=5",
+    "source": "Expresso",
+    "ts": 1797170614
    }
   ]
  }
