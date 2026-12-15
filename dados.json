@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-15T00:00:13Z",
+ "atualizado_em": "2026-12-15T08:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-15T00:00:14Z",
+  "atualizado_em": "2026-12-15T08:00:14Z",
   "dias": [
    {
     "data": "2026-12-15",
@@ -1471,6 +1471,24 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "«Magia de Natal» consolida Barcelos como destino de referência, diz o presidente da Câmara - pressnet.pt",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTzZ5d2ZFYzliUlJWZTJiTDhrQTZXRW1GbW4yTWE4Ni1INHZxMmNHd2dVbFUwelNDY1lWc3dTTHktT0NJQ3YycEpoMmZaS2hnLXBQUTA4Q0cxYlVHUjlpWGpMSXdHUmk2bkpQSVdZTDZ0R19KdGtWdEVucDRuTlNHT0tuZUdkZVNUMU51X0VsS1dLVGxST0tFLU9CdTJkS0RoT0E4a3l2Q0RwUXl6WDZuUUJneFdyZWJibzNv?oc=5",
+    "source": "pressnet.pt",
+    "ts": 1797319457
+   },
+   {
+    "title": "Jovens de Barcelos pedem mais transportes, bicicletas partilhadas e informação em tempo real - Semanário Alto Minho",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX05iX0ZaYzFHTTAzMTdNTWFPM3AzcjBIeDZrUjdGSUU2c1R0eE5BZjF5SjJZWGd6cjNxODdXS2h6NTdHUmRNMGlPR3djZGtIUmFCUndCTnpCQVM2amwyY1dTSGRCZW5OOW1qS0NTRnZhdVRqS2U4TVZ0VjNkc3FSbEEydnNsRGVMdVV6bWl5UEdXRkNQaXFGY05ZUDJISVBuM1lhMDlDZlRiZm9NMzhVX1dScEpTM25vWVN0bFl6ZXJGY2FrSDlvYWoxOUE?oc=5",
+    "source": "Semanário Alto Minho",
+    "ts": 1797274894
+   },
+   {
+    "title": "Fernando Santos Pereira condecorado pelo Presidente da República - Município de Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObm9Xb0ZGUUhaOGVydHI2X00teHFJb3I0bVZkellpZHBzN3JYSS1ncDZtVF85bU5nRmxxR0JQcW1saXpvazhNMHNDSU1EamdkU1VMREJGZTNyV1dWaDJldzZRMkxDLVhYRGFlV0RQVHdSd2ZiMXc4Qi0wNG1aejV2bDFILWFUQXhWRjJsVFpEa1Ixd3BsVXdVN3NLbDVWMHlDdmc?oc=5",
+    "source": "Município de Barcelos",
+    "ts": 1797267791
+   },
+   {
     "title": "Presépio de Barcelos ultrapassa 37 mil visitantes em apenas 15 dias - Braga TV",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm1mYVQ3LUpZdXl2M01FWGxZVWZha19QZ3hiQWZ2OFZJWEJSV3F4bThNcE9qTWFhODF5OThoLW9oTVA0cEFPM1dmdmpjOHJrRk5NYmJhYzYtSE9vRy1UVUN1MnB5a2s2QXgtdzlRTlY0eFdiejZmeWxGUFp0a3JfZFMtdk1EN1lSVlVsc0VOSnA?oc=5",
     "source": "Braga TV",
@@ -1487,27 +1505,21 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3NPRy1wWXpid3M5d2VPdXZPVmJoWFNPclplamI5cllGQmFRM1R4a3puejdOZFVLWU1JOVBrYWs0M0lEV0RTRndqcGl6X1AzV3hWMFZJRDZEcjF3UTJ2clBfLUxTenctcGxYYXdSMUFWd3kyWkhoQ2c3WHQ0S21UM1hRcmRhZGVyRFdwTFhqQjd6djEzZXFqd3hXVjFBdUptdlVQSTViT2lfSi13ZTVSNU13?oc=5",
     "source": "A Bola",
     "ts": 1797265440
-   },
-   {
-    "title": "Barcelos celebrou 50 anos do Poder Local Democrático - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wSTZvNTZhLUVEeHpvczU5MktTdTJfbkRRWG85X1lhdHB0QWg1R25xQ283b3BnY3ZxTW1reHJCOVh2VjA4c1RBbnB4ZlRpajlDeldlZ19uRkw1SllUelUwb09VXzZJU2hvaDY4dHZPTV9ILXNuUjM5a2FCRm4xdFU?oc=5",
-    "source": "SAPO",
-    "ts": 1797261701
-   },
-   {
-    "title": "Vitória do Sporting em Barcelos com dois… Paulinhos - A Bola",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVA2QzZLVmhITEhlY3VLUkRIZTFzZlBtYi1KT3ZVTHZ4X0VtRkZLdmVUTjh4LUwzTWFycjlfeGRaTmNUMDdJY1dMWEJvb3BhamdRd2IydTFwYmcydDY1QW1fWWc3aE1UWUI4LWRjNGlBWE80R3d1enZ6RDJEcC15TGV4SXBEYTdEcGVLMmVad2FXN1dkVmVHek5yZzVMQQ?oc=5",
-    "source": "A Bola",
-    "ts": 1797250980
-   },
-   {
-    "title": "A primeira coffee shop de especialidade de Barcelos - pit.nit.pt",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaTdFZUkwdFllOTZaLUJELTRjYjBHd1FfR0x1VVdkdEE5ZTd1UDg4S3JwZzVGQzkyN01ZTTFmbFVIeGZSSGlGMVJzcGdZYnZEYVJMeFN2UmNIR0ZwMi0tQzZjMlk5TmJ3d0RPcDU5VmRjeE1BcjhRMGVTaGNZcWNDSnYzUnBPeGc1N0o0ZFJ6S2FtYUwyaWY4cjlKZEo4X0pKRTRSUDZ2NEE5RkFxUDh1Z0V0bzRVTm00VEMxNzdFMG0yZ09pSGV1MDBqWWgyWDZNRlBpQ29MTXh1TGxNc293M2NZbw?oc=5",
-    "source": "pit.nit.pt",
-    "ts": 1797247275
    }
   ],
   "esposende": [
+   {
+    "title": "Esposende tem dezenas de presépios de rua para descobrir até ao Dia de Reis - O Amarense – Jornal",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjU5RnZUNTR4OTUySk1TelIzWFFrck9IVEpvSG1NTV9QS3hrUUZ3REcxLTlRZ0VPdnRNNDFNNE1SczctQWctMjNiMXVSUTJXTmdvSjVZbFdEVmtNbWRZMFVPeTU4N1lzOXR6Umcta3NpN2NncFJEb1JNUDVrS0RyRVVMUllpSnd4NWVYdm93cnQya1JQdzd3N0pYeHBGdw?oc=5",
+    "source": "O Amarense – Jornal",
+    "ts": 1797269700
+   },
+   {
+    "title": "Myllenium atua na festa de Passagem de Ano de Esposende, com fogo de artifício à meia-noite - pressnet.pt",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1NtSzAwa0NzTDNYLVliczlGNDFja0FiYkhERFRMQ2FrcU5OUGRtUGpJaWNKTGFYTlZqZXd0MEJzbmEzV0dfUkhSU0pjd0lNVE9uVlVBZXQzUDV1RXdiczFUb3V0bXAxZTNucXBjS3NBNzNlTlFZalhLR3lVOTVIT1ZBT3U5bXljTEY0ZkhFclpybkZjVGxUTEJOQUoza2JQNVkzRFRiMU9wTWU5NHMyU1ROcTdGSWVoSHp0Z1VEbw?oc=5",
+    "source": "pressnet.pt",
+    "ts": 1797247521
+   },
    {
     "title": "Esposende: Município reafirma apoio à Cruz Vermelha de Marinhas - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2NfOU1VT294eUd2WkhiY25JRVVqNC1FbTVqRXNOZDZPWkNoTW1ZQ2ROanJ1LVRHN085cVZnNHpNT3VCenl3ZE9YSGkya05pWlZ3WTVPRU40UnVtZTZKdXpLTENtQVZFd1g3YkJCWlBWbExvNVV2bnlLV0dPdk5RZkJLc3c?oc=5",
@@ -1515,28 +1527,16 @@
     "ts": 1797243612
    },
    {
-    "title": "Esposende: Município reforça animação natalícia com festa e passagem de ano - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPVVUxU2QyeDN2emhHVmhmcEd0S1VHSHhXek5hcl8tRTZ3emFfdnhiS2U1dTZKZ3lNeHZqMFduWVdLbG5CYlZGaDJ0ZzJIUnYwSVBYOFNxMFg4eGYzeUpQd2szdE8tdmR4dGZaSHIyd094VUJvMEN5TUthUEFrclk?oc=5",
-    "source": "e24.pt",
-    "ts": 1797242850
-   },
-   {
-    "title": "Concertinas continuam a animar o Largo Rodrigues Sampaio em Esposende - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVJ4M2ZfTHFncldrNF9vbWxsWW1tZGI4b09BenJuTXV5V2VZTzlKWUwwcjg4czJ0d2FFV3VzRlNjbVlEcUtpWG1nYklfMkFQcEcwazRDamlqSTk4dTl0Zy0wellTQkdnUC1qSjRKNlliWUp5RTc5ck9KS0pidDBqczAwU19HQUNxZVFzNWNGNTNZb1k3QVVGdkRWYVZOVjQ?oc=5",
-    "source": "TV Esposende",
-    "ts": 1797198190
+    "title": "Concertinas continuam a animar o Largo Rodrigues Sampaio em Esposende - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTmZlSFg1MUZSdDFzN3NDZkJHRTFteVozN2t2NXhySmNURUo3U2xUZjdoaGpzd1NkYVVZWllpYmpZRnRScXUwamoxZTRvaUxVSndMX2Z3SVR5WWlMVkU4Qk43Y0t6UXNXSXd3V01zQUZxZ2lKUHZYU0tuNWxacmNtVnVHT2NzSE9ad3dJS2ZLUnYzaGZLVHBHWE9tNTg4NzJOaXlTc043ZGxQdl9Rc3NmWDJ3b3I3aTdf?oc=5",
+    "source": "SAPO",
+    "ts": 1797194520
    },
    {
     "title": "Esposende e Vila Chã em destaque numa jornada negativa para as restantes equipas - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVYzdzdGclI4YW11STNjdDdmSVdIZEhDXzFYRWRKR0FkRWR1VzRNTUJYMFRCM1NJSHB4aDFNWEZNeHlKNjlNRFRFdmd4S0drcUgxVUxyRmxhUlBoUTRZODNpWDF5a1NwY0o4am9HQjVMcG44UVpiMEhBdzdRMHF0VUVXMU5qU0NJOGFqdnJlWWZ4LWFDU1lrVFY1ekxtZkNfV1FaOWN2R2x6OEhHSkE?oc=5",
     "source": "TV Esposende",
     "ts": 1797185837
-   },
-   {
-    "title": "Esposende Avança Para a Reconstrução do Muro de Defesa da Marginal de Apúlia - Rádio Festival",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHdDT3lNQ1hJbklTRDI1VU9zTzVPMVJkTVFJVzRYak5aR1JTQTVmZlFDMnphQnU2eXVVYldGdkYxTS0ySWdzOHRyV2t4YTZBbzlVb3FpbGo4VnZwU2VjLTQ1ZE5CYnlONUJmbTVxeXgtR3lxX243ZEZ1UW5wbnJWMHpHNGpQdC01Z2FfQWtHMzl6dHpKUFk3M2RvaVdMN05pVmR1OGpQX2lEQjNreTFMU0hDaHhGUjdZdjhkeHR3?oc=5",
-    "source": "Rádio Festival",
-    "ts": 1797158400
    },
    {
     "title": "Esposende assinalou 50 anos das primeiras eleições autárquicas - SAPO",
@@ -1547,14 +1547,26 @@
   ],
   "mundo": [
    {
-    "title": "Morreu o cacique Raoni, líder dos indígenas brasileiros ouvido por presidentes - Público",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdkdsSDhibmxDRktkeGRIYVdIZXJCa05pQlVqdnJkak9pRU9sTWxhbDBaV0NhZ2xhckxhNFhDakRxRnRZNHpFLU1YLVA3ZGQ2aTY2XzdjMWowaGtsQ2xKbjJ2UWhSSVNwamVOc0V5MVlIZFoyMFFyVlFHN1l0eEZSTk9JZ3RLajh6OXY0cTlzMHhsNW05TTgtSWNYanV3YUsybXdiWnpiUGtrMVNkQ2hDOUp1NGJaaDBqX2dlLUZKWQ?oc=5",
+    "title": "Mariana Vieira da Silva: “É importante que o Presidente não deixe que permaneça dúvida” no OE - Público",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEZjQzZyZG5sZ3B2YnpfU1RDVEcwS1Q3Mlh4eWU3YUJta0xMU1hXSEthODdTVFNYOVVoMGFLbjdvc2dQdy0wSWtONDhTMDJ5TC0xRXNMakViM0xjRzNJQzliN1dJaUoybEVaZExiZ0Vfd0EtZUZzSGw5ZzFSRUlTcDN2RGRoam8zQTNVd2xlaEhiNnRTM0ZESE11WEkxN0N3MTF4UE5Ea1N6cXlNUkVXTktwMVBmdTRmUlNnVW52ZEhfdVRxWHFXYVI5bThYR0U?oc=5",
     "source": "Público",
-    "ts": 1797277336
+    "ts": 1797287456
    },
    {
-    "title": "Putin nega a invasão da Ucrânia no G20 de Trump e é confrontado pelo primeiro-ministro britânico - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVk5aN0NQRUxRRHhIc19EWWMxdmxYOUU0Tlo4REloa2VvRno5LU5YNk1QV2FyM1RnTWp1N19fSG5VTWJHZHFWUjBDS2E3c3RibVFIeU5vSnptckxYdW5xcnY3VjlQekxRRTE4M1VxcC05TTZOOXBGRkYxQ2lVOGdPaWhZNDJGYUtYZVVDd21vVm1GYmlyOTBRa2k5ZU1CNTU3SzZ0SUpWRXBDVnJfc0hWeFN1ZmRSZXJlN3BTbXR0WlREenlNUWVIQWMwMGo3WGgySTBMWlRXd3hIVDFJRXRmQTdB?oc=5",
+    "title": "Guterres deixa ONU com \"coração apertado\" e \"sem ilusões\" sobre estado do mundo - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdk5kWWdtUTh6YVZaRzZuSjdldGM2X0dBdVF5SHVzOG1CdE44Z1k3eFczZFB4Ymt1U1JEdElKZWUzU3VrSERrclNzVjFFNU95NVlFdGE0NXJyVTFZck16LU1zczBjWDBDRGhaWnd2S1FEaXF0a3RVQV9WdXJHWU1vXy1WN25xSUc4MUkzcTVlTXJaR0psOUZabkJONHdDTzZuZHpPMWNndF9kakxFRS1DQnlaZjVpQdIBqgFBVV95cUxPbmgzbjZNM2NvZWNVNlJmTzZ0SkNpQjBiRGc2eVQ1MGVPck0yRTRNWWZ3bXBzbWhQX3JXM0lIWmh5UjZQVVVJZFcyYVNraUxlNWJCbmNBTS1JaFp2MWxrbFl3NmUzS2lNaHdsdjlOM3JqUml1SFU1UFF0TFRXbVBPb3hOWTBxZmcxMGdKelQxWUhyUWpmWGdlQ1NCa0tlS1VLRG9LX19XdUFhdw?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797284580
+   },
+   {
+    "title": "Morreu o cacique Raoni, líder indígena e referência mundial na defesa da Amazónia - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWU92NzZBTW9MVjFISW5ZTEUyS2ktTXVpZk5oYkZYS0EwZVEwUzF4UkREeTFtV1lycUt5RDhNbkZWZk4tV2w0TThVanlKWUJCWGtVbENNcGZPOHRNUm5aeUN0ZGVJQUVxS3hBMjZIT214eGk1NXdNN0NEX3RBdVpocjhvU0hGaDdYNWdiUVRmMy1haUQ0Wk1Eb0FHaXRneE4xVkw5X1VzV1QxdzV0MTZVcHlHbm9DbU9PNzZyRkRPQ01hclhlSlJpbzlpYkc2cDFBd1E?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1797276476
+   },
+   {
+    "title": "Putin nega invasão da Ucrânia no G20 de Trump e é confrontado pelos líderes europeus - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSnVjNUR5MkxDTndRZkEyR1FhNGdkZGxmWFoxMXpJS2NRYWNGYWFMYVU3Zy05VlJTUEJ6THZDLTltMk9VM0t5bEtURVIwN3dhMkRpdUZZMlJLVHNXd2ZwMFN3RmxtbWpIV254ZU1uOW9lSG5iLWttTmxsYnhuNkhMY2tDRS0tZUhJcFY0Q0pvRDBVS1ZpWDVucUVaMEtjbFVCR0FlTVJPZTZaTE9PY0FUUFh3S2FwNUhlLU5aX1ZaVDdmdVIyYTkzbENVV3hfZGExcnc?oc=5",
     "source": "Expresso",
     "ts": 1797276431
    },
@@ -1563,18 +1575,6 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTng1WHdDNk1xZGpvOGR2c3hoZ1lkOWRYNmxsRmhYbU1IY2JCQUQ1N2FKTmVqTzZ3d294Ni1NTlJwYU9tc1VRMTFlaE9TdjgzOFJRSFpjQUp3WmM0MXhfenc1RnNwclRTMjBpY3NPMFJqU2JyZTdXTWc2cnNIU3NBTlhpMkpEWGZ0ZVh1eURkMGdESUJzX0w1RjJnTjlTX0xHcFhkSVl5V19hQ2k0WGk5XzlDNlhPZw?oc=5",
     "source": "Público",
     "ts": 1797275095
-   },
-   {
-    "title": "Trump disse que não quer receber imigrantes da Noruega nos EUA por não ter ganhado o Nobel? Verdade - Público",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbm9hVV8tZFdkbFRsODVBRUtVSGo0cy00NUpfcjhyMzc0ZzN3N2x6UmhmWUp5MXZrSXRmQnVXRzlLTXRJSExUSWdWOHFoR214ZnhkU3kwNEJCTHRRVkZaOU1qU1pzcjRPNWYzbVVHVWNWVXBzQVV2YUJNbFJ0dzdmZ0k2cVpOOHFMUkJvU3Z6bHlNaEtrazJSOVgxM010V1RscnhwQjI0dDgxSi1oT1IydEhGVnU3bmNLazlEb3Fsank1a1E?oc=5",
-    "source": "Público",
-    "ts": 1797272710
-   },
-   {
-    "title": "Governo de Eisenkot aprova comissão estatal de inquérito aos ataques de 7 de Outubro - Público",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ2V0amJBQ2xxS3pBVW5NLVpGc21EelV1QXlCRTRoWlNoQm9YUm9VRUFQbjZpbzNRNDVRWDQ0TGxrX3NnQUh2czEyRC1oanozOS1LLTIxcVdRWEZLQVMtV2pJcmdReVIwcXROVTZEa2xUcXVpeVFxWGd4UlhZamFwUVJnN1pHSnBtWURWa1RfZ29BbmxfTW5MNmRzQTV4SnJWVEhIamJBM0ltb3RLb3VXOVg1bm1GbUpvUnYxU01WSFBqdw?oc=5",
-    "source": "Público",
-    "ts": 1797267406
    }
   ]
  }
