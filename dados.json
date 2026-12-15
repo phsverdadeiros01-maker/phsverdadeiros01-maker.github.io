@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-15T12:00:13Z",
+ "atualizado_em": "2026-12-15T18:05:20Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-15T12:00:14Z",
+  "atualizado_em": "2026-12-15T18:05:21Z",
   "dias": [
    {
     "data": "2026-12-15",
@@ -1632,22 +1632,28 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Barcelos: Fernando Santos Pereira é condecorado com a Ordem do Mérito",
-    "link": "https://e24.pt/barcelos-fernando-santos-pereira-e-condecorado-com-a-ordem-do-merito/",
-    "source": "E24",
-    "ts": 1797332791
+    "title": "Óquei Clube de Barcelos visita UD Oliveirense nesta quarta-feira - | Radio Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb2pkS3ItcHpvWldoTzdlSzNTN3ZJa2V1bVpKMzJRdFZlV3l3eWVPOEpqcTdWcXBvQWdhV0N6MnJ4MHZuYlVGMVY5eWd4OUh4ZWhEWk91WEg2N25mRzB0Q1d6UXVaRjlqakZxdVpUM2VzN0VjS2JpelQwWVYyMzhpSlkwbl9mNTlUV2FrOW8zWFo1TXZtVkM4?oc=5",
+    "source": "| Radio Barcelos",
+    "ts": 1797356169
    },
    {
-    "title": "Barcelos: CHEGA empossa nova concelhia liderada por Carminda Campos",
-    "link": "https://e24.pt/barcelos-chega-empossa-nova-concelhia-liderada-por-carminda-campos/",
-    "source": "E24",
+    "title": "PSD de Barcelos junta 1.500 pessoas e aponta ao futuro do concelho - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3hUWUdpZ1lDa0w1dGRSSHFJYW80UU5DNVRhbzJXSkt0RFFNRXl2Ty1KVHJuTGc2ZDhkaFJBZzR1b0VLd3htVkZkOG9pb3p1RVJCZXZOY0txSk0ycmtFdUlGZ3dVUEU0N0tjbXhEYzBON3p6UThvSnZFbTI1VDNuME9QcVhEYjNVbDVjWG9NVQ?oc=5",
+    "source": "Braga TV",
+    "ts": 1797354900
+   },
+   {
+    "title": "Barcelos: CHEGA empossa nova concelhia liderada por Carminda Campos - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX191SWh2eXlWSVQzbm5DQllXUmFBaDBwN3Y3cWowUFhIM0FScXNnb3JrQVJlUlBGWjVuQXI5cjdMbkFHVk5oR0gzQ2RWMjY2X2tOY05rSjBiWHE1ZGRNS3luTkw2OV9KZmotX1ExakZlcGxpRWYzQTVWX0xqYms1UzZINElkeGZaZGc?oc=5",
+    "source": "e24.pt",
     "ts": 1797332667
    },
    {
-    "title": "Karting: Manuel Miranda, de Barcelos, conquista Taça da Madeira",
-    "link": "https://e24.pt/karting-manuel-miranda-barcelos-conquista-taca-madeira/",
-    "source": "E24",
-    "ts": 1797332295
+    "title": "Presidente da Assembleia Municipal de Barcelos e da Associação Nacional de Assembleias Municipais, Fernando Santos Pereira, foi condecorado pelo Presidente da República - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNlc2bEdXM1dHVmliQW1HbzQtU29NZ3ZzODhldm1MdGxVekRTOFdRMkt1NC13SnFQSjNNQzJYdHZhbjhVMHFQdTNoLTV4OXpfUVV2aU5qbnZ5U0ZwRERtOGFkd3dZa2JGdkZnZnFYTVE3TWVGczFLTHB3THU5cnpiWmgtX1VWRmVOalJxcWxrQ1ZHa2swbjhWSHA4Mmk0Z1ZrODJZdkhfU3JLWEg3Q2VYZ0h5emRYU2hXLXhlVVh4TDl6YWJjTndWelZrNktOS05wdmZwTVNnajlvSlBEeFJ5Y2hJaXBzRE15elVpd214eVFXdlV6OXpreGZwWW1hTXAwbjBiWkVhM0p1T1FEa0UzTUxRWmVKRDg?oc=5",
+    "source": "SAPO",
+    "ts": 1797329631
    },
    {
     "title": "Desfile de Tratores - Agenda Barcelos",
@@ -1656,19 +1662,25 @@
     "ts": 1797327717
    },
    {
-    "title": "Jovens de Barcelos pedem mais transportes, bicicletas partilhadas e informação em tempo real - Semanário Alto Minho",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX05iX0ZaYzFHTTAzMTdNTWFPM3AzcjBIeDZrUjdGSUU2c1R0eE5BZjF5SjJZWGd6cjNxODdXS2h6NTdHUmRNMGlPR3djZGtIUmFCUndCTnpCQVM2amwyY1dTSGRCZW5OOW1qS0NTRnZhdVRqS2U4TVZ0VjNkc3FSbEEydnNsRGVMdVV6bWl5UEdXRkNQaXFGY05ZUDJISVBuM1lhMDlDZlRiZm9NMzhVX1dScEpTM25vWVN0bFl6ZXJGY2FrSDlvYWoxOUE?oc=5",
-    "source": "Semanário Alto Minho",
-    "ts": 1797274894
-   },
-   {
-    "title": "Presépio de Barcelos ultrapassa 37 mil visitantes em apenas 15 dias - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm1mYVQ3LUpZdXl2M01FWGxZVWZha19QZ3hiQWZ2OFZJWEJSV3F4bThNcE9qTWFhODF5OThoLW9oTVA0cEFPM1dmdmpjOHJrRk5NYmJhYzYtSE9vRy1UVUN1MnB5a2s2QXgtdzlRTlY0eFdiejZmeWxGUFp0a3JfZFMtdk1EN1lSVlVsc0VOSnA?oc=5",
-    "source": "Braga TV",
-    "ts": 1797267588
+    "title": "Pol Manrubia de saída do Dragão e provável regresso a Barcelos - A Bola",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3NPRy1wWXpid3M5d2VPdXZPVmJoWFNPclplamI5cllGQmFRM1R4a3puejdOZFVLWU1JOVBrYWs0M0lEV0RTRndqcGl6X1AzV3hWMFZJRDZEcjF3UTJ2clBfLUxTenctcGxYYXdSMUFWd3kyWkhoQ2c3WHQ0S21UM1hRcmRhZGVyRFdwTFhqQjd6djEzZXFqd3hXVjFBdUptdlVQSTViT2lfSi13ZTVSNU13?oc=5",
+    "source": "A Bola",
+    "ts": 1797265440
    }
   ],
   "esposende": [
+   {
+    "title": "eNatal: (Vídeo) Mercado de Natal animou Esposende e marcou balanço de Carlos Silva",
+    "link": "https://e24.pt/enatal-video-mercado-de-natal-animou-esposende-e-marcou-balanco-de-carlos-silva/",
+    "source": "E24",
+    "ts": 1797357269
+   },
+   {
+    "title": "Esposende acolhe I Fórum «Género(s) em Diálogo» sobre igualdade, diversidade e inclusão - pressnet.pt",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZnNtLXZaVndSekZkSG10RDI1LV9EUlVGMG4zU1NQdmJMaDJyNTMtTzFUREI4T05lMFotVFJqaXBPUkdOMkZDcTlZdEFRbmx6NXZkUDRrdUxrTkNjQkVVa3FsNjZhaVYtaWctd3RjRjAxUGF5N0VZOGZtc0JZb3JENjFpMmdDdXFWeWVMd2hxQTU0anJmY0Rlam9VNllZSVlFd2pLUjZpOWJheGVYT1dqQ21jTXI?oc=5",
+    "source": "pressnet.pt",
+    "ts": 1797351911
+   },
    {
     "title": "Largo Rodrigues Sampaio transforma-se no palco das grandes noites festivas de Esposende - maissemanario",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmM4ZlFUaTNUR2poUTVuTTNqY1EwcXN4MWpqSDVnTWxWZG15VG4wUU5PWVg2OExpMHk0OUhreWMybVRLTFg5N0Zta0dQWkwwdHdXYVVTZGdqeHowTWlKUmJwbkZUVXVMUHU0VU4xd1I5ZnVzMGMwSFpKZE8zUlBXY2MycVk0V1ZaU3hHNUJfd2pueGdrR0pvdmRDdVhuM3NMcXUwbEVkOWh6VXFudVVCQU53NFNuX0h0V3JFNE9YUXE?oc=5",
@@ -1692,50 +1704,38 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRnIxMDZ1V0lkdm1qcU1EMjhPWlVTLVQtQWJJU3UzcGJXYkJaSUM4YW5oT0V1OGkxSEpCN2drV0pvNGJKbVo4Mm43NDYxNkVDN2dUOUkyR1ZEUnUxcnhWdDRLT3phNlIxRVZZckNxTlp1RkJxc0hfY1RBTERzVU9YLVlHYTRvVTFud0MydExTbC12UEV3dllGWXlPOUR0LXFXQU1HeklfLUVLQ3NOOVA0Y253?oc=5",
     "source": "O Amarense – Jornal",
     "ts": 1797198180
-   },
-   {
-    "title": "Esposende e Vila Chã em destaque numa jornada negativa para as restantes equipas - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVYzdzdGclI4YW11STNjdDdmSVdIZEhDXzFYRWRKR0FkRWR1VzRNTUJYMFRCM1NJSHB4aDFNWEZNeHlKNjlNRFRFdmd4S0drcUgxVUxyRmxhUlBoUTRZODNpWDF5a1NwY0o4am9HQjVMcG44UVpiMEhBdzdRMHF0VUVXMU5qU0NJOGFqdnJlWWZ4LWFDU1lrVFY1ekxtZkNfV1FaOWN2R2x6OEhHSkE?oc=5",
-    "source": "TV Esposende",
-    "ts": 1797185837
-   },
-   {
-    "title": "Esposende Avança Para a Reconstrução do Muro de Defesa da Marginal de Apúlia - Rádio Festival",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHdDT3lNQ1hJbklTRDI1VU9zTzVPMVJkTVFJVzRYak5aR1JTQTVmZlFDMnphQnU2eXVVYldGdkYxTS0ySWdzOHRyV2t4YTZBbzlVb3FpbGo4VnZwU2VjLTQ1ZE5CYnlONUJmbTVxeXgtR3lxX243ZEZ1UW5wbnJWMHpHNGpQdC01Z2FfQWtHMzl6dHpKUFk3M2RvaVdMN05pVmR1OGpQX2lEQjNreTFMU0hDaHhGUjdZdjhkeHR3?oc=5",
-    "source": "Rádio Festival",
-    "ts": 1797158400
    }
   ],
   "mundo": [
    {
-    "title": "“Temos menos vergonha de participar”: quando a Filosofia ensina alunos estrangeiros a pensar em português - Público",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRzNFY2FDcFlZTHhFQmYxX1FPYUttbFA2djhIUVYxNEVtc1R3aEVBY1I1U0JBSnBKVi01aWdnMEZIX1UyaFdDY2ZJN1ZHcnhINkpFbDdtREhTTjJNYVVmeUFlYUJMOUtFY0ZGdHpvdlAxM3pSWUFvejJjT2ZyNEFfdzRYTS1yVkVjUlZmYXdJNm8zTG9ZelB4cm16MFVnT2Z3QlktcXNLWjZHSGRMZW1CUUZITE04RmwtUV9fdjdPVzB6emZkMHZ3V3lmSUNLdnRlZndvUGVR?oc=5",
+    "title": "Rui Pinto vai mesmo ser expulso do programa de protecção de testemunhas - Público",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGdGMUhIYVFLUkZZdGVHaS1aZm5DSlpwRWZNSm1FR3kzQWVOeVdIT19YeS1HYUJteEhxZkRRNjktQlM0NmJqMnFZU3B2aUc1dmZwZ3NfcVoya3luREtVaUJqYnBZNU9RX2lBX192NVg1UkJUQlBvRTdqUmFUZjFneDVCM09mT3B2bF9yeEJQZjFGWWQ4aVE2VWYycFpmdVIyNmdhQ2gwSHhGRWJLTy0zckp3?oc=5",
     "source": "Público",
-    "ts": 1797315000
+    "ts": 1797344081
    },
    {
-    "title": "Dois aviões colidem em pista no Aeroporto John F. Kennedy em Nova Iorque - Jornal de Negócios",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbzRJU0o2V1liRE5val9ucFpxWnBSYmE4V3gwWG5GdU0ySm56OFRBVndvc1hkMWFVVzViQVR3RHZoWUdsRUIyd2NWbzhsWThIazFNUDBOVjk0RkNkYVdsUWRmN2pudTYwR2ZkOWNLTlRpOXdLQWd4dTdTSzRkcFdQSm9ZdEZCY0FMWDNlWWQ5SlZkNTZaaUppd2d0ck5pc1c0MHh1dEViNUdhT3BGak1mLThFOEZwQVZhTVR6Y2UzNTNOVTFtOG9yN3diXzNoUnNoZXBxcllENNIB0gFBVV95cUxOQ2hKQkl2WEZySG95enNuZXZrRlc4dzFRS3BxZDBMQ2dnVFlsQm9uWkRLVFdxUXZDY2ZvVUpURGFUWmd6UmJjaGR1OE9PS3M1SzBBanItY0E4aGZjV2V3R1FpZkNCdlN1cTR3YUVDM2RKb0tycmlxa3J2Yk05NkVOX0V2ZENJclhySUk0X1hzUXlDb3pQOXc3QWpWdEtOTndqLUJQQkRrd2pyUDJlUVVTOEh0dGthMXUtai01dE5QOExDeFBIc3NMV1VndnJiTnpxN1E?oc=5",
-    "source": "Jornal de Negócios",
-    "ts": 1797292800
+    "title": "Produção adicional no SNS: equipas ganham em função da resposta às listas de espera | Saúde - Público",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTXVoM2ZPYUtuOWIyck9UU3VtOW9wak84ejV4SFhyMERtWjFnUHJQY3RhZ051UVZxa2h2d1hOeF9pVVZTeHBhZW5mUWdxNFBZMTB2OFBMT3k5bkFXWG1MdjZQWTVya2FyYkIwenhManVkWkNCT0dwZEl6OVdvdnBTYThpU2h5bkc5a0U5d3c3Q2VQTG9ybm9XMExEV2IyS1hTd2lONzZJbUEzRHdaMnozaThZSnBkWU1rWkFGOG55d2FvbWJxWUpHSGpGbDhFZDBJTVlORQ?oc=5",
+    "source": "Público",
+    "ts": 1797337814
    },
    {
-    "title": "Chanceler alemão desafia diplomacia russa no G20: \"Quantos soldados russos serão sacrificados?\" - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb3lfR3dHMkJWelpKcW1sQkxNTTZNb0NTc0JHNlBIcU1wNDNHN2VSTnFXUXpPTjIxZmJYOF9XejFweDhyNE40b2c3RmEzb1lQaHZ4aGhhcUFJUUNMb2RHc1hiZE1LNm9Ncm04RmpxYzRGYl9DYk4xUVJkOWJkd3ZIS2YwYXFqZDJ2MWJKaXFaZjNwdnMtY3FRMHQzOE9XUVJIZm5TT2ppYi1vLTVJQ0dnWFMtMnVrRTRhYlA2NlFJbUhYNXBEMDlIUGZVTmxwUzV1YkNUUjRwVTJISE1yTDdRY3dCbktTZkpuYjQweDVwd1JMQ3RRd2JvYl9Xbw?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1797289993
+    "title": "Novas imagens mostram os instantes que antecederam uma morte que está a chocar os EUA - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUnkwVEJhdjZQd2VCLVQzX0JFMDZCNlRzdUNSX2hCYkh3dlI5UnVsR29mbkswRUFGVU5Leks1a2VfcGdEMFJxVWRBaFpkZFh4Rk05emJjS0VTb0hRbXV3RWM3Nks5MHJZMnpmODlIVEhuUlJxcXM4RFhhNVRkZWVrX3R3bUhvaTN6bHgyczdqbExXRFF5UWdXS3RMVEZ0WldhMWM2NzZSTmQ0ZnoyUXJTUVVfX2lYX2dnN0w2Z1lCUWhuNlk4bWxyOGdhMlMySHZfY0twLTNHc0c4N09zdmFjb3pucHVTNXpSNTRCc0FUTFVPQTNMVEFucFJTZUtCbHRwS1E?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1797336357
    },
    {
-    "title": "Zelensky agradece aos líderes que confrontaram Putin no G20 - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWlVkT1FfTVItS2s2RnlHVHpicW8zSjBuX2xuZFpCZC1VTjhudnlMWng4WmlxVVhlNk9FWERfOWhsT0gtbjV2UF9DdE1RenNteU1VQmRoUDNjRTJBVkMyZWtoeUo1LUZHT2RFTWRzSEE4QWlyOWlDckpleGp1QTBWUEpoZ3pUNHRWTUFTZEZ0VGdfeUprR2JuRWtNVnVkZjJzQURCcXlrTTE0RDlzYUxGc1c4em0?oc=5",
-    "source": "Expresso",
-    "ts": 1797286417
+    "title": "Henrique Raposo: “Os homens acham sempre que têm direito ao épico” | Podcast - Público",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTdaSWZlN3ZoUVV2QUJEa21QbFZ1RklTdGZJQndIaWtMZDR6cTdqWEI2M3gxTEpQUWpoNEJvd2FpSk9kMzJwMVJISWRseURJUExTeGFrVTV1bmk4eDRvcVZYeTlCU1BVLTlwOElkVFJnV05ZbHJjOERnQzQ0My03V01EYk5vQXEwd2pnTVliU055Q0VFYjQ4SnNaZ29BX2s?oc=5",
+    "source": "Público",
+    "ts": 1797330660
    },
    {
-    "title": "Guterres deixa ONU com \"coração apertado\" e \"sem ilusões\" sobre estado do mundo - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdk5kWWdtUTh6YVZaRzZuSjdldGM2X0dBdVF5SHVzOG1CdE44Z1k3eFczZFB4Ymt1U1JEdElKZWUzU3VrSERrclNzVjFFNU95NVlFdGE0NXJyVTFZck16LU1zczBjWDBDRGhaWnd2S1FEaXF0a3RVQV9WdXJHWU1vXy1WN25xSUc4MUkzcTVlTXJaR0psOUZabkJONHdDTzZuZHpPMWNndF9kakxFRS1DQnlaZjVpQdIBqgFBVV95cUxPbmgzbjZNM2NvZWNVNlJmTzZ0SkNpQjBiRGc2eVQ1MGVPck0yRTRNWWZ3bXBzbWhQX3JXM0lIWmh5UjZQVVVJZFcyYVNraUxlNWJCbmNBTS1JaFp2MWxrbFl3NmUzS2lNaHdsdjlOM3JqUml1SFU1UFF0TFRXbVBPb3hOWTBxZmcxMGdKelQxWUhyUWpmWGdlQ1NCa0tlS1VLRG9LX19XdUFhdw?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797284580
+    "title": "Delcy Rodríguez concede perdão a 1200 pessoas: é o maior indulto político da Venezuela - Público",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT2JsSTRhRzl6OFBELW96UEU2WkQxeFVDc0lfVUVxTHRGX0Fva0VrMHNlc0toYS1ZaVhYWjRDY0QwdVo1ZHdocFhaNFNSV21RUG5PWGhDWVZlT1k3bkNkdjVzMmMxSGlRckFfakJoMWZhbXRVdzVDUDhndGdYbnVMVWJ5V1BGVUFmbkNXbWxnSnhxaFdBTWw5VlBIMW5ybVB5VWxoYklyZnhFNklMUTBVMUNJcWdyTk5QMmk1Sl95UG5CTGtkZWE4S3RUNWc?oc=5",
+    "source": "Público",
+    "ts": 1797326518
    }
   ]
  }
