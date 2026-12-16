@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-16T00:00:08Z",
+ "atualizado_em": "2026-12-16T08:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-16T00:00:09Z",
+  "atualizado_em": "2026-12-16T08:00:14Z",
   "dias": [
    {
     "data": "2026-12-16",
@@ -1483,6 +1483,18 @@
     "ts": 1797372115
    },
    {
+    "title": "Sporting: pirotecnia em Barcelos vale multa de mais de três mil euros - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORklpQV83TDZfa25yb1d0azQxeVdZVWE4dWI2cloyTUdEV2lmR3FPV0ZQaFdPMFNwaEc1SDRVaVdrN29kdzAzMkw0R2t2SDhTdVlnRnUwNzFKQmsyT3hydjZRaHU4ZG1oUTdUWW1HZmVsb0E3ZTF5WDhZZ2N1OURzdFpGanNKd1JfeWtFT3RwYWsxNS1UZzd6YkdpMWc1OVNvT2k2aHdPSmRQdw?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1797371290
+   },
+   {
+    "title": "Teatro de Barcelos evoca em Chaves os 80 anos dos acontecimentos de Cambedo - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGo1a0loYzZxX0tscVMtcjBtVnlObEJPaHgyekRndnN0c3l1UndWMzg4Y25hbEdKWEk4YWFmMTQ1Z1ZlSnd2QlhHMXdJbUxPQi1UeVc1TUh4UVNFV2Z4cDVrQ1ptNnZ2QUpHZlFaNzVCMzBWQlF6Nzh4LWlVRTZFclpoSkZKemFJT3pLMkZTZ3puRm1hMjdXSU1Tbw?oc=5",
+    "source": "Braga TV",
+    "ts": 1797371047
+   },
+   {
     "title": "PSD de Barcelos junta 1.500 pessoas e aponta ao futuro do concelho - Braga TV",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3hUWUdpZ1lDa0w1dGRSSHFJYW80UU5DNVRhbzJXSkt0RFFNRXl2Ty1KVHJuTGc2ZDhkaFJBZzR1b0VLd3htVkZkOG9pb3p1RVJCZXZOY0txSk0ycmtFdUlGZ3dVUEU0N0tjbXhEYzBON3p6UThvSnZFbTI1VDNuME9QcVhEYjNVbDVjWG9NVQ?oc=5",
     "source": "Braga TV",
@@ -1493,21 +1505,15 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaV9RQmRBLWhyQldzUEdDSkM3SUwtczhodFVQczdlU01BZzluRmxjTlV5SUhfeGEtWHQ2OWhTTFRfaWtSU3U3WFdjbzZtUEpEQW12WERwUVVnUGJIZlFQb3JpcW9xeVVLZlllLVRITDAtY05neE9iOU4zVU9XeEtHZmlzejdVQmEzNTlYaFU2WE1rM3pHemxxWDJ5Qk14MGFfTmkwYXhtZjNicDNSSDBFZk1EaXFhb1NpOWc?oc=5",
     "source": "Fama Rádio e Televisão",
     "ts": 1797353196
-   },
-   {
-    "title": "Presidente da Assembleia Municipal de Barcelos e da Associação Nacional de Assembleias Municipais, Fernando Santos Pereira, foi condecorado pelo Presidente da República - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNlc2bEdXM1dHVmliQW1HbzQtU29NZ3ZzODhldm1MdGxVekRTOFdRMkt1NC13SnFQSjNNQzJYdHZhbjhVMHFQdTNoLTV4OXpfUVV2aU5qbnZ5U0ZwRERtOGFkd3dZa2JGdkZnZnFYTVE3TWVGczFLTHB3THU5cnpiWmgtX1VWRmVOalJxcWxrQ1ZHa2swbjhWSHA4Mmk0Z1ZrODJZdkhfU3JLWEg3Q2VYZ0h5emRYU2hXLXhlVVh4TDl6YWJjTndWelZrNktOS05wdmZwTVNnajlvSlBEeFJ5Y2hJaXBzRE15elVpd214eVFXdlV6OXpreGZwWW1hTXAwbjBiWkVhM0p1T1FEa0UzTUxRWmVKRDg?oc=5",
-    "source": "SAPO",
-    "ts": 1797329631
-   },
-   {
-    "title": "Desfile de Tratores - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UNkZDaHpTTHNRRDBmUjRXLThGaVFzZ09SMFlXVXc5ZjhHQXJKblRtX2o4S09hQ00wVFhtbmhIaFF1SkhkbVlfbEpxNlpOc3JxMW9oa0FWWGMtVjlMMEI2QjhSaWhQdHRCd3c?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1797327717
    }
   ],
   "esposende": [
+   {
+    "title": "Medina Encantada: o primeiro Mercado de Natal da Escola Secundária Henrique Medina - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVV6b0phd0RZNUNZQlZTeVZHdUpHMFdqUEV1dGpEaW1hTXUweGJPXzJUTmtWeGMtN2F5LXFIWEwxQ1hkeXVscEdUWUd0bnYxTzZJU0t3Y0VNUW5QeDVlaklrYzg4UjhKcjdtdzN4MHNEWDF4U19aR0Q4N2FVbGxCc0prZ2l3alVXZHdYOGpqTnpkN3dKR2VqZzNzMk8xZTN5YkV1OUtRQmtwWFVtUHhF?oc=5",
+    "source": "TV Esposende",
+    "ts": 1797378995
+   },
    {
     "title": "Esposende debateu igualdade de género e direitos da comunidade LGBTQI+ - O Vilaverdense",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEx2YnpJd2p3MmxrQmVDNHAtZktxRmJqSG9ral9DUm8tVHh2X1lQWFNnSjJZTkhBQUNBSWpRdDR2elV5Y1puYlNuZFJrOV9YZXpKQ0dEcnpRU2xIam9Da09DYTQtU2ROTUZKT0Z2LVR4a29YUVhtY2VaNlZZZDFzLTVJNHNfdVNFbFh0dGxSdUJRZ2dNbzF2RDRnYw?oc=5",
@@ -1524,13 +1530,7 @@
     "title": "Município de Esposende abre consulta pública à alteração do regulamento das Bolsas de Estudo Eng.º António Couto dos Santos - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUjFjazdkbDMtVkphdFdhS3hkU1Q0bjZZTHVZOHJkRTdqRFdmdkJKOS1rUmFKWTZnd04wcHVnWUxhMi0wYmJ1bWJnLXRGYzJudHUtZmZaZ3pqa0lhbktjYVlQQzNwdFdvbURkaWhVdzkxbWFiWG9OOS1MNWxhbXp1Z1NhT1FySkV5Z29uTHdjbkcyMzhzRlhnUkdGX3VoQzFld0hZRU9XVVJGdUJaaFdUZDBpS1ZxSzJSTlNESDY0a012c3BONTA5SDlud1YwSzNWY3VQdkpRRElwaFVtV0tfZ0Q2VFZkdDg?oc=5",
     "source": "TV Esposende",
-    "ts": 1797361975
-   },
-   {
-    "title": "Medina Encantada: o primeiro Mercado de Natal da Escola Secundária Henrique Medina - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVV6b0phd0RZNUNZQlZTeVZHdUpHMFdqUEV1dGpEaW1hTXUweGJPXzJUTmtWeGMtN2F5LXFIWEwxQ1hkeXVscEdUWUd0bnYxTzZJU0t3Y0VNUW5QeDVlaklrYzg4UjhKcjdtdzN4MHNEWDF4U19aR0Q4N2FVbGxCc0prZ2l3alVXZHdYOGpqTnpkN3dKR2VqZzNzMk8xZTN5YkV1OUtRQmtwWFVtUHhF?oc=5",
-    "source": "TV Esposende",
-    "ts": 1797360283
+    "ts": 1797362050
    },
    {
     "title": "eNatal: (Vídeo) Mercado de Natal animou Esposende e marcou balanço de Carlos Silva",
@@ -1539,13 +1539,19 @@
     "ts": 1797357269
    },
    {
-    "title": "Largo Rodrigues Sampaio transforma-se no palco das grandes noites festivas de Esposende - maissemanario",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW5lVzNhUEI3MFVuclNvUkVjMG5ocG9qNnVvR1V1bkVsYndOem9LbDRKeWxjUWs3NjdYcVh6WmM3UzUwTkl6V28zNnB2eWE1czFJOVNjNjJoekptdS1XT2NIdHBlYVo1X2VaWExmSXZwNFZHSGpzQ1lBbVlXLXA5bktreWpmT0V0SmJUSXlqZ0RhYklWcE85eXhhdnFORFc4TUE3d05sRDExeHJUSVRMMGt5X2xuWHZwczdBMw?oc=5",
-    "source": "maissemanario",
-    "ts": 1797321702
+    "title": "José Carlos de Vasconcelos agradece a Esposende o Prémio Rodrigues Sampaio - e-cultura",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EdVlHUGxDOGp1Y1RoSG1walRFcWNKdkcxMzVKR0lqRkpXa1RxRG52Z1ZPdjFWbnRoQUxSUmo0d0ktbEdEekczQm1uTWc1Zw?oc=5",
+    "source": "e-cultura",
+    "ts": 1797284246
    }
   ],
   "mundo": [
+   {
+    "title": "“Agora temos a Gronelândia para sempre”: Trump encerra G20 marcado por provocações, divisões e omissões - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTmd4QmFBTVM5aUVTYXVldl85WF84WWpYWHplMmxxX1ptQllBNXZJUHBxTUtUdjI1UVlnOUpHRTVBbHF6NnF1RHowbFVrWVgxTjVqdFpKV2wwS0laRERBclNxQ0dScEQwTVZqWmRIdjg4UlhuZWV6Qk5PbHlXdTI3N1NkNkI5S1JuNDBsdnhiZWFNVkVlUGs2SEV0bk41SWpyT3luaWZXUDZ0SVNTMjdrMkc0ZTlkT1Zabk9HOHFCVkZNUEVMYTFlWW5oa3Q1WGZxQ182NDhjRUZOMmUzNDRpZ2tRREE2dw?oc=5",
+    "source": "Expresso",
+    "ts": 1797376715
+   },
    {
     "title": "Ataques russos fazem pelo menos sete mortos em Kiev e Dnipro - RTP",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmlHN1FlVnh4WGwyWVZqUHR1WkJ4Tk9MNXpORktKWjRsa0JoQ2xuM2lfWkl2T0UzQURQRlhib1V4UUZubXdZemlWYjhNVl9kVmpJeHhQVHBLYldJZFpGQ1FMblFsa0xWajJYaW5wVzBCcTlhcVJFa2dKSUFGY2l5ZmdiTkxnZEgyMVhVR3ViQ1VfUEZmSll1dWlSS1NRQXZFZWdNZGF3?oc=5",
@@ -1553,28 +1559,22 @@
     "ts": 1797374567
    },
    {
-    "title": "Cimeira do G20. Declaração final não contou com assinatura do Brasil - RTP",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUg3T1E5Qmhtd29KRzVPOG50cjhVZGR0ZWtfMUs2VXFkNHN2YUprS0xBbzFJNDF1WGFTZlNDd2xuaGM4dFVaNlk4WjJOWHhQZkwzSUY4QU81U1MwSzJ5dTA5dU0zU1pUYWg4RUs0YnNlQzlIdXExQU1tbl9VZW5kWXpkd1phTDZ5YmRPajRnSTBSV2FpX2g2ZTZhSGlGS1R6a0NERm9iTXozRk0zQVpB?oc=5",
-    "source": "RTP",
-    "ts": 1797374159
-   },
-   {
     "title": "Sergei Lavrov. EUA mostram maior \"compreensão\" com motivos russos para guerra ucraniana - RTP",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVB5ODEzMndWeFBOZTFUMURKZjFzb1FEOXpYQVdDWk5XLURBdFhLTUI3dWZyb1pUNy1Kb3B1MzJXNVhtWVVkQU5lbHBHcDNKeVhmdnhaVUdfbXNVODIxdlpXV2tfdWlpN0hCQk4zRTVkVTFoSmdLTXNxYVI2ZXFlSDNYMGNVUWdTNC1RSGlid3VjWVNsNUVnbEIxLUJ0SnViZkItTk5HcS1qanJlNFFwMUZYbnpsZnFGdTJfUHctRlRiTnFiR2c?oc=5",
     "source": "RTP",
-    "ts": 1797373156
-   },
-   {
-    "title": "Donald Trump \"rejeita categoricamente\" regulamentação global da IA - RTP",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzFDdExSYnA0dzVTT0NSNWpXTlE4MGlKVmpud1R6VDBWNTZuTk8tWm5icWtqLXc1LUZpbFI2Q0VHTHF4djFjRkRBdWh4cmVhbXo0SzhVREtTY3B2UGYxekpYZVNNS2xoMXpqS2w4bGdSaWkweXBvdjhGbldxNnRUd3lkSWZRbDlsUG92TTRIb1FPNTU3N1MxWExvb2pVcTBDemkwRTlOYVpqMFE?oc=5",
-    "source": "RTP",
-    "ts": 1797371235
+    "ts": 1797368139
    },
    {
     "title": "Tributo a Guterres na ONU marcado por críticas dos Estados Unidos - Diário de Notícias",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHBlUnVpWE51ajVGSjJTYUVoWXplTDNXdE9SbjhHUllZWU5aRTM4SmVOb3BNMWhEWGc5czJDYXJVMlBheXpadlFybTY0S0RmaVJUcURudnBhYkY5a0pHbEFEQXB4ZklzOWZsQ2QzU3ZpdWplVnY0andzdzZGZ2FzNjE5a0NjMDV6bFZDYjBCUzNwMGxEQWpYLUhJLUc?oc=5",
     "source": "Diário de Notícias",
     "ts": 1797355937
+   },
+   {
+    "title": "Parlamento Europeu vota a favor dos carros a combustão após 2035 - Razão Automóvel",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0dPN3EyTzF1blNPazZEVTlwQUNGSWo1cTRJeEJGR09IaWxmeFdZRHhtOE4zckdjeXdRVk1MakhaM3dpT0ZfVXZ3eFhwWWZfYjYweHJTRlZaNU44TlB3Mlc1VFR5U2tyNFdNTlc5RWNXSmd6WXZZa3F2eXdjcERuNzh4WHNvb1puWXVQMnQzV0JmR0l5LVJvTjFPd25KdVphcVktUy1yd3lGWVM5cUlxUkVhTkY?oc=5",
+    "source": "Razão Automóvel",
+    "ts": 1797354575
    }
   ]
  }
