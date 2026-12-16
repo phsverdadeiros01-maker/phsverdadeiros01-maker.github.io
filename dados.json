@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-16T12:00:13Z",
+ "atualizado_em": "2026-12-16T18:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-16T12:00:14Z",
+  "atualizado_em": "2026-12-16T18:00:14Z",
   "dias": [
    {
     "data": "2026-12-16",
@@ -1638,16 +1638,10 @@
     "ts": 1797417234
    },
    {
-    "title": "Empresa de Barcelos constrói 24 apartamentos de custos controlados por 4 milhões na Maia",
-    "link": "https://ominho.pt/empresa-de-barcelos-constroi-24-apartamentos-de-custos-controlados-por-4-milhoes-na-maia/",
+    "title": "Empresa de Barcelos constrói 24 apartamentos de custos controlados por 4 milhões na Maia - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVNXOUlHZWRXcFV1YkpxcEtoZWZjdkVlb19VNnZIWXBnTngxWjdtQjR0NzMtTzFjQm1Mczk4WnlPWFE4dWxvOUxGUnd3dUhUZWpGRFRUU3MwRldlTm5XeS1xcmZDX2EtclFzZEhXRjZvamJWajI5SERFeFNKMWdfejZjZzRIYUd3Qzd2RDU0X3YwY2x1WjhObWxJZC1JMklieTBtY1pCRFVGSlk?oc=5",
     "source": "O MINHO",
-    "ts": 1797415846
-   },
-   {
-    "title": "Ciclista barcelense João Matias anuncia final da carreira - | Radio Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa3ZlSk1PMDNBUXlOVGVIYWtxSU9Za3F2SkRvQ2w3YUJlWDZnT2psUUpkQnRQYWlFU01jSjI1cGV6d3paY1I1eHVocmJla0x4aC1jRS1zam5mN0FVNUh3Z3o3eU9XWXNyYkhJWXZsWGFkV2I3Wk1HOF9ZeXliczVNZkF3bGUxTEl6bEVF?oc=5",
-    "source": "| Radio Barcelos",
-    "ts": 1797414822
+    "ts": 1797412200
    },
    {
     "title": "Fatura de Barcelos: Sporting multado e Maxi Araújo suspenso - zerozero.pt",
@@ -1659,21 +1653,33 @@
     "title": "Festa em Honra Nossa Senhora da Expectação - Agenda Barcelos",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU0NKSVhBS3E2VG9BdnF6bXVIOVFyaUtIdG5QOTRpR2ZCc0p2bnNJSmhUOVFWTmZuaTViODdqNVY2Z2MtUjc0VWxmUnlfUnVOV1hOaUZaWHRWWVF3a1VBTDU5S2dJbDVFZTdKcTNwWFRwaDlMNHROcy0wb2k2RWJROXVaSDg1MVFN?oc=5",
     "source": "Agenda Barcelos",
-    "ts": 1797411803
+    "ts": 1797411785
    },
    {
-    "title": "Óquei Clube de Barcelos visita UD Oliveirense nesta quarta-feira - | Radio Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb2pkS3ItcHpvWldoTzdlSzNTN3ZJa2V1bVpKMzJRdFZlV3l3eWVPOEpqcTdWcXBvQWdhV0N6MnJ4MHZuYlVGMVY5eWd4OUh4ZWhEWk91WEg2N25mRzB0Q1d6UXVaRjlqakZxdVpUM2VzN0VjS2JpelQwWVYyMzhpSlkwbl9mNTlUV2FrOW8zWFo1TXZtVkM4?oc=5",
-    "source": "| Radio Barcelos",
-    "ts": 1797376305
+    "title": "João Matias, ciclista de Barcelos, põe ponto final na carreira: \"Os melhores dias da minha vida foram vividos sobre rodas\" - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWVdla3ZOYUhjbmliVjQyNGJua295MHZDU2ZIM0dvZXF5azl6VUR2RDJ5NTVnZGgxbFpGWGZzX2Y4cmhXMGQxaWF2bjF2Qm5EQTNwakFFRm9nbVZwNHFCQng0bXp6dk5JdWw3NW9lMXRmbjR2eEcwU2RyQ2F3NnJ4YVBMYlJYNEhjbm1RTkVSTG03NUtoQ3F0YUVxWnE1aTBqYjBPRWY2R3VVS3JkSDh4RUp2NzJvSHBYZ05PdGtLQXlrSlg3VGdzQTlLRkh3SUhzblE?oc=5",
+    "source": "O MINHO",
+    "ts": 1797368460
+   },
+   {
+    "title": "PSD de Barcelos junta 1.500 pessoas e aponta ao futuro do concelho - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3hUWUdpZ1lDa0w1dGRSSHFJYW80UU5DNVRhbzJXSkt0RFFNRXl2Ty1KVHJuTGc2ZDhkaFJBZzR1b0VLd3htVkZkOG9pb3p1RVJCZXZOY0txSk0ycmtFdUlGZ3dVUEU0N0tjbXhEYzBON3p6UThvSnZFbTI1VDNuME9QcVhEYjNVbDVjWG9NVQ?oc=5",
+    "source": "Braga TV",
+    "ts": 1797355227
    }
   ],
   "esposende": [
    {
-    "title": "Esposende cancela espetáculo \"Natal à Beira Mar\" devido à previsão de mau tempo - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXUycUpYeDVweWJ4UXRwZWxENXRPQzA4X1VUbVh5aVdobHhrMnpRUVdaanV3eVdVRnlCSFA1REhrWVc5bERyNmNUQWVfeTV2S0JYNDJDSDdpQzE5c2JKaGs1T0lJZ1FudThacmZsUWpxWm1LcUhGYW1rTVd3SjQ2MmF3WTBQRzVDeHhCT0JFOUs2WmFJVXZrOVltOEdFQQ?oc=5",
-    "source": "Braga TV",
-    "ts": 1797422136
+    "title": "AV Esposende (Voleibol Feminino) - Portugal - Jogos, Classificações, Plantel e Estatísticas - zerozero.pt",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BRGZydGF2OXlDZTBJeE5NdGlJWnlUWmFQMGtBakFpS2tOVGlIQS1kSE8wbzJROG0ycVBJSTUxMTdhSXVUQkJybVNqQ192LWhHNzMtcjd2UzBVNTd5dmlB?oc=5",
+    "source": "zerozero.pt",
+    "ts": 1797428680
+   },
+   {
+    "title": "Município de Esposende cancela festa «Natal à Beira Mar» devido à previsão de condições meteorológicas adversas - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZWNTVUw2cXBsSmpQbWNXZzB2QVh3RGUzamJWdVU5OHR0aFl3X1dmUWVCMFRic21BZ3F5dENpeFJKV3V4MkF1WjlhdU1aMGwwTXNtaVhkR3RUMm9Mc3F5cXJPVnZXcmZ0bDFQVnUyUXlHZU9XT3lFNmhHZzFzYnRqMEx1clJhYjIzSktwbTJUVXRNUlJ3NVdId2pnSXR4Q1RXUElHMmF3ODVvdEJGVF9UcUJYUnNjUWFPVkhtSFNiRlJlNGNTeWNOUkQ5V0g0RnVKUS01d0Q5Z0JTQ1YxbkhmR21hQmZJV0JPdkhJLUV3?oc=5",
+    "source": "SAPO",
+    "ts": 1797426780
    },
    {
     "title": "Esposende: Consulta pública às Bolsas de Estudo Couto dos Santos",
@@ -1694,48 +1700,42 @@
     "ts": 1797378995
    },
    {
-    "title": "Esposende debateu igualdade de género e direitos da comunidade LGBTQI+ - O Vilaverdense",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEx2YnpJd2p3MmxrQmVDNHAtZktxRmJqSG9ral9DUm8tVHh2X1lQWFNnSjJZTkhBQUNBSWpRdDR2elV5Y1puYlNuZFJrOV9YZXpKQ0dEcnpRU2xIam9Da09DYTQtU2ROTUZKT0Z2LVR4a29YUVhtY2VaNlZZZDFzLTVJNHNfdVNFbFh0dGxSdUJRZ2dNbzF2RDRnYw?oc=5",
-    "source": "O Vilaverdense",
-    "ts": 1797375060
-   },
-   {
-    "title": "Esposende assinalou 50 anos de Poder Autárquico - Voz da Póvoa",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkw4enN1UXg0bDlrV1I4MTJwWW1vU1p2RDhaZFUzT0Noa0V6X0FXUzB5MnNLeklObzNCa3J6SGNVSUJoUGhRTDgtLW83Zjg3U1NINFM3MTRmb0Z1RmNRaEc1ZG9iSEltNnpPN2d6MWlEWnpMbll5X0xCMHJLdkU2WGZJLUVaOTZVazNFRUNNZlc2NHNNR0kzeWtyRUg1dw?oc=5",
-    "source": "Voz da Póvoa",
-    "ts": 1797362522
+    "title": "Esposende debateu igualdade de género e direitos da comunidade LGBTQI+ - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1N0ZUY1cjRYZ1pmMEpsRG1XT242TDNMNnI4eTY4NzZBNXZzN0t2Vm1OYy1xZ2EydERGQ0gtQUFUN3hmQXNYeUJ5M2lXZ2JRODZ4Sk1WRldid3RyNEFGYk1jNFlwMWN6VDRGTV80NHU1NWVUYzRDMVBtUUlNV2gyWFBYV0w2bUg1MF9GODNiRVNtTWs?oc=5",
+    "source": "Braga TV",
+    "ts": 1797370122
    }
   ],
   "mundo": [
    {
-    "title": "Jornalistas a trabalhar no G20 obrigados a pagar por água e café marca \"Trump\" - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORGRSQWR3WFg1aWQzcWMtRDVNWmJ4VTNmRVQxVUk1VEhwLUJoM3lLLVQzVjVVSWJObG5hdXNNY2ZuMmxBT0xUeEJxbl8xbmVDVHRmZlNkOWhTSmVlaU5FQi16TTUzRi1seWpGVUM5VFVncXBRQTMzU1F0eW1fZ0JrWDh6eUFaQnlVQzRxTU5hTWNlTmZoMnMyQ1VJWXNGUTRZS3o0cUg1REo5NEQwdXVDTjNTdXJQTnhxOTdFdG8zMmg0Q3E3NTJHTw?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1797406318
+    "title": "Jovem de 21 anos vai ser executada e irmã gémea vai passar a vida na prisão por conspiração contra o Irão - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdEhwdncyeldXd21uU1hPQThSWlYtZWhiZ0NlYzRUdGg2Q2ZfVnhGWHNzVEoxUEZGYXFaZE9pUjlPdzk0ZmJuZHpVbE9OMnNsbkZUZ282cENjTVNKZHpiQWxUSmhtbVlXWFlSaVNjdHZ4cmdsOEI2dEdvRmh5VFNCcHVhcURabjdUSm11aXhoS1hqdDBqcVhIaVMzdzJBdTVFZFlLQXVYenFQLVhPN1o3RzlFc2F4ZTh6VlJxWXgwMzc2aUN6ZnpnTHQwczFPc1BmVnRQbUEwMWJZS0ZEaWfSAdIBQVVfeXFMT09ZVjN2bkN6MGRldGZUZDF0bTBKa0JQR3A2bXEtX29pLU9VUDkxbG9wWmRESGpjYmU4RkNQcVJ2MGpVRWxkTHViTjhfbnRCRnRGcU9lQWsxcXB4LTRyVXNicGhJNzJ1Y3hITHVORklnM0RBNFF6akdhR1J6RDFfTnpsUzNQamJjdWNRX1VpVnlod0lqS2N1dWhBTkx5bDdkaXNRRG8xTmQtOXJiak02aDhmc0VGbmpIb1JOQVVxbXlPUm8yTFZMR1JZX21BLWJtRW1R?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797435420
    },
    {
-    "title": "Apagão digital? Canadá recomenda aos cidadãos kit de emergência para ciberataques - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWM5N1B6NXRyMmZEN0F3VG9MME5VZzZhYnllOEZYX3EtdXVzVWQxMG9QdGlKVDBiYWJJVnNUV1E2TkNFQ2kyNVJEVG1FU2FRRXMwRElzbDczcWViUVctSUpIZmdnWG0xeXlxUlE3aWVBOTVhQTQzX0d3eWM4X19MVENOazdZN3dMZVR5TGRxVWFNY3B5U3N3VXZMUWo0a3FpbmJxLTAzTEViQnM1V2RIT3F5ajljQlRzdE1POEd2T21uWDJwS2JUNnln?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1797403213
-   },
-   {
-    "title": "Trump afirma que “instinto” lhe diz que Zelenskyy não quer um acordo para pôr fim à guerra, mas que Putin quer - Euronews.com",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm1rSTEwLVhuN3VWZVJoeWJmaWI4R3I1QnJVbXhXclU5X0hlZk9GeWNkVzE3ZXozQXNZRzlmZDg5eW8tSlo1ZEwxNDV1bXUwbFExejV5MzVwVm1SMUx4a1lTUVZtdER2alJ1bjdyNDYydXJFbHdXZFlsQzlTZFhUczR0M25Od1NkZU1xSmd6c3k3YThmTTVmNV9BN0FtNmFTSFZKajQyckhVdDZwYU9CS0JjZEtwNFp3SkVVdHBPUlJ5bjQ?oc=5",
-    "source": "Euronews.com",
-    "ts": 1797402587
-   },
-   {
-    "title": "Está a Terceira Guerra Mundial ao virar da esquina? | Podcast - Público",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFpBN0VHVy1iekdCVmY0UjlKd1U5Y19fMmFNT1RpUElzYUJRVTc5MktmUnRiemh1OFFSY3BFVnU0SWZ2Q092ZGt1LVp5MmpLUEVPZkthejRGcUwzXy1iUlBfbXlVVTJuT1YtQTBQWkxNVjVmT1dDNl9BQm5uVE9YaHRLQXRURGJQOHAxX3BqcjNaQ1V2bHV1UQ?oc=5",
+    "title": "Moradores da região de Badajoz pedem a Meloni que repare uma estrada romana que está em mau estado - Público",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRXRSR3NFWUdJRXBWTkR2Vjh1MmFuMlBLQjB4SHVPdy1WS0lhbHQ2NVVLOXItLXBzbVhvRjl6RENyLUZTN2lPUlhOeHRxX1BhSjVFN2pDWndzaTlQcU9INmpTcVRWSzBnZ054bzg2RVliRS1FS012WV9zY2p1TGRJcWpPWi1IYXNYSjljbTRsRFlmcXJIMXpCdm9rZl8wWjlFcU13LVotalpqZWNkT1JfVWN6ZlE2R1Y1T1J6VnN6NncxaV9v?oc=5",
     "source": "Público",
-    "ts": 1797392040
+    "ts": 1797434213
    },
    {
-    "title": "Acusado de homicídio o agente que disparou oito vezes sobre Alex Pretti, em Minneapolis - Público",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMU45dWJjOWFEdXZhNGRrOEhvN1BIbmNPZWEwVXp5QUk3bGFFX3ZZRFFnN1NGakY2NXg3dFIwRFpscUtqZVl2cHA5RXFsUGJTb2NTb2g4Vy0tLURnR1g0T0ZfN2RqV0pfb2FySTNLcjFRaURBdkNGamotaTZWcWJZSld3Vkc2ajJsN1lFbVZzM2lYZlh5OWNKNnE3c19YdXpaME16aWtvcGdNbmRPeVgtU2FRX0hBTk9TbnJyNjNqRnQwZw?oc=5",
-    "source": "Público",
-    "ts": 1797380247
+    "title": "\"Um escândalo alimentar europeu\": associação exige a proibição da venda de salmão da Noruega - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcUpWUkc4Z2g1c2V1OG1va3htNWhHdUhsSGt1Z0kxeVhZTGIzWG5xOTNaaUx0RzhOcnV4d0xWeTBNY3NwTzVHcVAtVzFYS3I4NEtoRkNMTVo4UktsemlTRXV6ZmlObzNPRkFsOXhuclNIaWoyYW9sZG9qcmFhVGcyZ05XOFlmOEF3aTEyNi1kU3FTV3NJeElfWGZ3VXl1NEtxamdDMm5WZ3BZM2dadi1odzJKckJEUm42ay1NWk1Kdk8yV3VSSlNnZmg2Uk1VYXBXRk9mdlEwYjBzZw?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1797430817
+   },
+   {
+    "title": "Macron anuncia ao lado de Zelensky que míssil intercetor 'Freyja' terá o primeiro teste no início de 2027 - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcF91OHJNSEY4TktGNzB2cGJ2UUJmQXBfMDNOWURGWlR5aTR1U19NZkU1S25mLTZIQkZIOXVBa1B3ODRFRmRaTFFDNnFsT0RVZnRubWlXWmFqUUh5bFhfRV96UFd5cHhlaVY1S2dIczNZeVZlUDlzbHdXOWFjVXM5cjg3b0ZXd3lOSVlPTkVKUmhYVG5VMlFwaERieDZwbm5DTDFqQ0dJUjR6MDJpWjBMM0lMdjhxamFOZkRUbVBRYktaeENuUS1vVUdlcnJncTlhRU84bVliVjZFZmh4QW5TR1EyUDBnZw?oc=5",
+    "source": "SAPO",
+    "ts": 1797425100
+   },
+   {
+    "title": "Cinco mortos, incluindo uma criança, após comerem hipopótamo infetada com antraz - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaXQyWkVucV9JSXFZRG1XRTdESEFDS0FtenFVZVlhb0ZxcXNxaFhla0I2bEczMk5rdUJ6ZFV2M19WU3ZROUJNdnlZVFhId0pmdVhOS09IdmpWTkZicmxrV0lueUJLemsxMDFYLTdGdnFjVGxRRmVsRGZfWDJpLXRXUTBKNXhWNVJUdktMVHFOczdvUzN4c2h3V0FMbENQa0ZpanFSUkx0UHNfdEZpLWRoeXBzX0FXcUFBT1HSAa4BQVVfeXFMTmpHZ3Rma1VTc2dzY2ItSUUzQmJiRTA3U2hZbUc1cjI4eTNpbElpbUhyOWRBem9DUjVHLXBmanppYkdsZ2VmQ09SejZuTlN2azFKVjkzb1RnaFlLSGx5MzdNdWZXaWoyZ2xoSkIyeEFSTXd4enBBbHBoSUZWMlFXWGpQLUozZk9IX0N0YldscjlyeUlkdzF1S1p3bWEwUlp2REl5SjZiaEt5UkIzeWN3?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797420660
    }
   ]
  }
