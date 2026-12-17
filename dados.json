@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-17T12:00:08Z",
+ "atualizado_em": "2026-12-17T18:00:16Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-17T12:00:09Z",
+  "atualizado_em": "2026-12-17T18:00:17Z",
   "dias": [
    {
     "data": "2026-12-17",
@@ -1632,48 +1632,24 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Natal moldado pela tradição em Barcelos - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHUwRVRUNFFiWlV4VTZ3bl84RkxhVERTT19TQTJyd1p5cXdORkJIR3pCNV9EN2oxV3kyS2hiYi1nV2tXX3dQR2s1OWNycF9Na1RnQXpubWJtamNqZGdHa3VXU2dicHZQSGNOb0R0Y1ZRYm5KR0RfQlpKOVFaN3FPODFnMVZyWTY40gF6QVVfeXFMTzdXRnZuSGNFc2FEMDRfZDM5Y21fY1lRZHQ5UmRsa1BHT2NKSi1MeTBna24tUEdiemFqcFdkamZ6bzhreDNUWUFxNXplZ0V0TzN3Qml6QXdkc2diSjFkU0hmdzlNSmFVdmRSaW1SUWthNU9pa2NJLVNCOHc?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797501840
-   },
-   {
-    "title": "Futebol popular de Barcelos está de luto pela morte de antigo jogador aos 44 anos - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0lNQjRoQ3lJNTN0UE92Q0VOTzA1TzQza3FkZVZpS3FkN0s2QXpBc21Mam9OdlYyenBSMmdhWGt2MjQ4X3Q4a2Rzb09hdlJScFZiejl4ZTBzLUpYb29rMEFRZUZ0UmVIS3pTSW93aWF2RzBhdHNIazFlWWNyUV9qekN2X0p3alZtaE5qb3p0X1FCd1JGNGpVYWhTaVNxVVdWTmM1UDgxdXl3ekZhTkR2S1R5OGxKcTFUd3RQStIBsgFBVV95cUxONl9sd3gyVDRwTENsei01X25QUm1vM0NRQ2Y1T1VfV2N6X0pOZkZiRFBYQTBPT3NjR0tfMFJxUzcyQ2x4U0pNTHB6bFNHaFJfcWJJcXhRbTcxeWRyY3FCRjZVR1I1TmVUQnVMWk9QVGY0U0owLTdXbWt6OUxtcEZwOGg1Ti1UOHhLYmFlb2RjUUZoX3lPbXNSdW8waFFvZndNSFNTdUkxR1oxS28xZXlMdFF3?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797461760
-   },
-   {
-    "title": "Colisão frontal na ponte medieval de Barcelos provoca um ferido - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlMyNnZxNlFIXzZXcjE2Z2V5RGNEZFpYNHY0em9QcXhUVGRXSFdBeV9zRm1KOEhRME9TcHBENU9XdFQ0TFozRTBjWFlXTGRaNjJGX1oybnVIMEtxaGtWNWpZem0zTlhGZ0I4T3dVNWthV2d1cFRVWkZuZk1PbUlFWWF4M1Q0eUluQXZTeWNzREZWRXF4bnFRb3M2enZLVkRicmN6SNIBmgFBVV95cUxNWWNGbUc3SXZKaDhybXRYWGRmSGxTWllTdnE4NWR6b3ktREhnOFJudFp3V1dic3F4bW5yMzUtb1JKODNadnhRUlh3SGVSbW5QcDdaTTYwUFBjcThuSU5Ob0Z0b1I5YzlPSUJGOURUT2hoZDVBQVdySFY5V1ZneGVVbXAwVzd6V3F3T0tOaWVETzlJemw1OWx3QlpB?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797450480
-   },
-   {
-    "title": "Cantam os Sinos este Natal - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QS1pmcXNselAtNjM2dHpmYUxKWnl5TlZVMHpMeHlxUXFSTURFVE1lc3Y0WUNEM01DYmVYLTR0TVphakoxRkE5WGlHOEo1Ykc1SVUyYlg1OGFFZVJOT2pucENjNXlkU2lkTnVYNmFPeThoYm8?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1797417234
-   },
-   {
-    "title": "Empresa de Barcelos constrói 24 apartamentos de custos controlados por 4 milhões na Maia - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVNXOUlHZWRXcFV1YkpxcEtoZWZjdkVlb19VNnZIWXBnTngxWjdtQjR0NzMtTzFjQm1Mczk4WnlPWFE4dWxvOUxGUnd3dUhUZWpGRFRUU3MwRldlTm5XeS1xcmZDX2EtclFzZEhXRjZvamJWajI5SERFeFNKMWdfejZjZzRIYUd3Qzd2RDU0X3YwY2x1WjhObWxJZC1JMklieTBtY1pCRFVGSlk?oc=5",
+    "title": "Staples de Barcelos fechou ao fim de 20 anos",
+    "link": "https://ominho.pt/staples-de-barcelos-fechou-ao-fim-de-20-anos/",
     "source": "O MINHO",
-    "ts": 1797412200
+    "ts": 1797519996
    },
    {
-    "title": "Fatura de Barcelos: Sporting multado e Maxi Araújo suspenso - zerozero.pt",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnJ3XzZzYUxjYjkyWklFcHNaSFZDS0ZnM1hxVlFyQkFwRXJMaHpsSjV1YWN5N0VEeGlOQ2JWTFpzc3p2UFdVN2xtT3N4STFkTHBfUHRWdHdkdXZ3WFluQ3Qyb3JqMXZ1RlctOGRaR2Q5dkUyNW5FVmFmR0tad1JSSTBSSTVXYjJwQzZwN0Z6OFVHSmRYU0FYT3o4VGhCMHhO?oc=5",
-    "source": "zerozero.pt",
-    "ts": 1797411900
+    "title": "Este trail no último dia do ano em Barcelos termina com bolo-rei, champanhe e vinho do Porto",
+    "link": "https://ominho.pt/este-trail-no-ultimo-dia-do-ano-em-barcelos-termina-com-bolo-rei-champanhe-e-vinho-do-porto/",
+    "source": "O MINHO",
+    "ts": 1797517703
    }
   ],
   "esposende": [
    {
-    "title": "Esposende e Viana: IPMA emite aviso vermelho para a costa no fim de semana",
-    "link": "https://e24.pt/esposende-e-viana-ipma-emite-aviso-vermelho-para-a-costa-no-fim-de-semana/",
-    "source": "E24",
-    "ts": 1797507752
+    "title": "Meteorologia: Aviso vermelho por agitação marítima atinge costa do Minho até domingo - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkZRNDZsa3Rwa3FKQ1YwYnJ1cnJhWU1JbUo1UU84MmZBUVdyRklzbldwd0l5MGFXdU9Vb3dmZGlCelR5V3VvSDR6VnhLQlBJU3VNdXIwbE14ZEtscVQ5MEQtNHlXUVBkZVhFQlF1T0RMd1lubmVqUmlLV2JybXZHN1dCWU5XUXFjR2tMNDlEQkgtOGc?oc=5",
+    "source": "e24.pt",
+    "ts": 1797510567
    },
    {
     "title": "Mau tempo obriga a cancelar «Natal à Beira Mar» em Esposende - radioondaviva.pt",
@@ -1688,10 +1664,10 @@
     "ts": 1797437959
    },
    {
-    "title": "Esposende abre discussão pública para atribuir nome de antigo ministro às bolsas de estudo - O Vilaverdense",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWl5T1ZYT3JHaWRSTzVqU0xGRDZtT0ROZUpsM2FsVkRobHFkNTRRLXZJZG1iQi0zXzV2bWE3NTNmYWJWdERDV2VoY3FSTV9nMnRvSVltSDdQQUxDMnNGNXNHMnlRcndqemJZcHozaXBKN2JWbGVxdzhQOUM3YXRTanpwUkhrZHh5OFgzRHBJMHVWRjUxWHBvb3c2aDdXWHRoMFRMcTRRbEoxSnFIblBfMGlhYVhIaFk?oc=5",
-    "source": "O Vilaverdense",
-    "ts": 1797423060
+    "title": "Esposende: Consulta pública às Bolsas de Estudo Couto dos Santos - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NZElDWGs5cUI2N25lZk9kSUhETjZxbHZYVUZkSEdLdFBqZTk4THIzOFNxX0ZEOXJ0R0lJV3BfSi1JaENRWEJ2V1pFbDJ3QnJWN0hMcWlrblVFSmxLTHRNdy1IQmdpUG5NRC1LT0gwdmZUOVZldWFjVg?oc=5",
+    "source": "e24.pt",
+    "ts": 1797421057
    },
    {
     "title": "ACICE já tem comboio natalício a circular em Esposende - radioondaviva.pt",
@@ -1700,42 +1676,42 @@
     "ts": 1797416417
    },
    {
-    "title": "Esposende debateu igualdade de género e direitos da comunidade LGBTQI+ - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1N0ZUY1cjRYZ1pmMEpsRG1XT242TDNMNnI4eTY4NzZBNXZzN0t2Vm1OYy1xZ2EydERGQ0gtQUFUN3hmQXNYeUJ5M2lXZ2JRODZ4Sk1WRldid3RyNEFGYk1jNFlwMWN6VDRGTV80NHU1NWVUYzRDMVBtUUlNV2gyWFBYV0w2bUg1MF9GODNiRVNtTWs?oc=5",
-    "source": "Braga TV",
-    "ts": 1797370122
+    "title": "Esposende assinalou 50 anos de Poder Autárquico - Voz da Póvoa",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkw4enN1UXg0bDlrV1I4MTJwWW1vU1p2RDhaZFUzT0Noa0V6X0FXUzB5MnNLeklObzNCa3J6SGNVSUJoUGhRTDgtLW83Zjg3U1NINFM3MTRmb0Z1RmNRaEc1ZG9iSEltNnpPN2d6MWlEWnpMbll5X0xCMHJLdkU2WGZJLUVaOTZVazNFRUNNZlc2NHNNR0kzeWtyRUg1dw?oc=5",
+    "source": "Voz da Póvoa",
+    "ts": 1797362522
    }
   ],
   "mundo": [
    {
-    "title": "Procuradores europeus fazem buscas na sede do Vox em Madrid - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGxrRk9FQ2gtNG8xWUJxckJPT0sxcUFjNGFjZW83T3hEQ1RXZFFsLV9yVTZGcFllZXZOMjlUOUZpX0ZhN2dsUWRfUy1uZlp1Yk44OURfaHA1OTBCWENzYzV6TnBmWnR2bUNnZlV0OXdvQWtIVHl5M19aSThSdU90bml1OUtHdUwtaTdxVkpkNEtOTmVxOU1zVWtEa1dsSmlk0gGUAUFVX3lxTE1UX3oyMGNGY0hvR0VpMG1FYmtYdHpvdVlyY0ZXaElwaW5ONjZXYy1pQTBEZkxpLUh0ZTN4RzctY0N3R1lXSHIyclNaN0wwWjFZYzZnWVpPNURZVE53VTdvaTdsaTJNYVFpaXA5dDQxbk9GRzZfVjdab2RUZTBERm5VWjBTLUhwV0JISHN1NTBKUzcxOXo?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797498540
-   },
-   {
-    "title": "“Cimeira do G20 mostrou o horror em que está a ordem — ou a desordem — internacional” | Podcast Diplomatas - Público",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVlF3VktqQ1d5bVFic29QcmdNeU5tVVJJaWZUVUt5WUZSRG9WeXdlTy1rREhaOENyVlFBSnRwc0NNSm5TSEdMQlNjcWlpVkhmTW9mOWoxaUQxRXVyTElMZ3JVZVpYRmhMaV9ibnh4NU5fczQ5aWctOXNoWmtHSWczbmFaeXJWdXhET0lST0JmMjZwekVKT0NZSWZCWkJQeEtCalpobFRhUEI1Q0VQbmhvbw?oc=5",
+    "title": "Procuradoria Europeia faz buscas na sede do Vox em investigação por fraude - Público",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1hPRmNUTVZ4dGpXOFdpNzZrU0tjSkpyTzdCM3ZraWFGa2NfMG9xc0dySV80Q0hiT0NlV0dyZkwzWmI3ZDRVWmJCZnFlZFNMUnltbVhuVXNKazdxaTNWWlJXNDdOVDZ2Y2ZrT09jRkhEdXYyTFZBVGF6MWxHZFFkWTN2Q180M1J0NThxblVqRGZzdXlpaXV5cEh2eWVya1h6eWZ1MUkwN3hNSDVqTXdyTUFoVEdqX2tk?oc=5",
     "source": "Público",
-    "ts": 1797494640
+    "ts": 1797521978
    },
    {
-    "title": "Perseguição policial nos EUA leva à descoberta de roubo milionário de chips da Nvidia - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZDZFc1dKREhKZmgxaHVqdloyUmZFekpSdUhZeV92MERSeVhQUWx1ZU5sOFdHS1pHVlVSQmV1czBHdkUyM1EzUFRQSG5TdktCc2d4ZE5yMFF0N0MwanVLczJ6YkFDZ29WbFpINGdFQTl3R0VVTWtKQWlRc0FFLU5jaGc1N0ptYl94Y1ZaRkZUOWozZzF4NWwxaXpKU3NCZ1hvZ1FOOXVfeDY0UU5NWldLZlZxTTVRVzhmWUtnMkhJQndpNzRPc0ZEbnVTMkYtcjg?oc=5",
+    "title": "Burnham promete substituir a Câmara dos Lordes do Reino Unido por um Senado - Público",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc0hHS0V3T0VtQzIzTS1mamQ5dEhOV1o4UXhtSjhHY0NuTzNiX0JQNEc3Z0J6bE5JLXdTR001MEpyNHQ5YUFQQXVPUVBadDVyZTRnaE1wNl95anAzWUFhVm9qcFdfWXp1ald1N3E2cnZXSlI4R3hQbXpQTFVYQThpRlFaRDJFdlZOZ0tVT0V1QVZGMnV1a09jcGVRVVFjQVJXeGtRcmtPNFZyX01Od1hPTGxRMjF1Zw?oc=5",
+    "source": "Público",
+    "ts": 1797517170
+   },
+   {
+    "title": "Zelensky acusa Trump de ficar \"do lado da Rússia\" - RTP",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzdQblVmOGZfR1M1OEkxRzRpbFQtRWNUZnM3d3NidThEbjcxVmNBb0c3UzFOWTNRd084ZTBzZTBMTno4aGtMb2ZkeEFHUzg5MTUxLThwNm9QX2ZtbGQ1UVN5Z3QtTHQzQnEyQno1ZzRmVTI0ejVZVVZkU0VPdFp6UXZFZHd2cGV4TXB0Qy1iR0xqTWJa?oc=5",
+    "source": "RTP",
+    "ts": 1797516254
+   },
+   {
+    "title": "Le Pen sofre revés e arrisca condenação definitiva antes das presidenciais - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQczBfakxlcEFwUXI0bmlQdmh3aURLVzhDejJoUXdqQ0RQZ21uY2RrUjI0LWc2cFpUNURNNzRCYng2VWZsYUI3dE1jVlBUemdKa0Z3dXBnVDc1ZUNnck5RTm9FVkdxLWU1amZQcEk4b1dkWDEyd19fOGpLeTNRVmtNRUhlWk5PaFEyblFuZmY4QXNmVktPY1RaZS02YVAtcUlaWWt1RkpfYWNUNjBGQkJJU0ZvY2V4LUNvOHZIZWdR?oc=5",
+    "source": "Expresso",
+    "ts": 1797506714
+   },
+   {
+    "title": "Com 11 votações sem consenso e Guterres no fim da linha, ONU pode ser forçada a apontar primeiro interino em 65 anos - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVkl2cEpUY3c2YUNsQmJVSE50a3RqUm9OdE1ieEJIYkFZVnNuQ0RfT2c1WkpkWFRzNzJ5Ul9XMjJZcjhHNG14TmdaSFdWU2RpNjJWWEp0a0FYRUlRNzkzYzBmNkpsamdwalF1NEotNFd3aXVSeU8yaHBkZFdTMkN3MjE5d0RzT2t5bVBmVUR2ejQ0blV2OWZKckN2VkhiYS0tR2tqWk81d25pNFlpTWFHSWhjNUliNVE4S3dsaGY1S1hzX0VWTTZpa2lYSE42eEN0RkdKTHJ5bWRoVUdUd2ZUUUlmUkhSN3V5cVZNbnZWWEFzYlNtQlhr?oc=5",
     "source": "SIC Notícias",
-    "ts": 1797491247
-   },
-   {
-    "title": "Le Pen perde recursos e arrisca condenação definitiva a dias das eleições - Jornal de Negócios",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSDNQTWk3SUJBZVE4RE0xYzBDSU45azR4bE5ma05iU051MDJNaUh2d2VHUE1JSldaQ2dHZ2llWUZpSUI5azZzbFJlbE85bl9LREVsTmhCUnJfSlVUUXhrd3dIb3kxZXJwaDZRQTRXSVltT0FKYW8xTk43VEpLOU1lcTNjandlY1otR3JRMEF4dGZCbl9fRXc5WkRrU3Qwb043a09ubk5kQzV2ZXR2OWt2dl8xMmtoc3lhY0N5OHRCZVU3QlVQNXpjQg?oc=5",
-    "source": "Jornal de Negócios",
-    "ts": 1797463200
-   },
-   {
-    "title": "Líderes da UE chamam Zelensky a Bruxelas para desmentir acusações de Trump - Público",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXpJYVN6Rkc1U3NhN1U2RllZMXpmR1FyVS10QUFJUmtsRlNGdVlUdlZROU9XMUdfbnRSdTZrRXlpZW95ZnBldDR6VFBPejdHSlVvQzB3dkg2S24xc2ttdUkzcXVDdzc1Q3VKNExNZGw0U0M2YlNlZ3lEZUg4dVJWTjdzSXZSTWR6N2hkUklJQVNESWFNZUJCU3J5U2lsWnpidnE2bWVsdkNrTFgxYTBtNmQ4Zm9iQXh0?oc=5",
-    "source": "Público",
-    "ts": 1797458393
+    "ts": 1797498766
    }
   ]
  }
