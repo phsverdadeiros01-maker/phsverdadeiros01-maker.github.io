@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-17T00:00:13Z",
+ "atualizado_em": "2026-12-17T08:00:13Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-17T00:00:14Z",
+  "atualizado_em": "2026-12-17T08:00:14Z",
   "dias": [
    {
     "data": "2026-12-17",
@@ -1471,28 +1471,16 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "UD Oliveirense bate OC Barcelos e isola-se no topo do Campeonato Placard - zerozero.pt",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2I0ZHBRdmJ5TE9BREFkdHBsd0R4N2c3cmY0N2VwdWVIZHMzbmpHMjFzTVdWNWpKSU9VZzBmNUVEaHRhOGhsRkpzNDI2bmVuQ0JkTlhhWXBzcDJWQU9iVjItMXhPVG5Yd2M0eGJ2T042cjI4U2VaZmhoWFg4dUFCMkJLV1pWcUp6SjJrTVprd1cwb1BX?oc=5",
-    "source": "zerozero.pt",
-    "ts": 1797462420
-   },
-   {
     "title": "Futebol popular de Barcelos está de luto pela morte de antigo jogador aos 44 anos - Jornal de Notícias",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0lNQjRoQ3lJNTN0UE92Q0VOTzA1TzQza3FkZVZpS3FkN0s2QXpBc21Mam9OdlYyenBSMmdhWGt2MjQ4X3Q4a2Rzb09hdlJScFZiejl4ZTBzLUpYb29rMEFRZUZ0UmVIS3pTSW93aWF2RzBhdHNIazFlWWNyUV9qekN2X0p3alZtaE5qb3p0X1FCd1JGNGpVYWhTaVNxVVdWTmM1UDgxdXl3ekZhTkR2S1R5OGxKcTFUd3RQStIBsgFBVV95cUxONl9sd3gyVDRwTENsei01X25QUm1vM0NRQ2Y1T1VfV2N6X0pOZkZiRFBYQTBPT3NjR0tfMFJxUzcyQ2x4U0pNTHB6bFNHaFJfcWJJcXhRbTcxeWRyY3FCRjZVR1I1TmVUQnVMWk9QVGY0U0owLTdXbWt6OUxtcEZwOGg1Ti1UOHhLYmFlb2RjUUZoX3lPbXNSdW8waFFvZndNSFNTdUkxR1oxS28xZXlMdFF3?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1797461760
    },
    {
-    "title": "Jovem de 21 anos ferido após choque frontal em Barcelos",
-    "link": "https://ominho.pt/jovem-de-21-anos-ferido-apos-choque-frontal-em-barcelos/",
-    "source": "O MINHO",
-    "ts": 1797452163
-   },
-   {
-    "title": "Arcebispo de Braga presidiu à cerimónia da Luz Paz de Belém em Barcelos - Diário do Minho",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUklHTlBHSTVNYmJ1VTZkaXltanlCRVpFM2J5bFJHckJJTVFWVUF1XzMxQ2l1RFhKOGF0UHBFM2pRVVU5RzIzYVJ2OHJnZ2dXUzNPRG4zTi1aR0gxeGZsVFFCWlZ1Z1JuWW5PazZtVzF5MDYxYm15clA3M1JERmdQSF94OTNSbUM0Zmw4dWtrXzRFZjZlYTl2aWtLek1wYTN6djU5UHczRW9sZ2U2dE5XcGhDd2VCWHNLUDlOVl9Cb1hVZzFTYzhNNFh1TUlFNURqUnBXNEZ6WVVqWlHSAeABQVVfeXFMUGFNcnNCbGdSVWxJcmdweFphQjh5S2NEWmN0TW1GYUNpTjM0cV9NRXpPRUdWV20wTjV2bWJjb1IxZnJPSXl2S0otOWJyT18xTkFoeWVZN3Q5aEswbnYyaDR4VFd1M3FISGcxdW9oUnB3cmFkVlF5TE1FX2dHNmJYZzdPS21GNWRWeW5Fa0M4U2l1Zm9lWGJqZHFKS2l5Yk1WSTJYckw1MVRPWTYxMWo3bklSc25yM0xMUHFvZzNFeVFRR05lOThLOFV3QVNDSGxzZ1B3UVRqcEQxeGJuQmFEYVU?oc=5",
-    "source": "Diário do Minho",
-    "ts": 1797445560
+    "title": "Colisão frontal na ponte medieval de Barcelos provoca um ferido - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlMyNnZxNlFIXzZXcjE2Z2V5RGNEZFpYNHY0em9QcXhUVGRXSFdBeV9zRm1KOEhRME9TcHBENU9XdFQ0TFozRTBjWFlXTGRaNjJGX1oybnVIMEtxaGtWNWpZem0zTlhGZ0I4T3dVNWthV2d1cFRVWkZuZk1PbUlFWWF4M1Q0eUluQXZTeWNzREZWRXF4bnFRb3M2enZLVkRicmN6SNIBmgFBVV95cUxNWWNGbUc3SXZKaDhybXRYWGRmSGxTWllTdnE4NWR6b3ktREhnOFJudFp3V1dic3F4bW5yMzUtb1JKODNadnhRUlh3SGVSbW5QcDdaTTYwUFBjcThuSU5Ob0Z0b1I5YzlPSUJGOURUT2hoZDVBQVdySFY5V1ZneGVVbXAwVzd6V3F3T0tOaWVETzlJemw1OWx3QlpB?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797450480
    },
    {
     "title": "Maia: Construtora de Barcelos ergue 24 apartamentos de custos controlados",
@@ -1501,30 +1489,36 @@
     "ts": 1797445313
    },
    {
+    "title": "Vê CDEFF / CUF x BC Barcelos Gil Vicente em Direto Online | DAZN PT - DAZN",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXBNVHZiOUVVdElPNjRHODktVEVCcFFlVmxmNktHYkFtV2wwMzROMHM2UnFnSEZ6UVpLV3d1YVFZeGFTNjRzYnpnTnVwY09ISnJ2eDZDdjFac3Nwc1MxSGd2ekMyV2FyNVNMQ0JSMEVGa0RfdFkxWnhXZVZfRFljb1NGRWtIQUR3bVpoNQ?oc=5",
+    "source": "DAZN",
+    "ts": 1797445157
+   },
+   {
     "title": "Cantam os Sinos este Natal - Agenda Barcelos",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QS1pmcXNselAtNjM2dHpmYUxKWnl5TlZVMHpMeHlxUXFSTURFVE1lc3Y0WUNEM01DYmVYLTR0TVphakoxRkE5WGlHOEo1Ykc1SVUyYlg1OGFFZVJOT2pucENjNXlkU2lkTnVYNmFPeThoYm8?oc=5",
     "source": "Agenda Barcelos",
     "ts": 1797417234
+   },
+   {
+    "title": "Fatura de Barcelos: Sporting multado e Maxi Araújo suspenso - zerozero.pt",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnJ3XzZzYUxjYjkyWklFcHNaSFZDS0ZnM1hxVlFyQkFwRXJMaHpsSjV1YWN5N0VEeGlOQ2JWTFpzc3p2UFdVN2xtT3N4STFkTHBfUHRWdHdkdXZ3WFluQ3Qyb3JqMXZ1RlctOGRaR2Q5dkUyNW5FVmFmR0tad1JSSTBSSTVXYjJwQzZwN0Z6OFVHSmRYU0FYT3o4VGhCMHhO?oc=5",
+    "source": "zerozero.pt",
+    "ts": 1797411900
    }
   ],
   "esposende": [
+   {
+    "title": "Mau tempo obriga a cancelar «Natal à Beira Mar» em Esposende - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLV93YlJid2NMQmtleG5iWFRIMDFrU2FzSmRPampEbUwteTZycDQ1S3Itb3k2YVd3VFRyMTI0ZldVSFN4cHRqUEduSzZNdjdUbFJSNjA2ZFlHOWRabWNGUkFUSEtROHZvNG55OWt2RHN6alJ5QjlFenhDYzYtMllRXzlBVDZTSkpPc3Vnbg?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1797481243
+   },
    {
     "title": "Esposende convida a descobrir dezenas de presépios de rua nas 14 freguesias do concelho - e-cultura",
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14STRKaTFIM3RLbHpRVHYtTzdhQ0twOUxsdmVBNERKQmdxMWp4NHBTNGVfNTduOXB5aHNLTDFZYzhvc1FVNEVfdEx2OHpJUQ?oc=5",
     "source": "e-cultura",
     "ts": 1797437959
-   },
-   {
-    "title": "Município de Esposende cancela festa «Natal à Beira Mar» devido à previsão de condições meteorológicas adversas - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR0FqN0cycFhxUWpVZW4tM210OFlWWHA3M01vc2NjbGhVdDl3MUY4UGFCVUtZeE9GZ0ZpeURBS3k2X21SV25vOF83Tm9YRXdLUGV0dklTMUpnYVJCcnI5ZThVTlh4MVBYMzAzVlUyRkhtRzR0M0VMNmVPZmxsUlRfcVR4X254QzBlQl9oUzVYVUd6NE15OFlvZHZPVWhWZ1VQRjd3ZGVPdTdoa0hRd3VZaUw0U2hzSHFaSnctdVZvTmJONmNaa2ZJSlp2cTZyaXg3QlI3Zg?oc=5",
-    "source": "TV Esposende",
-    "ts": 1797430402
-   },
-   {
-    "title": "AV Esposende (Voleibol Feminino) - Portugal - Jogos, Classificações, Plantel e Estatísticas - zerozero.pt",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BRGZydGF2OXlDZTBJeE5NdGlJWnlUWmFQMGtBakFpS2tOVGlIQS1kSE8wbzJROG0ycVBJSTUxMTdhSXVUQkJybVNqQ192LWhHNzMtcjd2UzBVNTd5dmlB?oc=5",
-    "source": "zerozero.pt",
-    "ts": 1797428680
    },
    {
     "title": "Esposende abre discussão pública para atribuir nome de antigo ministro às bolsas de estudo - O Vilaverdense",
@@ -1543,9 +1537,33 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1N0ZUY1cjRYZ1pmMEpsRG1XT242TDNMNnI4eTY4NzZBNXZzN0t2Vm1OYy1xZ2EydERGQ0gtQUFUN3hmQXNYeUJ5M2lXZ2JRODZ4Sk1WRldid3RyNEFGYk1jNFlwMWN6VDRGTV80NHU1NWVUYzRDMVBtUUlNV2gyWFBYV0w2bUg1MF9GODNiRVNtTWs?oc=5",
     "source": "Braga TV",
     "ts": 1797370122
+   },
+   {
+    "title": "Esposende assinalou 50 anos de Poder Autárquico - Voz da Póvoa",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkw4enN1UXg0bDlrV1I4MTJwWW1vU1p2RDhaZFUzT0Noa0V6X0FXUzB5MnNLeklObzNCa3J6SGNVSUJoUGhRTDgtLW83Zjg3U1NINFM3MTRmb0Z1RmNRaEc1ZG9iSEltNnpPN2d6MWlEWnpMbll5X0xCMHJLdkU2WGZJLUVaOTZVazNFRUNNZlc2NHNNR0kzeWtyRUg1dw?oc=5",
+    "source": "Voz da Póvoa",
+    "ts": 1797362522
    }
   ],
   "mundo": [
+   {
+    "title": "\"Não sou corrupto. Você é que é\": Trump exalta-se ao ser questionado por jornalista sobre suspeitas de corrupção - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZGdxYW8zOERrLW5iT3ZDZnduazRQLTljNWM4TDdXVzR5TnRsaURtOXpwX21uQjh6bWNzSmRhajdqU1R3MGRCLTBOa2xyRWg0VWRYZmJtQ0JXSnRzYXpWSXhZZ1JxbUcyZFFmWnR0TC12QU5YYnRFbUxmQ19fNml2RWxjYWJqenRQcnFfcGRVYWpNSVIyY1ZwZ0RNSGZkTHpFVkFMS25hZW5HOENQemV1NlJ6ZHRmSjNzWjk0aHJpbVVqanJwQ1JXNFpJSVJBQUdYYjBiOFdaOGl4cms0YllBV3R0VGV1cmpvSEVnVGhIb20xYkZt0gHvAUFVX3lxTFBTa21WWENqdUlNcDNkcl8wSW82WXhwcm0xQXQ1ei1qVjdSYXAxN0xndDIwbmstNjZNNWhzdVk2V0tjbTZOeVZpcjZJODNEby1ZTVoxUHYzbnZVWE1aemFQQ2RQUkszVmhSSzNMY2VaNnlBM19fN3B6V19RZ3R1Y3NCMGJVdjFDSUx5MGJhTmFOSVcxLTNMTWlZN1VSSnQtTnFLMGlCVWFPQzRuVlI4R1JhZWgzazl4eTJDLTFfYXhrRnlpMGhuOVUydGVFZ3NEM0VlOG9BZURKU2Nucms3VzRPazdMXzladk82cWhJeTdz?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1797467400
+   },
+   {
+    "title": "Camião roubado com chips da Nvidia e encontrado na Califórnia avaliado em 187 milhões de euros - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdGhMT005YnJnZDh6YnJHZ0pNWWdpc1JiQmlkajJ0cHhUMHNMUDhvSWVFcWxtM2VJRk5sZ2J0WUJORlhiRFhDY2FmNmJPcG5yS29RZ290VnJQMWZjUUF4OC1GaDM2bXhoLUxFaUZXTFhfc1ZhWmhSMjZxbzNjWlFqaE5kWDJFVjVwSE1qNjVLczR0M1pjUjRVR1hMa25OdGtLT2FYOEFucDVoaThZdkpmNU5wb3QyR0NzTnhwZllFNHNRTHB4Q0poeC1ReXrSAccBQVVfeXFMUHA0VEl6RnZFdGFuY2FFeC1lTGNuR0dDT2ZRay1MUGRRRXRULTR2SnQwREpDZl9VQktLMzVzU3U4R1ZWS2g0X2hCU2lVeEw2R3AzZV9fc0tjQVhlaE5CbkpQcWdwWDZ0RDQ4NWpGSjhqWXItQ25Fb1JtN1RwQWR1dmZlQXhwTkM3NXpINXc5YWdnWV8wRVFKajlXcHcwSlpwRGlIWkh0X2FYaGpoM2FkTXNzREJ2cDhOTGNaazNHYzZ1R2E3REN6bw?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1797466860
+   },
+   {
+    "title": "Líderes da UE chamam Zelensky a Bruxelas para desmentir acusações de Trump - Público",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXpJYVN6Rkc1U3NhN1U2RllZMXpmR1FyVS10QUFJUmtsRlNGdVlUdlZROU9XMUdfbnRSdTZrRXlpZW95ZnBldDR6VFBPejdHSlVvQzB3dkg2S24xc2ttdUkzcXVDdzc1Q3VKNExNZGw0U0M2YlNlZ3lEZUg4dVJWTjdzSXZSTWR6N2hkUklJQVNESWFNZUJCU3J5U2lsWnpidnE2bWVsdkNrTFgxYTBtNmQ4Zm9iQXh0?oc=5",
+    "source": "Público",
+    "ts": 1797458393
+   },
    {
     "title": "Processo judicial de Marine Le Pen poderá ficar decidido só depois das presidenciais - Público",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWV9LSlE1VmRQZS1iM1BtcWJmV3Itd1ItVjF0WXQyaFVtOFpBZXNuV3FmMkJ6cFBMQUI5OHRxS3lTVFJfaXpZMW5TYUxXaHJpcHlKdGJkTFl5bzU3cU1DVzdfTnNDeDlONDZxTjlCOVUtXzhROGw5OXE1QS1PdDFVTXFRXzNwdEFXaHpsRmRCMVh2WUotX1VUTGJGRkl3NTEyTjJJQ0xXOTM1YUlWS19pVldNMlduUmN1OEF2WEdRRFVJUkwtWW8wVXd2RWI?oc=5",
@@ -1557,24 +1575,6 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTUFPMktsQmgwQThQWXZUNVhhNnBwYlhTank2N1k2aEhDRWJmRlhZMDduQ2xTaWhTZ2pOeGpKRjVmU3FNeDYxT1h3T2Z1SjJuQVNZZ1VPSHR1OGI0VDVMWjdZa0F2VDdTcDlSNW40QW44akNvMG94eGFoRFAyQTdkOUpJXzRrdkZqd29KZmFmT3ZtbmNFVUtsTlpMLVVvVmlnMGcxUGp6SHVDcWlpZDBaZlU1WFg5aUJQRzltTGpiNNIBswFBVV95cUxPV0F2SWp3LXRrdldsMTZrejdrY3VKYktpeEVpZFFjRVFtS3piVTBzSjJfSmk5YjRDNXNSVlgzTXBJOGZ4ckhHR1pRMkRTSVpENjN5Q3Z3U3lZOHdnZXJFSzNvMkx4NVJUNFRESmN2czBoSHJMNWx3b2lrdC1SZDNvMzV5TVN4QzlXNUxLZXNrZ3hqRVgyOVZLclFfV0loUzU2VUo0RXlhQWdQSFl1cGxvb0hfRQ?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1797453060
-   },
-   {
-    "title": "Antibiótico descoberto em solo canadiano actua contra bactérias responsáveis pela tuberculose - Público",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjc0UHkxUUg2a3FLb1dUdDZnNGtCUlRoczRQbVAxRUtKejFwUzl5S0ZoZ204UmhSRktpYml4djRVNGk2eTdZdW9aTThWaXpiMkxSWG12RFZLcnBzTjBFeWdZeXhiRDBjTm1tMng1SnZOU0RpTThNTUgyRkZZVDY5YUNwYllqWUR1d1BpZXNfVFZzNjhFcXVLSFdZVzA1cnVRVi1uMW4zdV9HdVZucXRZRnQ0RF9aOEItWFNKNHJTdXZFR1ZNQUlXNGtrRjZTZmRZMnc?oc=5",
-    "source": "Público",
-    "ts": 1797452548
-   },
-   {
-    "title": "Sem lugar à mesa do G20, Zelensky encontra em Paris quem responda a Trump - Público",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXY4a3FySDN4M3NzaEZHUjdYeFdIazdyaVM4UmFTd19wUVpWeFY1SVBhSE9FSGZ0X0VkM05sb1JkYzlRZE15MjQxODBYdjI2N0c1ZkhTQXR3ajFvMjBldENpZGlQMktLNVFkR0xxblFmSkRtNnpDdWZFR3MyYVNJbjRjOXBBX1hucFBkY3BxaVpsQ0plWE04S1FnUXo5aG9CZUZPSGYxR04zcDJsX1E?oc=5",
-    "source": "Público",
-    "ts": 1797448128
-   },
-   {
-    "title": "“Vai haver uma total integração da alta velocidade na rede ferroviária nacional” - Público",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZWJlQW5pdU9uOWlHWnhxSjVveVRSbVJVQjItd3VRWkhXWnRtamc5ZERMVVJHa21YZTR4amNoSXU3aG5TNExqU0NKUUR4clU3YU9NeHlGakVyNEtjQnpkMXp1NkkzaVoyODhKY3RlV0ZWRE1mclNhazNpaEhzaVV1QzVzRVVRREF4WFFzdXhlU3ROREx6SkRvbjU3MGpyTGJCZjBUN2xjMEJLajd4QlVVRm9oamM5Vm9uY1c2bERCWThGQ3RyaXc?oc=5",
-    "source": "Público",
-    "ts": 1797445304
    }
   ]
  }
