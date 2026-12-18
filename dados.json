@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-18T12:00:06Z",
+ "atualizado_em": "2026-12-18T18:00:16Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-18T12:00:07Z",
+  "atualizado_em": "2026-12-18T18:00:17Z",
   "dias": [
    {
     "data": "2026-12-18",
@@ -1632,48 +1632,48 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Mercadinho de Natal - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03bWFLbnE1R2xoV1Vfd2gxa3pZODRYTmtlVzlBUC05a0p4TWNfNUdQWmhQTFVCUmF3b0ZXQ3duMGlReVo5Tm9HN2xQTWhUZUVPUTlJUXV0eUdybnY5c1M1aUNoMFZmUXpreWc?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1797594342
+    "title": "Jovem espanhol gravemente ferido em despiste na A3 em Barcelos",
+    "link": "https://ominho.pt/jovem-espanhol-gravemente-ferido-em-despiste-na-a3-em-barcelos/",
+    "source": "O MINHO",
+    "ts": 1797616145
    },
    {
-    "title": "Feirinha de Natal dos Escuteiros - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NUkc3dkdvT2FCR3NPUi15aHY4TmFydC05bmhXMVYxdE1FQ3Y3cXYwM1NjWVdPdEh6VmZMQ1RJUmU5OUt6YlJsNl96bDNFcXpYenRuWGl5V3U5bHJUYWtWelpRVlFfTHNqMTQ5QlRWR0Jzcnl6R0dEN2NVTQ?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1797594046
+    "title": "Barcelos: UPCA assinala 32.º aniversário com ministro da Educação e autarquia a sublinharem papel regional",
+    "link": "https://e24.pt/barcelos-upca-assinala-32-o-aniversario-com-ministro-da-educacao-e-autarquia-a-sublinharem-papel-regional/",
+    "source": "E24",
+    "ts": 1797615130
    },
    {
-    "title": "Museu da Olaria de Barcelos reabre a 31 de agosto após obras de 1,2 ME - RTP",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONF96NzFraW84cHFaR2FUU3ktR0dZWUxCVzJVWElORkJKeUxTeHBfZFdBeDMtdWFNelRCV2xkTXJNSF9zTkt6VXQ0cm1yMmVaYUVRVVpzRVFYdVJZOFh2ZEFlenl6VEpSNWFUWGNBOWM3eWJCYVJyWGlkRUszYVJzeTJIQ0xLMFB5a0UzNHVFYXNIQy1yN1h5UmUxcUZkSlh4VWV2RjRsSV9BbkRZMDhSZHJRTm8?oc=5",
-    "source": "RTP",
-    "ts": 1797586056
+    "title": "Barcelos: Rede de saúde mental ganha Unidade Móvel e alarga vagas após cimeira com parceiros europeus",
+    "link": "https://e24.pt/barcelos-rede-de-saude-mental-ganha-unidade-movel-e-alarga-vagas-apos-cimeira-com-parceiros-europeus/",
+    "source": "E24",
+    "ts": 1797613773
    },
    {
-    "title": "Barcelos vê dois projetos culturais reconhecidos a nível nacional - O Vilaverdense",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1FveWJCRnFEN0tjMGE3ZGVXd19JeDNfMF91U2t6WUt3eS1TTGE2RWdsbXRvWUlfdER1SjlpYlgxZG9BdzlmY0I2V1pJbk5vSzRCUi1qX090N0RWWXJrUGhlbDMzZlhLbHBBQ3F4VTk3bTlKZDhvdTZteVZ2WVlvdkcxU3otUGRnNWpiRlVHelZNcnBzVmc?oc=5",
-    "source": "O Vilaverdense",
-    "ts": 1797585660
-   },
-   {
-    "title": "Gil Vicente defronta Alverca este sábado - | Radio Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZVlZ2Y3lDVnVmWG9Gc3UxSEgwR3JTYS1QNmpHc3Q4SmFKQW9SWVZGSW1EaENlb0VkV05ZQjllc21BM0NwRWtFMEZMTVFBMEZKTG9QekNQNlVzbEppc0FCWUR2ZEp5bzRtZnFpOTNUWWwwQmM5?oc=5",
-    "source": "| Radio Barcelos",
-    "ts": 1797583668
-   },
-   {
-    "title": "Barcelos vai ter Núcleo de Desenvolvimento Comunitário - | Radio Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTl9fR2dPT2w3MlQ3YW9teVpFblM0dy1xaFRMcVo2Q2l6UFp6alVNVUVlcTU2ZjR5RXpaZEkzQTBGLS1LTmNrUlZ1cEpINkNlVlpxUjN3WEZSU0VxMmRGd1ZqVWxDc1NKMTk5TnJDVU5mN200XzZLVDkyOUpYbm5oV3pPek5fTkk?oc=5",
-    "source": "| Radio Barcelos",
-    "ts": 1797582164
+    "title": "Barcelos: AtivaMente conclui 12 semanas de apoio comunitário",
+    "link": "https://e24.pt/barcelos-ativamente-conclui-12-semanas-de-apoio-comunitario/",
+    "source": "E24",
+    "ts": 1797604758
    }
   ],
   "esposende": [
    {
-    "title": "Clara tem 8 anos e é a melhor leitora da biblioteca de Esposende. Este ano requisitou 176 livros",
-    "link": "https://ominho.pt/clara-tem-8-anos-e-e-a-melhor-leitora-da-biblioteca-de-esposende-este-ano-requisitou-176-livros/",
-    "source": "O MINHO",
-    "ts": 1797594823
+    "title": "Professor Manuel Ribeiro, vinte anos depois - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xa1k1Y054dUN1Y2dyV2lSTm9VRUpETUJHcHE2RnRNQmtrRG42M2poV1BNNk5uU29Uc01RWDgxbEtjU1ozQWNBVlo5NWZNd2ktUG90d1hyNGxOczBlVUJWZ3A2RjJSdFQyX3c?oc=5",
+    "source": "e24.pt",
+    "ts": 1797607218
+   },
+   {
+    "title": "Esposende: Biblioteca alarga horário e premeia leitores de 2026",
+    "link": "https://e24.pt/esposende-biblioteca-alarga-horario-e-premeia-leitores-de-2026/",
+    "source": "E24",
+    "ts": 1797605031
+   },
+   {
+    "title": "Município de Esposende reforça cooperação com as IPSS e prepara novo modelo de apoio financeiro - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDZMcEJmMC1pV0twcmx4ZEZVVGNGcVg4NUxydWNCVFAtNjJnVVFEX2p1SDFqQ3RYYWhNOTd1TWdwbTIyVVVZOHFBLUpNYkVyMkhRWWtKTmtEcDhSd2kwSDR6ck8xM1c5MTBTUm45Q2laX3VGR3lYUHJxTTlnMU9PbDJMRHZIN2h6RXhNUDNGMmdtRUhNU0pZc2xNU3BKZ211V3kxVWpwdWNJQmF6b1hBYUU5UjZiMUtseTU5M1IzYzE5UQ?oc=5",
+    "source": "TV Esposende",
+    "ts": 1797603093
    },
    {
     "title": "Esposende adjudicou obras de saneamento nas Marinhas - RTP",
@@ -1692,21 +1692,21 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLV93YlJid2NMQmtleG5iWFRIMDFrU2FzSmRPampEbUwteTZycDQ1S3Itb3k2YVd3VFRyMTI0ZldVSFN4cHRqUEduSzZNdjdUbFJSNjA2ZFlHOWRabWNGUkFUSEtROHZvNG55OWt2RHN6alJ5QjlFenhDYzYtMllRXzlBVDZTSkpPc3Vnbg?oc=5",
     "source": "radioondaviva.pt",
     "ts": 1797481243
-   },
-   {
-    "title": "Esposende convida a descobrir dezenas de presépios de rua nas 14 freguesias do concelho - e-cultura",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14STRKaTFIM3RLbHpRVHYtTzdhQ0twOUxsdmVBNERKQmdxMWp4NHBTNGVfNTduOXB5aHNLTDFZYzhvc1FVNEVfdEx2OHpJUQ?oc=5",
-    "source": "e-cultura",
-    "ts": 1797437959
-   },
-   {
-    "title": "Esposende: Consulta pública às Bolsas de Estudo Couto dos Santos - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NZElDWGs5cUI2N25lZk9kSUhETjZxbHZYVUZkSEdLdFBqZTk4THIzOFNxX0ZEOXJ0R0lJV3BfSi1JaENRWEJ2V1pFbDJ3QnJWN0hMcWlrblVFSmxLTHRNdy1IQmdpUG5NRC1LT0gwdmZUOVZldWFjVg?oc=5",
-    "source": "e24.pt",
-    "ts": 1797421057
    }
   ],
   "mundo": [
+   {
+    "title": "Um mês depois, Ucrânia volta a atacar ponte da Crimeia - Público",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTV9zV3FGckNlNF9hNGQyeTVEN2RVQmhWZXRrWUgxV05PT2RqQUtDUUJzMVV1Ti1xZFVJeWxjV1Z6U294Nk9PSUI2eDNacnVDNzRsMjZFVmlQNVM1cExNRWlONWxSdnNVNm13SFp3NWFpazAzVmo4aWkyYlMzdXZsRnB1TlZ6ZzgwczhxQ3BnalVQNnR5dXMtT193?oc=5",
+    "source": "Público",
+    "ts": 1797590876
+   },
+   {
+    "title": "Primeiro-ministro britânico quer abolir Câmara dos Lordes 700 anos depois - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWER4ejBuZ3U3b09HVVN2RkFvcDdjVzdzcWktbXZRd0poaEc0aHdyT19UOGZZdFEwZm5FOTJDcDRJTktIZ2RjOEZNd3J5b1JuTV93RC1KMFo1QUtUdGtjek5qb3VTbHlkN29IdUtKVDhwSTZ3MFJrVWQyXzcyWXcwdklyTjY3R1VGX3NaZktnVGZ5cUpqeGVTbHZoa3ZXM3pzZF9tN29NMUdmZjRMZGdPZjVfcFBYZHM2M0FqbTR4MVlDdEVKamVnMXdLYm12STRacUJ3d1RLOVN0V0xlVDhVRG5n?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1797586863
+   },
    {
     "title": "\"Grande lição\". Congresso dos EUA anulou veto de Trump ao projeto de lei sobre Epstein - RTP",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOU16UEdFbDBRTjdRN0RuNDNLZk1xN0lSQzVPa0tsZTZpSXdXZ2t5WURmM2s1T3pFUkpPVHd4dENjTGo5b0pCY0JRSTN4TUhkTHpRSXVGUFNvajlLZXA1Z2dEYlk3dGFma2RvTDZodG1heTZmS2JvUnlNSld0SkZmd3ZYdHF0bGlwTzdpbWs5UW8wQTB5QjlCcWZzYi04WlZraGNCWmUzM0NINWZTZmVpY3J1X1lkbTVKM1hwSnZLNGVFX0VD?oc=5",
@@ -1714,22 +1714,10 @@
     "ts": 1797583135
    },
    {
-    "title": "Rússia acusa forças ucranianas de novo ataque contra ponte da Crimeia - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMHZFVDExOXJKWV9oVnVVSG4zMm5CbVJEVWRsbXVpalJuMkcweXY4U3lseXZHeU95emVKR1ltVkduUjU1dkxFMDN4NVFMZXZXZ2I2MzVGTnFDVnQtNTFpQTFWMXRaRm1xdDJhM3AwbEZWVUFrOHdZOTg3c1BZakVPdHV4cUhVOUkyMUQ3SGUwOG1sRktQZHFHWWt1VER4aHNjVUhpVm9YcjV5MGhJOUdhV3kwc1VMSnE0TTQyZlktWTEzMm5KbFl2N3BneG91V1pxWUVj0gHOAUFVX3lxTE1BRzc5cWZhbTIzNUh4dnk3UTdvbHRCbFVpNXlUVjlvcEZodVB5Nnc1TEtJMVA5V01ObjV0S29VMnIzLWNUVUtib0FncFg0Q3lJazZLNmZENjNfc3VhQzVrTDFrV0Q5czBfb3FoOFo1SDlTU2thRmlQQlJSdG9kYUFBd1o2UTRGVnBUS0FlbjNoX0t1ZHFRODltRTRQV1daQWVmZDZrc0ptaE95VFJ5bEd5TlhuMl9UNjBrbkVqUmUxbDh6MnBCRTlzRVBNX0ZR?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1797579600
-   },
-   {
-    "title": "“Acalmem-se”: Putin rejeita possível invasão aos países da NATO e deixa recado a líderes ocidentais - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMjJJZEtnNHdub2pRUFFWdUNsbUZwV1B4d00tRnRmN254M3BDNDVJVmxISjl3NXBQZjRrUUlnYWxobldMVFk5RmdPNDBwR0JHcWZvY2xWWDRoQlc4RGRXNXIxMFFzRWFnOG9EWTFycmR6YVk5WlpsWVowYkxiVUZrVWRjSWdQZEwyR0Q4ckVjSU5sWVJoMzZDbmlYWXowX2wwcVlVNm5ZbWZzQnhLOGxWSUJkUlpvWHlYN1lnazhqWV91RzFRWnVOUkM0QnMwaHRUWlFFOW9KZ3FkT1o2RmMyd2pYdV9ZdHAwVi15N1BvRDlhclBCSTlnNVoxTDU3SDk0d3NQOWJmUjA?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1797576246
-   },
-   {
-    "title": "“O modelo MPLA está morto. Nós queremos ser um governo pós-movimentos de libertação” | Entrevista - Público",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNnlsZTlZd2s0MlRraExENlg1TkxTbGRiUUo2ckRjSjYxc3RpSnphZVkzcDZXanQ3MVBuOWttQmtjS3VhYUpIajRlZHBBbUxfLXVRTG1wZnN3VHBTdTA0ZnJ6NWJPTkZjc1I1YkdnUWVrdnF3YTZUQnJTZnFYQ2NyRTI4QnZrTDRoRlRRSHROZGJ5MWN5RndrRlV5N0o2VHplOHNMZllKRVE1S2hjc1JJS0EzbFAtUHNXbTA5UEhfY1RVWWpVMmROb0NR?oc=5",
-    "source": "Público",
-    "ts": 1797541200
+    "title": "Câmara dos Representantes dos EUA proíbe importação de viaturas chinesas - Observador",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkFRZTFzbnotVlczUVdNUk1STmFBLXhfaEMtYjRSNDNBcC1KTllYNFFYdVZncUtPM1ZoWXQwT0lvX2N1MDkwZjgwT2JIdVZpZmdJMGRrV3FZNVM3ZHZMV3ZFTUNIdWVtdWh4LUY2Z2EzY2JqWll0cmxMN2ZhaGtSOE1tUlFpODkwcnhtWlhkWGpEQ1BIUVd2aUdYTXNmcG8zV1ROM0ZTRnh2dw?oc=5",
+    "source": "Observador",
+    "ts": 1797575100
    },
    {
     "title": "Ucrânia avança com as negociações para a adesão à UE em todas as frentes - Público",
