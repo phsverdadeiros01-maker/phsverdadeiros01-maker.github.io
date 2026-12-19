@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-19T12:00:09Z",
+ "atualizado_em": "2026-12-19T18:00:09Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-19T12:00:09Z",
+  "atualizado_em": "2026-12-19T18:00:09Z",
   "dias": [
    {
     "data": "2026-12-19",
@@ -1632,22 +1632,28 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Concerto Magnificat | Coro de Câmara de Barcelos + Orquestra Barcina - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbjl5aFpqM3NNR05YTmVCalVGNktETVhldHFVQk8tWndjV3FSSFcwcWFVeGE4amg0SXVybnU0N0tPV0N2TW01VWRPWEFvc0lIa1J1QXl6QTdPMWFtQnRLTHpObjhWQXh5SEQ5VFVtZ0ZmQ0pBWTlWVHB0WjE5UDlISUVHV2lRQ2hhWTlSWXh1bUlzQkpmWUhwczg4dllWQjQ1RHg3N3pn?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1797695015
+   },
+   {
+    "title": "Condutora ferida após capotamento em Barcelos",
+    "link": "https://ominho.pt/condutora-ferida-apos-capotamento-em-barcelos/",
+    "source": "O MINHO",
+    "ts": 1797684441
+   },
+   {
     "title": "Barcelos acolhe parceiros internacionais e consolida respostas de proximidade na área da saúde mental - SAPO",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORW9GRXFVWkNpbnRIaWRlYWZ5SG14NTAxejRDWndkbGhqcEt4aVFjeGtZeF9XMkYtZHdXVlgwNmUzVFV0eUItMENDSlBVNWZDSUVDMVJUNW1Ia0pDQk1WTlVlei1Ua016cXRLOXBkQy02dERValU2OFRlYW5oTHY4S29qbXFvMXc5M0k1M1JRcy1majc3OUt2VkpoQzFXODJvLWV2YnJ6YWxBcTgxaEszSUlCclNBLVhxdUN5Mi02VnQ?oc=5",
     "source": "SAPO",
     "ts": 1797678720
    },
    {
-    "title": "LEGO pode vir a ter um Galo de Barcelos",
-    "link": "https://ominho.pt/lego-pode-vir-a-ter-um-galo-de-barcelos/",
+    "title": "LEGO pode vir a ter um Galo de Barcelos - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TMGN4RjNSMW5jMVVvWE10N2piNmEydVhDZU5TMkpObUJtcFVVNGFYN2lzVXJIQWx4OS1HVURMX2V2MTdQbktYWXJKQXVMQmxjOHNxUWZ2MEZ5S2dUQ3FTdVd2R0VyWkM5MlE?oc=5",
     "source": "O MINHO",
-    "ts": 1797678712
-   },
-   {
-    "title": "Da \"benda\" à referência gastronómica - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX1NUdlZCT2tYSzEwQjlHbHgtOVdwSkZCbXdHd2E1dEd0WDhNbW9XR2N4Tm10Y0FhdlZWWTVvZEFhSng4eTJTRkliWHJlQ2lFUTQ0ZF9SNUV0aG5hT2IwRTQyUWxwcmdRaDc5S2xKSlFWNjNpOFhTMGpHejdWMWVJMTdB0gFzQVVfeXFMT2xUbzFSS0thX3B5SWJKZ2JrTHY5X3NCTlM5bFlPRXNvbTMyZDZQOXNudG83c29uQTlEY0dhWERGUkRoemw3YTNPekpDdThXNlMweHB0T05YWDBqS2lzaTdvUldZaXdSckRNbDlWd1FrUmdPVQ?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797674160
+    "ts": 1797675060
    },
    {
     "title": "Portanheiro volta a animar a véspera de Natal em Barcelos - Braga TV",
@@ -1660,20 +1666,14 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMTZzMzZCdXFhTThOMDJMb1RNSy14NkFBV25OY2JFZWg2NTFrRVJ3UHdkWmN6aUllU09qZzMwSENJYm9rTnU3OVJ4aXpOZXBjc04yQVVzWFFDZmR2QnB4emdXQ3h0aWtRSkR1N0dEbDJULXR0Yi10VjdyOV9mWHo3OGdQdWJmUnNoVzlwZjhrQlh3RzQyZ09yUS1Xd3EtN1FKTUpjRkdZd3pXY3BIYnJLME9qZk5QZGo1UndHRQ?oc=5",
     "source": "O MINHO",
     "ts": 1797625500
-   },
-   {
-    "title": "Datas a não perder no Natal em Barcelos - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVi1PZzRvV3Itam1XS3poTHFGdWVNbmJrQlhraTlNSDZyS3MxcGJaOC1RZklxWktsdFNncmhpeWtST01KUzBNYzRaYVdzWnpaR3NZblVqb2cxRTZzbUV5bUVpamQ4R3lZc3dSOF9GdG1XdjFnWHV2LVRtQmMwMWhOOFBtLThQOWVh0gF6QVVfeXFMTXBwVGtCVE5kUUdzbGdoRDlMWkxad3dtWFhSSlg2bUNYaGFpaVlXUF9jWDYtajRwOVZDZThLSDZzb01NanFUaEJ6bW9pQTVyX1BzNFFqTVBDYTJwb25HR1o1Q2V1MGtmelBReHg3ZFdxMkp6dHhDWmhvZGc?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797624540
    }
   ],
   "esposende": [
    {
-    "title": "Boletim Unidade Pastoral Esposende Nascente - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXYwQjJQbTl6NmZWV0RCVkJSSTJ4bUJOYmxmYWFfQVdJMGI3NnJLRUo4cVNOWjRGTU0yaEpyX19kN0dRaTV1YUZ2RDBpTVVfUDdmazZUOWg0ZlV2ZTQySWFKZkRUTzNUa3o0bzdEM3BXdGpvcHVkVXlVRmFQMVluXzV3?oc=5",
+    "title": "Boletim Unidade Pastoral Esposende Centro - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Oay1Ka3JMdm9rN0NmbTJvTXVKNmtxMEVmcERhdWVSdUs5d1dVZmpCbUpDY01leUlSM29ZN213eW8xLUk3LTRsMy1UZ2t2c19uclRtTzkzRmtfam02NzlXc0R4ZUxKZU5qeTN3aGotZ0kxVTRuUkFDRjBtcjl0VVU?oc=5",
     "source": "TV Esposende",
-    "ts": 1797669371
+    "ts": 1797669974
    },
    {
     "title": "Boletim Paroquial de Marinhas - SAPO",
@@ -1708,6 +1708,12 @@
   ],
   "mundo": [
    {
+    "title": "Trump prevê mudança \"muito dramática\" em Cuba até 2029 e reforça sanções - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWTdINXNvYkhrb2w2VzN6Tl9nUzMxR0hIVkFRcG0tQndFdzM3ZHNzaFQ2dUg3QlBzMFNib3FvaXJ5OUZjV1JXd0VxUjNEcGtXajBnSE9wNkhPeXFXbDNIb1I4VTl6aGhhZlJRVlByckdZdnZDRkE5OUdWUEtBYXc2TDVoUy1ZcksxZzJKUzFvV193LTdEcEtLcU1qYWp1bURvSXFpd1oyeHB1Sjl0b0hJ0gGjAUFVX3lxTE9UcFBXcFNwUy14dGk0U1c1bjZnV2pzbVVOMkFfYnQ4VWw1WUtPcFplTHJlcWh5Z24xTjh3UXBMa0x1TTR1dXV5bVIxWkJ6NVM2SXBVY3F6WFUyclkxLVZ3cmhJSWUxQWlaUlB3WjE5cmVrVnpQQ0dUeE54SWV4UXIzRjh0QXA3Q21SckZSeFU2VTh3Zkl6YjJWb0pDcHlFYVZBaUU?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797641880
+   },
+   {
     "title": "Condenado militar dos EUA que ganhou 347 mil euros com aposta na queda de Maduro - Jornal de Notícias",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2ZoRDdEREt2SkptQUU3S29POEN0NXQ4ejJ1V1VpUlBlcmdGel83SG9vQmZiVWkwT1hiOVYyUFpiSHJnTzNvUGVuanJEdVJJVl8wQkJ1eFlyTE04RWdiRUFuUTlON2N4Yi1ERTBkVmRsckVPUm1qNjFucVV6V0hUOHBYc182MEtGMVEySjF0LVBJZEtUclc3UUU3eWIzS19VNHRVSjJpVWFfbG1KanZjY2RjZkN5VUtjY2I3VtIBsAFBVV95cUxPYUZuQUUwam5mOGhxSXRjOG1Bb3VoQW1fWW1zSE43YWVfT3NvMDJkV3J2UWdVMnVid2VHY3dwSXctSWs5bmxEM1Azem1PcWZFeHVHMFdTWlNyZnBlYi03UDFvSnFVXzQta3VKelg4Ym42Sk9uLTBadUNiYjl5bUJBNzVfcm1XbW1WbkQ0TjNFWkFaZ3Q4MGhvdk9NLVVKVGVFRTRpVjJtd3o2VUhDSERETw?oc=5",
     "source": "Jornal de Notícias",
@@ -1720,22 +1726,16 @@
     "ts": 1797636016
    },
    {
-    "title": "Magione condenado a mais de 35 anos de prisão pela morte do CEO da UnitedHealthcare - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWp3TGlta2RQckFqeVIxZ3hFZUphLVpacFZvb1cwbTJPYl9BY3hYNVdZa0lRNjRhZmJwNUtvSWNQU19DcW1uSnBYU2xtV1gtVFZRSkplZFBzUUQ2NzlvZjVhYjNVYWNrODFpZ3ZSZ0VLMGpSN2EwWVY3amJDU3Fmd1VQWW5EejZpcmJ6R3lsNWpPeWdFWGoyNFU3VTV2aGFtYzY5azNOY1V6ejFnd2pKSFR3TXg0NGRjVHdaMTA2SVBhSXQxVkE?oc=5",
-    "source": "Expresso",
-    "ts": 1797635327
+    "title": "Luigi Mangione com sentença de mais de 35 anos por matar CEO de seguradora - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGlXQ290V3cyelBod0Ixcno5cFBXTVNEcmNjVGJnWEN0NVVBRVhtTzRtM2czR3ExeTVzVUpaekxKcXVKX3FQdng2Zk12cTZ6UGVkaUxfTDJQNnVnMlBvYWkzakdhbi1qQjBZcXpJVTJlYVBRRG83OVZGeENuY1d4MnlEMXJVazRwdjBKY3FmVFU1Y2tRTlRWZl9GNHVnVlgyWmV6WmJGTVFoME9fTW5scHV6Wk_SAagBQVVfeXFMT1M4QUJHRE1vWm4yZ0hjNmxkXzlzb2JIVEhhSHRaeTZZZlFUR2dEajViYURXQndIaU9PY0ttSlNEMDU3U1Brc3hUQ3BScHQ4TVVXNFkzaWg5cjFUeFh0S3ZFSllZcXpkUVJSdW5aOWRlSkVCbWhzZUs0dElEWUtxUHJGam5wb0NGWDloa3hiWmJLaHpaMWtRUVJFSTYycXNxT3pNZkk2a1py?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797629820
    },
    {
     "title": "Congresso uniu-se contra Trump no “Dia da Independência do Partido Republicano” | EUA - Público",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ21kVFZINy0zdHlyMEVWZkdPX1h1SVFjMGlNcUZQWUprN0ZRVmVMYThqZF9OMkhiRG5lekR1eEl1ZEk1UXNvX1REWnd6VTJwN2tzTl9Qd0F5MDdrcWFrajVzSFFmYlFYMUkxVUw5VEFtelNjUV95ci1QS1BkZ1g3OEUxZFV5WHR5V1doZEYzMmNSUjRzYWItZkthZk5zSlpWVVBVNnlPekdiQkdmS1NMM0hPelN6QU90UWZYXw?oc=5",
     "source": "Público",
     "ts": 1797627600
-   },
-   {
-    "title": "Das fábricas aos abrigos, Japão prepara toda a sociedade para uma guerra - Público",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczc3S05EcTFwbXdfZHNsSDE5Z1RUT3c2Vy0wX21ORWl1cldxbk9INGktWERFWVdzSE1JV0tDdDFDR2Z4OWI0VUcxV0ZhNDJjd2pDOTRoWWYxeFNrVlQ4cGhqVmVvcWRMY25DazAya1o2c0g3OFg0VEp3QkhTTmxWMHBqYzRWN0RyMjlGa21mMWFtLUkydXY4SkYxZl95WGxkUGpjUWxB?oc=5",
-    "source": "Público",
-    "ts": 1797606758
    }
   ]
  }
