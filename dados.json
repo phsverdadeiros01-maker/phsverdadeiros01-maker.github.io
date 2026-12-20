@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-20T00:00:09Z",
+ "atualizado_em": "2026-12-20T08:00:09Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-20T00:00:09Z",
+  "atualizado_em": "2026-12-20T08:00:09Z",
   "dias": [
    {
     "data": "2026-12-20",
@@ -1471,43 +1471,49 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Barcelos analisa aumento de tarifas da água e transportes para 2027 - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXNENUpQTHNjMG0zYWFVdkQ4SHdmS2dFWGJlemdTa2pPbGVtZW5fUHpyaXdfWnc3emlBMDd3TkdXN3EydnJlRmFyLTlPZUtjWkM5dlNsUS00T1hKaWFHRUs3MWRpTlJtZUtmOGZJdTBQZ2RrMlZMVmJaRDFuNnBwRGh5eHFaazhoU21IWXB4d0U?oc=5",
-    "source": "Braga TV",
-    "ts": 1797718210
+    "title": "Mercadinho de Natal - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ic0lqV1ZvQW95TWo4NVBZTU5tT2FvaHNxTFFUS2hIblhXTjZ3VUhLb2dURnJ5QUFXU2hRWm9WNmZ3amVvdUFwMURYZC1yZHE3NDRKT3d4RjcwVV9CSFBLb05OSkhpQ2FBNUE?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1797743093
+   },
+   {
+    "title": "Desfile de Pais Natais - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91UW5Hd0hXaHhyX2pQeUItRzFxWmhyeW1YT051aXJpemtfWmVtZkI0LVBCLXFYSndXXzdVRnNHMEhkR3dqQ0c2QlJMZnhrMFZGeV9mRUh5NzFmZTJGYUpvem1hNGVZZkZfRmw2S19n?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1797742829
    },
    {
     "title": "CAB Madeira supera Barcelos na abertura da 12.ª jornada da Liga Betclic Feminina - Federação Portuguesa de Basquetebol",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamFJUDl1M3MyQjJ4OHZRbmlXX2JKOV9XazZBMms0RlBYdWNlTFpyX21mY3dBOC1uS3E5bW9qZDZ2NHBOSGFVMFZHOVVxZW16VTBLTllZMWxUQ3dNOHllcE9MSlFyc1RKTFZzeDQ1MTBtcjVldU9rRFRObzRhRVlKRngwazdXMGpqVkVKVFM5aGloV2pwTkROR0ltOEZ4Nm12bVpybjNqVjRkYWgx?oc=5",
     "source": "Federação Portuguesa de Basquetebol",
-    "ts": 1797713240
+    "ts": 1797734204
    },
    {
-    "title": "Barcelos junta cães e exercício no combate à depressão - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM3dJT2U3SU05WEVobk05Sm9DczBLSHczOW5ja1c1cVdTTl9IT01jR1RubS1Kb0RwNXpSWThrakhVYjM5MkFYMEVLbF9fNG51U0I0WkwteVNjeHo3dGRLMkpySnVDbTVndHpwVjc1bXBsOTBpZFRXWGJhdmowWHlFaTItYmhMTkxabnZ0MVg1eFlxLWtrYmxfMNIBjgFBVV95cUxOcWxhZXJxeFYwME5WNUJKQ2dPaEdMVnRBekhEeGJOVXBQZFdPOU1NU0NkbTdqMUxsazg2UUtXaHQ3QUE2dEN0bXlaVWxzYzJhcEpHbDFPeVlvdkJ0NHk5T3Blb0xkOHdRc3YzalNVTm81cFJaWFdZbmF3a2xHeHZ2Sm5iT3RBMUtVcGZSMEVn?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797709020
-   },
-   {
-    "title": "Concerto Magnificat | Coro de Câmara de Barcelos + Orquestra Barcina - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbjl5aFpqM3NNR05YTmVCalVGNktETVhldHFVQk8tWndjV3FSSFcwcWFVeGE4amg0SXVybnU0N0tPV0N2TW01VWRPWEFvc0lIa1J1QXl6QTdPMWFtQnRLTHpObjhWQXh5SEQ5VFVtZ0ZmQ0pBWTlWVHB0WjE5UDlISUVHV2lRQ2hhWTlSWXh1bUlzQkpmWUhwczg4dllWQjQ1RHg3N3pn?oc=5",
+    "title": "Saraus Musicais | 26 de janeiro - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81bFptajhGTEcxXzI4Y1dIWEU2OXRHU2NNNG93Zko4cUhDUmg3TjBrTzhhY3RuYmhvOFdxN2VDUmRocGQzTHVkLVo3bWo3aDVvVEFRa3JOYlFYLXNIWTkyemNpbG9fZ01JVTlIVVI2Y0JUcDhIckRz?oc=5",
     "source": "Agenda Barcelos",
-    "ts": 1797695015
+    "ts": 1797726192
    },
    {
-    "title": "Condutora ferida após capotamento em Barcelos - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94Z1ZhQmZCSjg3UmJld09RSGxPVEo2WWV0SWVIcDdadS1iamdRLUp6RVlkckt4bGFNVFVPck5ibXAwODNTMXJHZE04d1d3Q1IzRHU5N281cUFjcHBzcWtvYVRZUUwwektOVVVIcGJFUEJkZw?oc=5",
-    "source": "O MINHO",
-    "ts": 1797680820
+    "title": "Dádiva de Sangue - Alvelos - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1TnZGZzRfY2RnbWVKY2xiVm0tSHMzdHdBeUhBeXEzZktWNU5RcUFUdVNpQXUzU3puVktFa0V0anA2Z0lOOE1HNE1sbTBCRlVTeFFTWldiNGxnN094QzF0OWNhZ290WTFfMlpCZm9iaHc?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1797722135
    },
    {
-    "title": "Barcelos acolhe parceiros internacionais e consolida respostas de proximidade na área da saúde mental - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORW9GRXFVWkNpbnRIaWRlYWZ5SG14NTAxejRDWndkbGhqcEt4aVFjeGtZeF9XMkYtZHdXVlgwNmUzVFV0eUItMENDSlBVNWZDSUVDMVJUNW1Ia0pDQk1WTlVlei1Ua016cXRLOXBkQy02dERValU2OFRlYW5oTHY4S29qbXFvMXc5M0k1M1JRcy1majc3OUt2VkpoQzFXODJvLWV2YnJ6YWxBcTgxaEszSUlCclNBLVhxdUN5Mi02VnQ?oc=5",
-    "source": "SAPO",
-    "ts": 1797678720
+    "title": "Barcelos analisa aumento de tarifas da água e transportes para 2027 - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXNENUpQTHNjMG0zYWFVdkQ4SHdmS2dFWGJlemdTa2pPbGVtZW5fUHpyaXdfWnc3emlBMDd3TkdXN3EydnJlRmFyLTlPZUtjWkM5dlNsUS00T1hKaWFHRUs3MWRpTlJtZUtmOGZJdTBQZ2RrMlZMVmJaRDFuNnBwRGh5eHFaazhoU21IWXB4d0U?oc=5",
+    "source": "Braga TV",
+    "ts": 1797718210
    }
   ],
   "esposende": [
+   {
+    "title": "Esposende: (vídeo) Queda de árvore atinge carro no parque do Continente - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUUJXQ0ZOV3FEb2ZhcG9Gd2wxM0RkTC1JSk8tMFU2d3NOTXZhTFhWWWdLdWEzbEJxQ2NWRXBnQVBLVXVkWVZvWVdzc1YxQkFhQXZyaFhuRTR2Q3hYUGJZbXJPZXAyaG8?oc=5",
+    "source": "e24.pt",
+    "ts": 1797725701
+   },
    {
     "title": "Biblioteca de Esposende distingue melhores leitores e alarga horário a partir de janeiro - O Vilaverdense",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObnUyZkYyeV9qMmZiZVR2dnhLZkcxWGlXWXBPWTdGT0UyWTAxWTJyYWxhamNMQllMZTFrWldzOExlZzM3WGEwQ0pqQ2U4QXBKRnc4OE5GOU5XX1ZGYmpfblp6dFFLdXhGXzQ5WWlnYUllVW1qdHE5Z1JsLXJxNWlTcWNjWXIxTHJZR3pSdHhlREFDZElOQkp3bE5CMjVBemtCTTMzN1hSSS1xYnFyNG5RdTNXUnI?oc=5",
@@ -1519,12 +1525,6 @@
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Oay1Ka3JMdm9rN0NmbTJvTXVKNmtxMEVmcERhdWVSdUs5d1dVZmpCbUpDY01leUlSM29ZN213eW8xLUk3LTRsMy1UZ2t2c19uclRtTzkzRmtfam02NzlXc0R4ZUxKZU5qeTN3aGotZ0kxVTRuUkFDRjBtcjl0VVU?oc=5",
     "source": "TV Esposende",
     "ts": 1797669974
-   },
-   {
-    "title": "Boletim Paroquial de Marinhas - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX0pzRTlCS3JTejMzSkVzSE9TVmE4RFJxbW9teTRkQUF0RkY0dVhKRUtBeDN0d2toRGY5Zm56Z1BWd1pTbWJZaWF4Rkg5M1lSYnhpNHdqOWdFUzZEMlFSZG9iQUs0RVRKSVZGRFNYZXpEMUVYeTEwTXhjTHFHcjlKNlRpQQ?oc=5",
-    "source": "SAPO",
-    "ts": 1797665460
    },
    {
     "title": "Esposende prevê apoios até 45 mil euros por IPSS com novo modelo de financiamento - pressnet.pt",
@@ -1547,16 +1547,22 @@
   ],
   "mundo": [
    {
+    "title": "\"Porque não sobes aqui e falas por ti próprio?\": J.D. Vance vaiado num fórum de jovens conservadores nos EUA - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMXJpTEV6MW1BMjRjYklMME13ZFBRTV9jTHBZM0lDN29IWVZqc2RnSjEzSW9TNVoyVFF0a2UtOUstVjhIcFlKUDdqOXFNMFp5ZDl3Z0xsWlk5NWJIYmxmeGtIS1NYN3hrdHZya29DSVZsV3dWQVRCLUFxelFjME9ZVVhaeGdxRnhCOW1fMVNNVEJvWk5DUlYzRV9tZ19HVWdGbHpmV2p3OU9jRFExcTd2Nk5kT2toWjJSLXlnSmpaX0JoYXc5SzlaVW82WnlGWEwzQ2JrOHlhQkN6R0VmbFR1X1BuQTN1WHJscXdSRktYaWFtcE5UZEpaUWpTei05bl9pTFpjOVpodUpZbi0tal9sX0VTbEpKNkFxcUFIVw?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1797721898
+   },
+   {
     "title": "Protestos em França com pequenos incidentes e milhares de polícias nas ruas - RTP",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzExbVVyZEZCdGVMUGlZSU1tTFB4RmFtNzY5cmtNazZhYkNmOEt6OVZsRlgxN3ZtOGlmNjFLS3I3NHVyM25sajQ5NU9wdjJhVWFPdGpzMEJqcGw3ZzVYTzBaaUJvQjRZRm54N3RqekJEYXVNTDh5U1pJTkVLZkwya0hqSk5GTmc0Yi10OXZXbWJBZDFEc2kzQzN4NFlOMzRNVzR5MGlHa3VZdTN4TEtnbzd6ODJaX1ZMUEE?oc=5",
     "source": "RTP",
     "ts": 1797719283
    },
    {
-    "title": "Alemanha presta homenagem às vítimas do ataque ao mercado de Natal - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa3RObFJmeWJQTjRwWTFzVXpTdGIzWjBjZG9fNG9jSXFpZUdMM3dCb3RHR3MwMjJBZTZxcGRyRkhZUDd4V0JqbHV2YTVSdlZVeHRFbjl5SFREeG1FT0pITlpMREJ6Q2xyYVlrTC1WMWhxTF9RZkVpRHB5SWtqdWhDX1cyZGRORkE2eHlKVUV0SGZfYlJYWEYwSTZ1WUVWNXhFUzlUVkgtWkxodGFZVUtNUm1OUlhqVFEzNURnaTdkbTg?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1797714188
+    "title": "Netanyahu tenta desestabilizar Governo Eisenkot e pede luta \"em todo o lado\" - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdC1JbnZPU3dUckdpaDBPRE5TUl9LWHV0YUl0TnNaVElDNk9HemJSUlplSlp1d2lqWVRHanhjbEhaLU5sODFJM3JtQl9HMVJzNC1wMUdLbEVDWjNyeDZKRVpzN282ZDNNM0JSN3l5cFd0SGZnMUxxYmticVlwT2MtTHJGVWxJcTdKRzVwd1VkRjVTcjE3elFZVTFnWER0dzFlemx0LVVwOFF4MTNTZ2pNdXVUZ2jSAagBQVVfeXFMTTRQOHJ3SExBc2I4dVowWEh2VExPVkFtZmFKYnVmOXBrdkdfcnY0cWc5NFRJS25oYk1NQV9CdlVtUHd6WDBMRWlhTUw4MGRaTEZlTlFPVWk5bTd6ZXd1OUdOUHdmNWhDUzFfTkU0eERjekZrc2ZnM2tiUFZfV2pMRTFfQkhYMWhVTmV1Nk11OEVPTGZLWUtNRHMtRmMyZVhjUDJieUZIQkhS?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797712920
    },
    {
     "title": "Serviços secretos dos EUA apontam o dedo à Rússia na explosão em fábrica de armas na Sérvia - Público",
@@ -1565,16 +1571,10 @@
     "ts": 1797712292
    },
    {
-    "title": "Rufam os tambores de uma invasão a Cuba. Membros do regime já pedem salvo-condutos aos EUA - Observador",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRU9LZWRKQnZobUt2WlVRbVRqY09PZk92eDhmbnQ1aU9BeFJyb1pIUlpJTjFNSlVHU000bHR5UHZxODFscVRZRUVmd1JvdEdxM0RMSEFrLXc1a2xmTWExZXg4SFhqRVdiRVlZVTVELXVNWXEzWjlVYmtvVFQwbnZ5cnVSSnBhbk54YTdQdXJLZ01lcU1FMFo4R2dLUG1Kcm4zN0x4V19LcW8tTkFzaWZvZlRzdnBacWhLTmhmdDJscw?oc=5",
-    "source": "Observador",
-    "ts": 1797700380
-   },
-   {
-    "title": "Europa condena ataques a navios comerciais ao largo da Roménia - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNU0s1aWtpZWlsZFdKT1BlREFDeFZOUmFwZk5xdjRZMHFaRGpEcjZHcjJlQlFpWUdTVDRXLS1qcGlsSXA1Yl9ONlVpaHMtcTFRVHNGdjliZi12WlJPdUVpLS1CaDFORjV5RWZYSjB1Rnc4Q3RjX3FUQlczaXZ4aW1BZGxjSWwtUlU1S1VfOXBkaFhYSGZyeUk3NlBqT243V0FrUWV6UnFjOC05TjByZ3V0SWdYV0NTeHVPemVOX1hQSVBhZ1l5MUtSU3RVWVNqWmlmaWdsb3RYbnVhcmx5TVdhc3gzVU1qdnEtUGdqTTJTOA?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1797694362
+    "title": "Roménia abate drone que violou o seu espaço aéreo sobre o mar Negro - RTP",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVlOMy1yQVRzN0tpLUhuVXlFeUprZlhadnA1R3NYN3lxWXV0QVVRc1A1Q3l6c2NSSi1qR0taX05oY0Z6YjlBSElsVzcxTnQ2U1h3UEdYLXhyRVZmTDN3eUNSYTBUaEtqMk9yT3hNejQ0RmJwR3FEdWJIMkUzeUZZNnIwWFd1NHppQXdYQXZDZEdaNUMtQzRucnZidURDY3k3d2ZBZXZNeHpzRTRrUmhv?oc=5",
+    "source": "RTP",
+    "ts": 1797702806
    }
   ]
  }
