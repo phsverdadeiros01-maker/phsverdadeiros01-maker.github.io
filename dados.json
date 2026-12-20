@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-20T12:00:09Z",
+ "atualizado_em": "2026-12-20T18:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-20T12:00:09Z",
+  "atualizado_em": "2026-12-20T18:00:12Z",
   "dias": [
    {
     "data": "2026-12-20",
@@ -1632,48 +1632,54 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Barcelos acolhe desfile de Pais Natais em duas rodas promovido pelo Moto Galos - O Vilaverdense",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDJHS1F2RTJsTlY2VGs4d2JzbnhNQUFmbzhsMnJvYlp3VUJHZDY0aDVYY2tYbkNZV0xVZG1wWnBXdjFOd0FYVWh1ZlZLX0RhRHRGYjF0RjlUUnhDblNmYnlUbjZlZ3NxMHRrMkZIcGRLTGo0akR1MWZ1bDhpMl91X0pNWFFILWhCZkdfZGwzMGZSc3NjSUpZcnlkN1NxWFlJc2I4Tkc2OA?oc=5",
-    "source": "O Vilaverdense",
-    "ts": 1797761460
+    "title": "Nuno Reis reconduzido na liderança da Misericórdia de Barcelos",
+    "link": "https://ominho.pt/nuno-reis-reconduzido-na-lideranca-da-misericordia-de-barcelos/",
+    "source": "O MINHO",
+    "ts": 1797784397
    },
    {
-    "title": "Câmara de Barcelos analisa na segunda-feira aumento de 2,83% nas tarifas da água e saneamento - pressnet.pt",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTJUSWNLbEJabmtORDVxTjdmV243b2dteEdMSW9xVFVyT2gyQ3RTRjRNSnlXZU42X2lYNGx1LUZsb3pPaU9SN3RrQUVMYjBBZ0xjUWwyMDZmTGpaWUExdnIwcWUtLVptUmRDZjBZMjNQd1ltV2ZpZy1ZWklTd0p0bmN2RVNLTHBxU3JjektpemF5TGphRi0ydGhGTkRXMmlTS1B6WXNyMl9yR2FId0lhQkZpZ3R4dk5YTDRfSFlrX0M?oc=5",
-    "source": "pressnet.pt",
-    "ts": 1797755580
+    "title": "Galo de Barcelos em Lego tem 645 peças e um prato de frango - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUgtNGwxanlGcUlYQjMtMlg3SmlkamhWSEV0Z3lXelFlOUZVdTBvY3FLMVN2RjZ2WkpvR2d6OFpXdWdTNGEtX1NXLWk1b2VuNDFLUW5MajN3REtXSU90VUVTX1hxMi1JSThEbEFObUlKNFdjRGJSZ3FnZW5SRHlnM3VKMThJYzNnSUY0NzlOa3liWmg2M2pyQTQ0ckNBYVXSAZQBQVVfeXFMTUxFLWM0alc5Q2hvTUxJRTdjM20tY3lEb2FBS1I4XzJyV0hPSGhSb25Tdy1URWdfWXZ3SEhJSU5EQWJaaXJiY2xTa3RCY1QxU2dtM1F2dVNkZlZjcjBIUVB5YkNUb04wZ2R4YjhFNThnaGQtenJDUGVmdUhkbHA3MGxid081bkdtaVg4Rk5VelNNZE5EaQ?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797782460
+   },
+   {
+    "title": "Barcelos: 65 mil euros de indemnização para funcionária de IPSS que caiu e ficou ferida em carrinha escolar",
+    "link": "https://ominho.pt/barcelos-65-mil-euros-de-indemnizacao-para-funcionaria-de-ipss-que-caiu-e-ficou-ferida-em-carrinha-escolar/",
+    "source": "O MINHO",
+    "ts": 1797779726
+   },
+   {
+    "title": "Bombeiros de Barcelos resgatam cão que caiu a um poço durante treino de caça - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMHJxdGhieEdDQWctOE1oOWRjdW9yQmlLZnExRHhZN09xcF9IRm9ELThmeGhEemlneUdIbHVyX2RxZ2ZVTG91ejY0dVpvZnlLS1dZWFRLNkhKd0pwemhBVWJxclFFa2pLMGRFT25xYnpvVGhFaVd4RDllMEJwM3FtdVcxTjA3OTFkMHZGS1h0VnpZSC03VUdLckxoSVN0LWpxX1VJOHZVakNmbFkwdjk4MUltV3U0UdIBqwFBVV95cUxQLWpBZlpsQmxGRWVUY0ZhTEluTmVDOWNtZXQyc1ZZLW1mUWdzVXUtb2hBNUZkNHM3VS1CcC16UzNsV2hwdjNrdWRUbjU2NjNRMTdxY2VhOWZsaTBSemprRDE2eU45azQ0YzlFRmFhakVHQ3NTRkJTUHhwVDBXMHhES1pULTgwMFl1UWYyckU5V2JtUjVUcTE5dTcyY25lQldEN1ZnaGNrY2dyYTA?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797772620
+   },
+   {
+    "title": "Desfile de Pais Natais - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91UW5Hd0hXaHhyX2pQeUItRzFxWmhyeW1YT051aXJpemtfWmVtZkI0LVBCLXFYSndXXzdVRnNHMEhkR3dqQ0c2QlJMZnhrMFZGeV9mRUh5NzFmZTJGYUpvem1hNGVZZkZfRmw2S19n?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1797764429
    },
    {
     "title": "Mercadinho de Natal - Agenda Barcelos",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ic0lqV1ZvQW95TWo4NVBZTU5tT2FvaHNxTFFUS2hIblhXTjZ3VUhLb2dURnJ5QUFXU2hRWm9WNmZ3amVvdUFwMURYZC1yZHE3NDRKT3d4RjcwVV9CSFBLb05OSkhpQ2FBNUE?oc=5",
     "source": "Agenda Barcelos",
     "ts": 1797743093
-   },
-   {
-    "title": "CAB Madeira supera Barcelos na abertura da 12.ª jornada da Liga Betclic Feminina - Federação Portuguesa de Basquetebol",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamFJUDl1M3MyQjJ4OHZRbmlXX2JKOV9XazZBMms0RlBYdWNlTFpyX21mY3dBOC1uS3E5bW9qZDZ2NHBOSGFVMFZHOVVxZW16VTBLTllZMWxUQ3dNOHllcE9MSlFyc1RKTFZzeDQ1MTBtcjVldU9rRFRObzRhRVlKRngwazdXMGpqVkVKVFM5aGloV2pwTkROR0ltOEZ4Nm12bVpybjNqVjRkYWgx?oc=5",
-    "source": "Federação Portuguesa de Basquetebol",
-    "ts": 1797734204
-   },
-   {
-    "title": "Saraus Musicais | 26 de janeiro - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81bFptajhGTEcxXzI4Y1dIWEU2OXRHU2NNNG93Zko4cUhDUmg3TjBrTzhhY3RuYmhvOFdxN2VDUmRocGQzTHVkLVo3bWo3aDVvVEFRa3JOYlFYLXNIWTkyemNpbG9fZ01JVTlIVVI2Y0JUcDhIckRz?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1797726192
-   },
-   {
-    "title": "Dádiva de Sangue - Alvelos - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1TnZGZzRfY2RnbWVKY2xiVm0tSHMzdHdBeUhBeXEzZktWNU5RcUFUdVNpQXUzU3puVktFa0V0anA2Z0lOOE1HNE1sbTBCRlVTeFFTWldiNGxnN094QzF0OWNhZ290WTFfMlpCZm9iaHc?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1797722135
    }
   ],
   "esposende": [
    {
+    "title": "Esposende e Famalicão trocam experiências sobre trabalho das Lojas Sociais - O Amarense – Jornal",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0xyTnNraVZlV25VZlZfYUJycDk3NHJ0bFpGaGtPMkwyNnZvb0VEUUdjRzhnVzJhNWtHTU02dGxndTdaaW02MjNxeWZnakdQUFJGX0x5Z3dvZUE1NEpUWTMyWnc1b2JYR2NvREN2NmhnNC03X2hzc25XZDNjSGtKX3dLSzJhU2k1UGhsYlZKTXZ1Z3ItbUM0ck9KZEk?oc=5",
+    "source": "O Amarense – Jornal",
+    "ts": 1797764760
+   },
+   {
     "title": "Esposende: (vídeo) Queda de árvore atinge carro no parque do Continente - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUUJXQ0ZOV3FEb2ZhcG9Gd2wxM0RkTC1JSk8tMFU2d3NOTXZhTFhWWWdLdWEzbEJxQ2NWRXBnQVBLVXVkWVZvWVdzc1YxQkFhQXZyaFhuRTR2Q3hYUGJZbXJPZXAyaG8?oc=5",
     "source": "e24.pt",
-    "ts": 1797725701
+    "ts": 1797727383
    },
    {
     "title": "Biblioteca de Esposende distingue melhores leitores e alarga horário a partir de janeiro - O Vilaverdense",
@@ -1683,59 +1689,47 @@
    },
    {
     "title": "Jogos em Direto - AD Ninense vs Esposende - Jornal Record - Record",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLWV2cWxtS3NIN3RHNkFVQnk0WGtNODNvV0tXaFAyaDV6N09nRjRyUGxPeE1aYVFyZEJhVUZaMndha2s3X1JrMU1iRVlHaFdmNXl1cjBsZlBIc0dQYXk1Z2hCS0tnNXlHVHhSLVp4TXdPc25BSV9aTGx0VDg2WjMtSldn?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zd2xjOTJuUGdmY2VlNm5nY1gyQjJ5U3FDNnNNY3llVE4xQVhDSDZ2UlpkYnE1YmhfWlJ2dElZOGYyc3BMeXRtdWFnOEFsQkRET1BHaFNPV1JyNGJLcWVQMXc2eE1DWGZsQVpSaEtyVk04M0lGcjVwUVUzbWtSLUE?oc=5",
     "source": "Record",
-    "ts": 1797711210
+    "ts": 1797711896
    },
    {
     "title": "Boletim Unidade Pastoral Esposende Centro - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Oay1Ka3JMdm9rN0NmbTJvTXVKNmtxMEVmcERhdWVSdUs5d1dVZmpCbUpDY01leUlSM29ZN213eW8xLUk3LTRsMy1UZ2t2c19uclRtTzkzRmtfam02NzlXc0R4ZUxKZU5qeTN3aGotZ0kxVTRuUkFDRjBtcjl0VVU?oc=5",
     "source": "TV Esposende",
     "ts": 1797669974
-   },
-   {
-    "title": "Esposende prevê apoios até 45 mil euros por IPSS com novo modelo de financiamento - pressnet.pt",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcXp3SHJyUDZkY3RjVHBPNXNmMURqWkVWQW9fYnUxRm9GYzZDRXFOdWVLS2VnUHNWS29KdFlMTWNGb3VzR3VTTUh4bFVUS1RsYUJ3cFNqTEJBc1Q5WjN6LWZsWVB6Zi13M2NyR1RwYUdERDZoZ0dWQ3c5TlBfSU15LTloTzhINlFPZTZ2YTY0empoYzJiUVlGRkxhdjF4RFVtZVZMQWlZY195OUF2RWRubzdEMA?oc=5",
-    "source": "pressnet.pt",
-    "ts": 1797639925
-   },
-   {
-    "title": "Loja Social de Esposende promove partilha de experiências com Município de Vila Nova de Famalicão - Correio do Minho",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUN5VmdKaHJCbU1ERGRXTGk4LVA1VW5qQ0dRQWRoTmQtNHljVV9XWEpEOEZwNHVXZG50X3ZiTHRnaWwxV243ekM5cTh3UXhnUjVRVVJFR09tcG9HZHNRTEVHYVRQaml1bTJITXlzMldTOXdRY2Y4LXJvN2NRX2haR3dOOF9QTUgwNnJKSE5vVmo4aThaYXExYUlVTHZHaS1SNEZMSmE2S0FKVGhldTJzYWtmMElrT2dfejVybTdoVU1BeHRycmxvTUNoTXdrZWVZWVRja0xn?oc=5",
-    "source": "Correio do Minho",
-    "ts": 1797625392
    }
   ],
   "mundo": [
    {
-    "title": "\"Somos nós que fazemos tudo aquilo que os clientes do hotel não veem\" - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWloX1NHdzNVTHN6dmYxSllDbE5maVVjal9ZNlRZSHJtREQ2RHA1YUpMODVFSTF3b204ZUtoUWJHeGMyR3lMb0paeC1qakZEa25GNWpreXEwbVFoZlRPMTRPTU9PN0JScHNXMThBNWhmQzJLa1JtLWNCYjJyX1g4WVBRVXhMLVNTcWhFQXd3dlhybXVJcHdsNVBzOXVFbmxZODlUUlgxTVpmUQ?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797754740
+    "title": "Mais de 120 migrantes de Myanmar e do Bangladesh encontrados numa ilha desabitada - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVktFWHppOWFnZ0R4MUdYa1BvOGthcThlcGMtTUpNMXlnQzFXUWZ1RGJiT0NvZWNXYU9femhwS1BRVDlGQXJ0R21USURvOG1lRGFQdmlRNG9uUDhQZXE4a09lZV9XR25RQWdkeWNtWDN4RllRcHRXRmh2bmNTd21RUVZqb21WVzFINjBTdE1sU0p3cVIycnhyVjdVYWhoVHpHQndCTDBqMHdJdE1QZ2RWUHJzSGhJeFY1MmpHODJaLWlFWTk3a0hsVF9B?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1797770181
    },
    {
-    "title": "António Guterres deixa a ONU: está o planeta melhor do que há 10 anos? - Euronews.com",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjR1bXRIRGFFcDZDZlBuRkFyUV92d2oyQXdpRFJwTWV0dWhyOG82N0ZTS2JyaFBhQ0Y1VklZR2FRODZfMzl5cElRSnlOUjRkNEZQcHRsaTEtRlp3ZFFlTGdGdjVaRlQ4aUk1SGxqc0hIaS1fX1FBdlBoWElsZ2tMSkcxbkVMSkJHemIzUHp5Y0w5WjRrUkVzUmh3RXFmUkpkUk12ek5tVzBGQQ?oc=5",
-    "source": "Euronews.com",
-    "ts": 1797746547
-   },
-   {
-    "title": "JD Vance interrompido e vaiado por jovens em congresso conservador - Observador",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0pGV2tuMWJSYWJmOFVQZ0lwZUFCQTVyNUVSa25BNE5fcS1EVUdSSGJ2aURiNmZtNEVKbWlwTzZob2ZDMERPZEJtdmFMN01FNmR2TllUcDY0RDl0SGFVZWk5ejQ3S1Z0X29TRDJCMzlLVG95UlNoYllpWnp5ekY3YXdWUGhjclh1d1ctTVplSTNYSkZJZF9NejFBZEJjdERKT2c?oc=5",
+    "title": "ONU. Embaixador dos Estados Unidos dá a entender que Raúl Castro pode vir a ser detido como Nicolás Maduro - Observador",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcHhrWjEwdkUwV3lpNlhjRTF2ZEtzWkFVZTVsaVRYQlo4eW1DVEhWOVBxb2JVZlJNc2poN2NENUhOYk1oV3dhMkE0d3BGa2pRMnlFZmdwZ1dJY0gtbkkzcC1xby1KZmtPSGxzWWtkNlRJTDRnb2FhY0s1Nmt0dkVFc1NFalMwTmtwakhQQnA2TXQ2Z2tFRmVucWpCVFRPM3VUb0hDZ2JyN0VEZjlaVTlSX3RBLXNWXzF6Um03d0M4UTBtT1VrZGYzQjFUc2QydjZnN0E1WUNB?oc=5",
     "source": "Observador",
-    "ts": 1797721500
+    "ts": 1797767220
    },
    {
-    "title": "Díaz-Canel promete “inferno na Terra” a qualquer agressor, depois de Trump prever mudança em Cuba - Público",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZnFBUWtPQmdzeHlCUi1tS2FoUVZfSUdMR0N5aGlOekdWZ3lwdmtPVzEzd1BBTWhwLWpKQXJ0aXRLZHkxeldpdDFtLUhMNkJrOXVNdDZ1d0FTckRDbnp1X2pjZHF6YjRRWjN6VmNoaExSTXFfZDBRcFhMMV9UaGMxMWtpd0lFbkpmZ2w1MFBYaTJvN25HWmN4Z2VDbnRXcDMwaVVkYkRJdkprT1VFdVl0S1NqWGJzVm56WVFXOHM3RkVZX2kyNnd1UnNCWQ?oc=5",
+    "title": "Putin avisa que a Rússia responderá às tentativas estrangeiras de minar a sua soberania - CNN Portugal",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZHFkbnl1N3EyVVRnTi0tbEhZM1dMczloMF9FczZLSEtvZWVYbGs1eEZ3eFAxVVBPbDliRzFjTFhBZTZFaFh0cGpMUWs5TjJOMmRCR3VGdHg4aHZpRXNxMXNIWENiNTJ2Z2xwaVluTlFweEROMUhhYjFZdXRMSmsyVm1ZeV9oMXZRZ1lWSHZ2T2ZnN0g1M1lMVGtwc3lLQ3pFZlZYODA4ZE9oOGdUX25KZ2RBVEtpaFdpYVhXMnFzeVpnQ2pNcmdaMi1yNFQzMlVYUjAybFJHeHRhOTFzT1YtVE5jb0ZBU055MUZ3emVfSFZFOG40QjJSQUFvRGxDZnZtYk5xNU5aSDMtQQ?oc=5",
+    "source": "CNN Portugal",
+    "ts": 1797761798
+   },
+   {
+    "title": "Nove condenados por terrorismo executados este domingo na Jordânia - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeU02S05kc0gtSmxIaFF6a1hPT2wxZFFCbjdnRkQxVHVDYnhmU1pZX2hJbVJxMHNfOWZnTlp3NjhvQnpZeEpaNW54UDVfZEV6WEl4WlFiY0FDdVF5WXVIT1FkU0ZoNG1NWmxDRW1ZaWZ2N2hudXcza3NyUS1IbEYyZHRTWFF0bkhqVTdYS3VfYmNQZ2JqeFVnT0NQc3FHRnBwRXpjcEM5Y9IBogFBVV95cUxQQ2RQNS1ib0NVMUlrQU9ILW0tUnNWc2lCcmpJNF9VSzFMM2k0R2MyeHpTNHRyX1hSNnlBMDdkT1lFNzlvYTZvdlVnbXp2SVRFclcyREpuNzVxX2tERXZLZDA2T0UyQmtnNmZoRXB4UU51QWNGNE1PQ2c0d2R2LWhveHoyVDBLekpIckNDUGJJUzJhT2pLbnRGM0xlQ3dieHRZclE?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1797760800
+   },
+   {
+    "title": "Saakashvili — ascensão e queda do Ulisses da política pós-soviética - Público",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemFzMFh5enYxNk9ITER1cFpvakpLQU1uT3c5VF9RSkttLV92am8zTEpYMjJWckR0RE5QaFRsbTRMV2RuaFl2bUxBSG1fd0hpTUJmMy12Q0ZSc3VabU9qd2phbnpoNWJDamQ3YTZJYXlFRGRoT0JMbnpobktvY2RWY2FIRFRyQlV2VGRKYjl6TTREWDItLVRsVTV5MlVuVGVuUUdZSG9lN3IxcDNpUGd1ekJKVDlEZw?oc=5",
     "source": "Público",
-    "ts": 1797719671
-   },
-   {
-    "title": "Protestos em França com pequenos incidentes e milhares de polícias nas ruas - RTP",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzExbVVyZEZCdGVMUGlZSU1tTFB4RmFtNzY5cmtNazZhYkNmOEt6OVZsRlgxN3ZtOGlmNjFLS3I3NHVyM25sajQ5NU9wdjJhVWFPdGpzMEJqcGw3ZzVYTzBaaUJvQjRZRm54N3RqekJEYXVNTDh5U1pJTkVLZkwya0hqSk5GTmc0Yi10OXZXbWJBZDFEc2kzQzN4NFlOMzRNVzR5MGlHa3VZdTN4TEtnbzd6ODJaX1ZMUEE?oc=5",
-    "source": "RTP",
-    "ts": 1797719283
+    "ts": 1797748200
    }
   ]
  }
