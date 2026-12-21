@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-21T00:00:11Z",
+ "atualizado_em": "2026-12-21T08:05:20Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-21T00:00:12Z",
+  "atualizado_em": "2026-12-21T08:05:20Z",
   "dias": [
    {
     "data": "2026-12-21",
@@ -1471,10 +1471,28 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Nuno Reis reeleito provedor da Misericórdia de Barcelos para terceiro mandato - O Vilaverdense",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0pjeW9yajVNUFZ0TFBvcHR1eElsMVgwd0ZudkJDbnpFbWo4a3BDbS1mNDFWQmE1WGVoUE84eXMxelZhM3JWNnNBSVpMVHZNZWJ3MWQyOTQ1Q2dwNkxmS0ZOT1JyeDlYcUsyX0J3bW1rdGpqTFMwZHgwdHpVTlNUUVhLQVMtdnpRdDRRVVplQzYzWVREcnFDVlhHSFBleXVvOThWNGNR?oc=5",
-    "source": "O Vilaverdense",
-    "ts": 1797802260
+    "title": "Barcelos recebe milhares de visitantes com a iluminação de Natal - Agência de Informação Norte",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWTZfWGlqd1VqTTZFQzlxdFFxV3RKUWZYcWhtX0JPNEdOb0pZd1JrTnVwQzhJQ0dtU2hoVDZIMjNKNnZpR0J4Z19jN3BJTTVrTWFtZko5UzRFS080c2RESzdQMTBxNEI5RHU0OUZRMkNlRU44VnFhNERnZ2ExR2pZNXZKMG9yMmtzTVYyWUo5UDR4d0NtMFRvZjFwX01jOXNObWJzLW01M2E?oc=5",
+    "source": "Agência de Informação Norte",
+    "ts": 1797840104
+   },
+   {
+    "title": "Gil Vicente FC vence Alverca por 1-0 - | Radio Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15THl5VjJHVmNsVUZBX2ZHVGZ6LW02Y3hGbHN4R25fN09taVcya2k0RmFzNU9uN0ZTcE5qeDNpR2xHMkE0azlZV0xPTkpta3Nfcm9mNmpvSGNzZW9jM1FmSXlTYzNrcFlaLUVINTFkTQ?oc=5",
+    "source": "| Radio Barcelos",
+    "ts": 1797839559
+   },
+   {
+    "title": "Nuno Reis reeleito provedor da Santa Casa da Misericórdia de Barcelos para o quadriénio 2027-2030 - | Radio Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMHg1UnZQTzN1ZDZaMTMyOENPaDJrVkZkLWUxQXNTbmxUMlZkTFBLS3pLUjdxUl9LcFhTcVVMa3lvbjR0alNJMHNYZHQ5SUZoTUo3WlJzTkxEa25TMDY0TVd3ZHZVNmFRM0p2U2ZsVDcxZG5Ja1JOUkkyYk5XVWRMTlRnOWJRMWFIdkQyU25EZDh6aGNpcWExbGxhNlBmaVNySjU5cjEya0V3SHZWbTFZVjdsOUotaWlONnFSN3RUcGI?oc=5",
+    "source": "| Radio Barcelos",
+    "ts": 1797838971
+   },
+   {
+    "title": "Vê CDEFF / CUF x BC Barcelos Gil Vicente em Direto Online | DAZN PT - DAZN",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXBNVHZiOUVVdElPNjRHODktVEVCcFFlVmxmNktHYkFtV2wwMzROMHM2UnFnSEZ6UVpLV3d1YVFZeGFTNjRzYnpnTnVwY09ISnJ2eDZDdjFac3Nwc1MxSGd2ekMyV2FyNVNMQ0JSMEVGa0RfdFkxWnhXZVZfRFljb1NGRWtIQUR3bVpoNQ?oc=5",
+    "source": "DAZN",
+    "ts": 1797830969
    },
    {
     "title": "2.ª Corrida e Caminhada pelos Presépios de Creixomil - Agenda Barcelos",
@@ -1487,32 +1505,14 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUgtNGwxanlGcUlYQjMtMlg3SmlkamhWSEV0Z3lXelFlOUZVdTBvY3FLMVN2RjZ2WkpvR2d6OFpXdWdTNGEtX1NXLWk1b2VuNDFLUW5MajN3REtXSU90VUVTX1hxMi1JSThEbEFObUlKNFdjRGJSZ3FnZW5SRHlnM3VKMThJYzNnSUY0NzlOa3liWmg2M2pyQTQ0ckNBYVXSAZQBQVVfeXFMTUxFLWM0alc5Q2hvTUxJRTdjM20tY3lEb2FBS1I4XzJyV0hPSGhSb25Tdy1URWdfWXZ3SEhJSU5EQWJaaXJiY2xTa3RCY1QxU2dtM1F2dVNkZlZjcjBIUVB5YkNUb04wZ2R4YjhFNThnaGQtenJDUGVmdUhkbHA3MGxid081bkdtaVg4Rk5VelNNZE5EaQ?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1797782460
-   },
-   {
-    "title": "Barcelos: 65 mil euros de indemnização para funcionária de IPSS que caiu e ficou ferida em carrinha escolar - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSXR0eXRJN25XdGRrNFRFMzFsa0Z1bG41U3JXczhMdzFtTGdpSDVCOVBFbWdsMmFvYV9pZ3NLOTNlbVZDdmJrYTVyU0VwTDZrcm1BZEhpQS0yNHE1Nk05TE9xTVVxMHg4Y2JDTUs1blgyOHZKRENnMFdyTDBSWWFheFRJbXJtZ3ZvazhETEM4WDcwSVZvNXNDd3lvRmZYLVhQM3pDcmVycXRfTmVnOXZvRjJGWG5NLXUzMkhtTG5YMXA0cU0?oc=5",
-    "source": "O MINHO",
-    "ts": 1797776100
-   },
-   {
-    "title": "Bombeiros de Barcelos resgatam cão que caiu a um poço durante treino de caça - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMHJxdGhieEdDQWctOE1oOWRjdW9yQmlLZnExRHhZN09xcF9IRm9ELThmeGhEemlneUdIbHVyX2RxZ2ZVTG91ejY0dVpvZnlLS1dZWFRLNkhKd0pwemhBVWJxclFFa2pLMGRFT25xYnpvVGhFaVd4RDllMEJwM3FtdVcxTjA3OTFkMHZGS1h0VnpZSC03VUdLckxoSVN0LWpxX1VJOHZVakNmbFkwdjk4MUltV3U0UdIBqwFBVV95cUxQLWpBZlpsQmxGRWVUY0ZhTEluTmVDOWNtZXQyc1ZZLW1mUWdzVXUtb2hBNUZkNHM3VS1CcC16UzNsV2hwdjNrdWRUbjU2NjNRMTdxY2VhOWZsaTBSemprRDE2eU45azQ0YzlFRmFhakVHQ3NTRkJTUHhwVDBXMHhES1pULTgwMFl1UWYyckU5V2JtUjVUcTE5dTcyY25lQldEN1ZnaGNrY2dyYTA?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1797772620
-   },
-   {
-    "title": "Desfile de Pais Natais - Agenda Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91UW5Hd0hXaHhyX2pQeUItRzFxWmhyeW1YT051aXJpemtfWmVtZkI0LVBCLXFYSndXXzdVRnNHMEhkR3dqQ0c2QlJMZnhrMFZGeV9mRUh5NzFmZTJGYUpvem1hNGVZZkZfRmw2S19n?oc=5",
-    "source": "Agenda Barcelos",
-    "ts": 1797764429
    }
   ],
   "esposende": [
    {
-    "title": "Esposende: freguesia de Mar inaugura 71 presépios nas ruas - pressnet.pt",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdF9Fb2JRbWEweWlMVzBTdHBkRzlhd2pYWHdGVDhnZEs4MmJHenVvU3Y5VVhVcjFOM0RvWE5tekFHLXo4YjdnWVRZQ2x6dWVVbGpWYzF5UHJBcXFLZ0xMNlhTcEY2ZlJkUTBLdUtxYXVKemRocU40a0xPU0dTQlJ1WEF4Qlg0bWYtTjljZ0ROTm9ldlU?oc=5",
-    "source": "pressnet.pt",
-    "ts": 1797802200
+    "title": "Mar celebra o Natal com 71 presépios espalhados pela freguesia - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMlJ4azNkT2dLcDNTZDlxd182bHdSM1hjQlBScmxBZDVfSmphNUJjcHlqaDFoLTVYYS1yUDh5MWpqT3F1aWxPRkxRd1lSM2hrVHNLRmw4N0dkUGMyZV96WGpLRnlCUDZBWnFrb0RvZDFtd1ZPazN2T1Rib1htS0NQbDQzMW15TjNwR01oNjJYZlc4MUJMSlE?oc=5",
+    "source": "TV Esposende",
+    "ts": 1797836976
    },
    {
     "title": "Estrelas de Faro, Fão e Vila Chã conquistam vitórias, Marinhas empata e Esposende, Forjães e Antas perdem - TV Esposende",
@@ -1547,28 +1547,28 @@
   ],
   "mundo": [
    {
+    "title": "Noite violenta em Telavive faz dezenas de feridos, incluindo polícias - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ0dGOVplWGR5Y1FDcVYzV2UxbFV3QWMyZUNyOHhHTnpBd1BaUjBkaXYtSWhYb1F0QURuWEM1YWRQNkM2c3MtRWtmb3YtLWYzNVlJVTR6NEltRkpqQ3JrLTZITTlfQ1AyaW1weFU1V0k4dzRDSzdNcWJUd2hqUGtPcXhaYW9TbUpmRFNNWWZVdjZkUzA1NU12bmhOVldJX0x4eFVReEc3d1Nod9IBpAFBVV95cUxPS0ozQjdmLVlyU0RMWUJhNExBbmFfaDNVWERzXzdhWTA3d0ZxQnQ1ejhXeUxZRDFRLXhldXR3NVdFeTZ2NEdURmttYTRmczJCVzhhVUlEOVBhNXFGdWI1TUxUcENoMElJS25GdTVqTnl6clBYenBVMDNLRnkxSTgwWVV6TlhGUGYtV05ZeldFME45NHAyTTg4c01RMHVSSWszQk85RQ?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1797813000
+   },
+   {
+    "title": "Le Pen condenada em definitivo é o cenário mais seguro para Marine - Diário de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXkxak9RVzlOQVlBWUhlOW1qdm9IQ3cxcWx2cE1JVVhxRW1hQXBNdzI3bDl6Q3hvYnJXdTNDZXkwcVU0d1IxTjloT0VGMEZYNTg1Mk5henFlQmV3SUVnaEwxWWdvOEU5bHNLZkNjODRhcUtsN3hQRV9sdzdKQkpnbmFkb2ZQaHVqbXBmdVJ6TUJKLURkS1NrSzQzaw?oc=5",
+    "source": "Diário de Notícias",
+    "ts": 1797808671
+   },
+   {
     "title": "Familiares alemães de Trump foram membros do partido nazi - Jornal de Notícias",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUd2Tnh1SlRRb1NaUVFIdE1JZ1REc2h5Y0ZuTXhEMG9ucUdsajc1YXdRUV9RSk0xZGNjZHk4c20xVVp2cDVRRkJmTUtxRld2UWNIMFNsc2ctb1lBR3pLajRmNWJ6VzNQR2tHbFJDLVgyLXJ3NFp5bXJYQ3FkcDlLN1VoYUxac0s1eFlpcGdJUXJndFFQSFMxWW5xZlFDZ9IBkgFBVV95cUxNcUJNNTNVNUZ5SW5KMFNleV9xWUo0eGtCZTJCYk1tdUs0dndGN19IVUtYMGl1bkJ3aFdvR0YwcWNMZjlxQjdpSEYzYk1tR0doLV96a1h1ZWtYQ2dxQkVyZDFIZl9xMXN6SWY1RldwcFlJYXIzMUxDUUd0NzRQVlpDU29sb2ZsVEllZk1ZbHFaLU1ydw?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1797801000
    },
    {
-    "title": "As previsões assustadoras de Baba Vanga para 2027 - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeU9RZXFiTEI4bk9JdUlEX3ktVG5seEg5OUIyV2o0Wm1kcFB2YlhMS3ByanBldm55ekNmTWlKNGo1RzMyNEl6WWhtSTNrUzJhd0dESmFrYnk2RC1WbWVISTZuOGJtYTJLRXFmZDVBNW9pcW9QSktIMXlVN0NVazlJYXdWRk42OHJfZ1JZYzV5VkTSAYsBQVVfeXFMTzBHM04td2wtQTVMMU1RWVUyaWNsOG0xdUdaSlBNbUhhMzE4VU96QVFSN2huUUE4MzFrVDlWTHZuVk5IQUYtTmszR0QwOTBjekJtYWZtOXB5Z1loZ21xOXNCbVVWRWRScGs3TExRbnU1TXozckhUYkpyREhHaVdfTVNQUFhKYUFsYmFpaw?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1797799380
-   },
-   {
-    "title": "Tailândia encontra mais de 120 migrantes em ilha e alarga investigação a tráfico humano - Euronews",
+    "title": "Tailândia encontra mais de 120 migrantes em ilha e alarga investigação a tráfico humano - Euronews.com",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGIxY1Z6Q2hOSHdFYWlZaWlwZHRONFFlWU96VUhRU2hJbGNHdnhvczNMWXlNS0JtclhXcUEyTlYxc1R2eHhTRUI1Mm9FQU1NNjhrVTY4MFRWdjJ6ZndUS0Z6VnBpQUpORmkxRzB2QUtmbDlBMXJuM1ZQaFhOOXVHM09zYjNTTzVpZGRwU0dUaHUwSmJyb0tzd3gzbkNMckozVVNDeFJHUS14N2F2aVViWU9UUkFDWDY3VWdpN1ljRQ?oc=5",
-    "source": "Euronews",
+    "source": "Euronews.com",
     "ts": 1797794925
-   },
-   {
-    "title": "Mulher desaparecida há 20 anos é encontrada graças a sonho de pastor - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGJYeVQyRUd1THRCM3JzazlzQWJYTmtRNDRteWo3cWxycDczcDgtQXo5NENUQ3lnd1VBcGRPUjhHUFltZkZpSUxKSEJWWm1NNHNNbVNLRHQtM3FEeEV6SzhSUC1rYjdaU1JMVFlBQmlOR2FkcThpN1BWY2dTZC1CWFo0cGlabDlmUFYtYVZZZGpWTmZFdVM2elNFLUJ0a295bmZPc0t0ZzQ4STdZbW1QdmZSR1JOdw?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1797787080
    },
    {
     "title": "\"Deixou que nos violassem\". Irmãs denunciam maus-tratos de anos da mãe - Notícias ao Minuto",
