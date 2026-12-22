@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-22T00:00:11Z",
+ "atualizado_em": "2026-12-22T08:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-22T00:00:12Z",
+  "atualizado_em": "2026-12-22T08:00:12Z",
   "dias": [
    {
     "data": "2026-12-22",
@@ -1471,6 +1471,18 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Nova Creche Vale dos Sonhos reforça rede de infância em Barcelos com 46 vagas - | Radio Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHdEdER0N2IwLXlMRWFvbTltQjBZUVdHWVd6Rkw5aEFpUll5b1hENjVNSnRFQVdGSUJXY1Jlbjl6bzJ3SmRZTW84RkswSmdCcGhwNEdLTjVfZlZZdVMxNzBfT3dXZHcxVEtiSjJaa1JhMUE3Y2JOazlXNGZtYmNzbWE1aHgzUkxZV2ZRc1NRVUx0Q3lJeWEzN0FPb19HNVNsUURXZFpR?oc=5",
+    "source": "| Radio Barcelos",
+    "ts": 1797925343
+   },
+   {
+    "title": "Barcelos: Mais de 100 famílias vão receber casas com rendas apoiadas no próximo ano - Correio do Minho",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNnpSaGFLVW1nSzFEU0haVzJzS1UwSkl0QXFrdjdlNjRVRTF5blpEMkhHZnMwS3pYQnhzdTNkR01OWllvdHhfUGJVOTBZX3RsZGtnMXdDQ3dKZVBReVBoOHpzS2w5RGRiQUNtV0RhU1lqS2ppc2RUUFdKR05HWDVnRWxEckQwUHkyZnc1bU96c1ZuLWo0SVlHN1dHSUVLNjV1MEhkaHh3dVJzZFhBdG9pTk5LTmcxQTNGSy1zVGhDWGppUQ?oc=5",
+    "source": "Correio do Minho",
+    "ts": 1797919426
+   },
+   {
     "title": "Nova creche em Barcelos vai acolher 46 crianças e criar 12 empregos - Braga TV",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlI5aHA4ZGt1SUtPVUNMcU9Za21WX2Uzclhwckhoc19JVkwyMlQ4XzFXb1lNRkVXUHpJWlpmMXlSOVVmT2hKYkhpN2pndnZzNW9UNWtyMUlVTEtEYnFZdFZoV1J6MzlrSjVxQ0FfR0JaNVBVcW1faXNDVzQ2QnJGQjB0b2wyWk43QWQ1aGF5dUk?oc=5",
     "source": "Braga TV",
@@ -1483,12 +1495,6 @@
     "ts": 1797879159
    },
    {
-    "title": "Barcelos entrega primeiras 12 habitações de arrendamento acessível - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNFl5YkFLa3FFTzhLTXdZRGdWQ0ZucXVhdHpNR05HRDZEaFlLbHR0RzBOU3hUVzVLdTk2RGNvUnZvdHZvRTZveGQwWVdUV05aNVhsMDNMZ2hlWEY0VGVvRlMtbDF6R3pwSjVhTVFWOGJMVUdzVVpZd0Zlc0t6cHhBQ1NuWC1YYUhtTmp2RVc1Y1pmdw?oc=5",
-    "source": "SAPO",
-    "ts": 1797876154
-   },
-   {
     "title": "Barcelos: Amigos da Montanha reúnem 200 pessoas numa ceia de Natal",
     "link": "https://e24.pt/barcelos-amigos-da-montanha-reunem-200-pessoas-numa-ceia-de-natal/",
     "source": "E24",
@@ -1499,26 +1505,20 @@
     "link": "https://e24.pt/enatal-video-barcelos-destaca-iluminacao-festiva-e-efeito-no-comercio-local/",
     "source": "E24",
     "ts": 1797874475
-   },
-   {
-    "title": "Rua da Paz inaugurada na freguesia da Silva - | Radio Barcelos",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KaGRyVDFrZHVUcDNGR0Q0RE14V29KeWx1MUtiNmNVd1ZteUtrNndMSFlXSkNndlN4dXlEU2kzeURKbUttWHhMdjBrNVpiNlR2bUM2S1Fnbzh6dGpkcUp5ZkhoRExDZ1dBS1RHLWlPbGFJTU9oSjRQMg?oc=5",
-    "source": "| Radio Barcelos",
-    "ts": 1797873233
    }
   ],
   "esposende": [
    {
-    "title": "Esposende aprova orçamento de 63 milhões de euros para 2027 - O Amarense – Jornal",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS2pNRE8zNlVDTlJSTDd0MkxPWmlONDkwYUlFMkpUMTJKVUlZcDhqbzBROWUzMW1jcld3VXdCR0NIUzlFT1N5V0QzX1JtZDlYZjV6TVZwdVRtWFlWUS0zMzhYckZ1NVJUTG9CeUoyV2h4dFFfQkkwNGJWTHBsMWNoaW1OTENTdmpZ?oc=5",
-    "source": "O Amarense – Jornal",
-    "ts": 1797874500
+    "title": "Esposende: Falhas de eletricidade deixam às escuras várias localidades. Iluminação de Natal também afetada",
+    "link": "https://e24.pt/falhas-eletricidade-esposende-iluminacao-natal/",
+    "source": "E24",
+    "ts": 1797897761
    },
    {
-    "title": "Exposição na Universidade do Porto celebra treze edições dos Prémios Viana de Lima, de Esposende - pressnet.pt",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdVg2YU5ZcElxTTEwdFMyOVVsYVpFcUktSmtDZlJLNFBEZ21NQ0N0T0hBN1p0cFlRRUlGWUUzMFRrbzRBWkFXR3V3dy1vZHJOZl84Zmc0a01pT2VGZmh2dkpHZ3NQMFllN09vaU41dnZOeFJsbUxGNjN4cnFkY01IcGI4ZXdNQ1U0cTFvUDRLTG4zZUlKejQ5ajBXRG9rU0R4UmpCb0pVOGRXMTZ5VXRKS3kwZGNldjJSeWFZUmZ4YWN3Zlg5ZXc?oc=5",
-    "source": "pressnet.pt",
-    "ts": 1797859860
+    "title": "Orçamento de 2027 aprovado: Esposende vai investir, proteger as famílias e recuperar o equilíbrio financeiro - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOW51TF9yc3lLc0IyVngza2ZHYmZSaE02Zmc1ZVFYWTgyZ25UUlJ2TUlEMTh5ZU5sTldacVRyaFFWd25zVWFCT0pqYXVGaVY0LTJIeFJPdTl5SzU4SC1vU2o2VVdiT2NsR1hxZkNCQWd1bnZWTU04bVJDQ3ZMNlVlcVhmS2RrQkU4NnB2aFVWc3FUSy1jZFZ6MnN5WDBHYWJMZ0VmdUdmSWpOY1J0bG5uYWVXRklyblNyNll3N1BGaUdnaDNNZGt5dXMwTHNxb0VY?oc=5",
+    "source": "TV Esposende",
+    "ts": 1797877811
    },
    {
     "title": "Esposende: Ruas de Mar ganham vida com 71 presépios - Correio do Minho",
@@ -1533,19 +1533,25 @@
     "ts": 1797847167
    },
    {
-    "title": "Mar celebra o Natal com 71 presépios espalhados pela freguesia - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMlJ4azNkT2dLcDNTZDlxd182bHdSM1hjQlBScmxBZDVfSmphNUJjcHlqaDFoLTVYYS1yUDh5MWpqT3F1aWxPRkxRd1lSM2hrVHNLRmw4N0dkUGMyZV96WGpLRnlCUDZBWnFrb0RvZDFtd1ZPazN2T1Rib1htS0NQbDQzMW15TjNwR01oNjJYZlc4MUJMSlE?oc=5",
-    "source": "TV Esposende",
-    "ts": 1797837031
-   },
-   {
     "title": "Esposende adjudicou obras de saneamento nas Marinhas - RTP",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzJSVGkyWXp2enBLNmN1YUVBRVAwQVFyWWRfeFF2MDFFcjBHek5ucFczM0ZuR3RjdkttSEhYQWxjRk44U3VuV3JfOWR2MmkzdThEVWl2OGNCWHZEWjJTLXZ4NU1BVkdnVmtrX1RsZVZxdXkxX3JpbXhWUlpCY0VyOUVOZ01Pc1JWRXoyQVBlU0pzcDdJd0ZKY292NUx2Q3YydG5ZVk1fYm5VTVJJN2h6VmFR?oc=5",
     "source": "RTP",
     "ts": 1797802752
+   },
+   {
+    "title": "Esposende e Famalicão trocam experiências sobre trabalho das Lojas Sociais - O Amarense – Jornal",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0xyTnNraVZlV25VZlZfYUJycDk3NHJ0bFpGaGtPMkwyNnZvb0VEUUdjRzhnVzJhNWtHTU02dGxndTdaaW02MjNxeWZnakdQUFJGX0x5Z3dvZUE1NEpUWTMyWnc1b2JYR2NvREN2NmhnNC03X2hzc25XZDNjSGtKX3dLSzJhU2k1UGhsYlZKTXZ1Z3ItbUM0ck9KZEk?oc=5",
+    "source": "O Amarense – Jornal",
+    "ts": 1797764760
    }
   ],
   "mundo": [
+   {
+    "title": "Catherine Pollard indicada para secretária-geral interina da ONU - Público",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWQ4aFhDdkphaEZQRDhXZlVZdjdqMGgzNS13YWt1YTNydzVVc3N5enI2Nmlzdi05VHFYclljZmpDOWRzR202YkhqbjNjVmRUbnNjcEpBU29pYm02UkRQQS1ubGdOM3FXdEhBdjNRZ1JZbm5tNDJDcG9hcVlFM004SjNUTVkwNFo2NEk2amRxbXkyQU5nQlNVbG1Gc2RLQ3AxUkRPejBILUp4SHZMQ19fVw?oc=5",
+    "source": "Público",
+    "ts": 1797890933
+   },
    {
     "title": "Caso Joanne Young: ex-marido condenado a prisão perpétua - Expresso",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV25nbkgyOXdnRUJKSTRaQW9xNEJWaE1zSkFVMGc5WkV4d2s5VmVLWFQ1LUl1VGhCSmpHTFZQX2RXczMxQW1WSEROMm9aQ0FGSU1pRkJHVmFpeUZNUTZHbUJfc0JXUHZ3dEwyZzVqLVpRRFpDZFhMZW1vRjNpcjV3MjhsNHFJQlptZ0p5emF6SkZDbldMQ1YwME1hWXllV3RLZGp5QVg3cURTMUk?oc=5",
@@ -1553,28 +1559,22 @@
     "ts": 1797884594
    },
    {
+    "title": "Polónia acusa Biden de ter impedido contraofensiva ucraniana - Observador",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDJNSWExYmR5d1d4YXRXRS04WmVqd3RiZHMtMnltZ1IyaGhTWFJuS1IxN2RHQVFIajF6eE1iS216eWpSTTZyRVBhbEViWV9uREpmZU9HUE0tRzZYankydTBCMl93YmZreUdXODJBU19XbU5HemVKRHVFMDBVN3Y0aUJCYTB3X2hyY09uVnJVVkU0ZE5qT3E0MzlfeEp4Mmk5ajNzU1dBcml6T2lPY3FMWWdVZE85bF9pRmw2ZHRfQ2E4MWZVSDBMTXozZTdKaURGYm02aE5YaV9sSGNfeS01QWpwVmpMUFk?oc=5",
+    "source": "Observador",
+    "ts": 1797878640
+   },
+   {
+    "title": "Trump enviou questionário a Bruxelas para saber o que é que está a impedir os Estados-membros de controlar a imigração - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT3pDdTEwSzFHS1h5OEF0dVlxUy1EbFJuR3QtNXhWQVRiN0J1ZEpaYllEZnZWRmZvR3pNYkZYN1Y4eERtQjhKV1c4MU1nRmJfRHBPdzRxa2Vtd1dKVEhYVnctSDVTcGpEZ08tTmVjLVFQUUI1czItNEdtRU9CN2c5OFRrS0RrMGF0QXozbFN2aW9fbVBWUDljbzE1bkhxdlJKcGcwNDB6S01JMDRPUFROUjVQMTVuTW9fSFJ2RFhkdUU5MTZELUJyT3N5Mzd4ejhUYkVMOXBkQ0tLOTRUZGxjUW5qU2FGU0JybDNLT2IzRGtFd0xkbjRGZ0RJbnZ1d09PY3J3?oc=5",
+    "source": "Expresso",
+    "ts": 1797875080
+   },
+   {
     "title": "Para condenar Mondlane nem eram preciso provas, diz Ministério Público moçambicano no tribunal - Público",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcklPa0dxOF9PejkybWdaQ2VMcnVMY1lOYVk0RHpMaS1IOGpVOTlhVjNyRVY5UmhFM3RqRE9ndzNCYzU1NXdsNm1JRzVzNEhqSUlfT3RMU0NfRkxibDB5eEV6WlFkRGhhUzBRRi05RExjRm9sZ0pRWDhlNWw3elY5YjVseTNHeVJQUlBqaW5sSXBkNVFtUFhOaFlpTHAtaEJ0X2lTM0FSUWlsbVBCRjU5dlF2OW90N0Qxd2w5SzFFMkdwWV8xdEtz?oc=5",
     "source": "Público",
     "ts": 1797874003
-   },
-   {
-    "title": "Passageiro recusa ativar o \"modo de voo\" e atrasa viagem em cerca de 21h - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNjdZRUVSQmRCVWt1dTRHNXk3SmkxMldMUGItY3M3dDBmNFVJNHgwbTJDNUV5THlkcUhLb2ZRV3lITmpZUDV6OHkzSVNTWExnUmItc29YYWhLYnlLNUl5dkhOaGluZ0ZIRl9FT3ZReWRqVUt6T1pIVUt1T3BMVTh2emtWaDBuLXQxOUxQYnVUTE1XdVB2ODhDYWZzMHdab1VwY1haeEFBdjJFTFpycm9uYW1jR2pGaWZ1?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1797867900
-   },
-   {
-    "title": "\"Façam as malas\". Famílias ucranianas na linha da frente instadas a fugir durante trégua de Natal - RTP",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSVY2Ul9PdFZBOVl0YTNXbm5OREcxR1FrNlpCWlF5M2VFR3NwU0hxVWxOaTY3Z0Yzc0txN0hqUWZVdHJJLWZXQWN1OVZPQjZsZVhrQS10SDN6TF9DWkVPMDhrczBrTXNFQVZZdlJrN1RURklwMlpUYnRlZ1RZeTNaUEJPSXo0NVZjUWUzNVN0MUhsRURLUVBoVXpYRXpMWkNzYmc2V0ZxbXJ6YVVLZlFzaTFPSm5rSzVKc1RLcWhVS296OTFpcTA4MjdLQjJlZlBJY25V?oc=5",
-    "source": "RTP",
-    "ts": 1797861285
-   },
-   {
-    "title": "Estar numa relação só aumenta a satisfação com a vida se a relação for muito boa, revela investigação - Público",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdHhYbGg4Q0VBVHFfNWxPMWRLSVh1VlVVLW9udmFkb2ItTGJORGktcUR5VkpoMThSLXNCdWhnRzRnREozV25KZWhXcnlOZ3R0LWRUQVp5RlhhbThSNHV5V3pLOWRDLV9wRWVscGVGRGVrYWF5SllBVl96SmJFdDZ0ZS15NEFjQ0lSRmJHeGdYWnNLanA4S2s3TF9Cd2Jta05rTGtKdnZObkRjU0U3UkdMVUh0RlZoRlhCUEQwSGw3bjFRNkRUQjMw?oc=5",
-    "source": "Público",
-    "ts": 1797859251
    }
   ]
  }
