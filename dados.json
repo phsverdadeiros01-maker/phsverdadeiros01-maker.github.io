@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-23T00:00:11Z",
+ "atualizado_em": "2026-12-23T08:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-23T00:00:11Z",
+  "atualizado_em": "2026-12-23T08:00:11Z",
   "dias": [
    {
     "data": "2026-12-23",
@@ -1471,16 +1471,16 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "OC Barcelos confirma regresso de Pol Manrubia - Record",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmJKcWRrMVljanQ2aEh0LTFwVzd3aGp5OVZvTVFuY2Jpdl9zcjlzNjdjNWUtRzQyQXVVNTEwRTZqdEQ3TVNINkx2cnY1ZU9CT1VlcWgxcW45dHVGU20ySmlVX3otVHQ0bHJ2ZDBZaFJyNWM0WlpoNXAxcFlWOXRZTXB5VVNhUFpfc0tHNldQTlRmRlp3VEJqOVlfMWlYM0RtYTlaeER0Z9IBogFBVV95cUxNbHdHQlFpZkw2Vm8zcWN0Tmpjdjkyb21JLUFjMVJJSzUyX0VtQ1dGODlPY01uLW1ENU53WXRGNXVPTS1FRjhKWHM4eENCakFfQlByZWstejVxSndrM3B4SGJlTThDMlNkZHp3dks1N1BaM0NiS3N6SGRldFBMR3pweFZIRTlyYmlZR085bkgwUmdZTi1za21YVXh0WG5RTjZ6dnc?oc=5",
-    "source": "Record",
-    "ts": 1797966328
-   },
-   {
     "title": "Barcelos: Automóvel faz rotunda do Galo em contramão - O MINHO",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vWjVUYWRtQjVDWTg5dkhCQldvZlZKUVNnOS10VUc0U3RTQkpnTlJ3RDRxWUswUGpsS3c4Q0d0QlJISEhFYy16TDk5SjdHcV9xTnc2UDFJQjcwdFBfZ29OS0pjYjJYQ2ZqZVJBUGVod3B4Tk40aWVJd2hn?oc=5",
     "source": "O MINHO",
     "ts": 1797964924
+   },
+   {
+    "title": "\"A prenda perfeita\": Pol Manrubia em Barcelos após deixar o FC Porto - O Jogo",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR184VDljY3NlZzBBcktSUy1hVnpoRE5lUnFReTFySHhTdmp0N2FIWkp5UHI1RXZqTnlnZmNLWXNkRWdwQVh6dFVobml1Y2ZNZVBuaWw2SVFhd200MGJpejlNVVJoSl9RWWRSTGxfQVo1UHkySnY5NWZqVE5XR1RPb3ZXMUVORXhnYlA4RUR6NEoyXzVLZ25oa1JWelNGb1dXTzcwMTZQRWQxMXEyTGVGUVJhQ0U?oc=5",
+    "source": "O Jogo",
+    "ts": 1797963900
    },
    {
     "title": "Barcelos: Câmara entrega primeiras 12 habitações de arrendamento acessível",
@@ -1509,9 +1509,9 @@
   ],
   "esposende": [
    {
-    "title": "Esposende: Município ajusta recolha de resíduos no Natal e Ano Novo",
-    "link": "https://e24.pt/esposende-municipio-ajusta-recolha-de-residuos-no-natal-e-ano-novo/",
-    "source": "E24",
+    "title": "Esposende: Município ajusta recolha de resíduos no Natal e Ano Novo - e24.pt",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ1pVS0ZuLVYxcW50bkpycGJ6SU5yV2FLUXM5aXFyeVF2TWpCOU5Ndno4cXNZSUF5NjVVcHZIWUdNUzBZSDktSWdhb2tQSEN5Q0xXdmVfUWtEUVZkU0NDV3ZXanhOcU5SRUFic3RsdEZRS3ZXRE0wbVNKemRiMkNYdmpjcUVDWU9RaUE?oc=5",
+    "source": "e24.pt",
     "ts": 1797951155
    },
    {
@@ -1527,6 +1527,12 @@
     "ts": 1797897761
    },
    {
+    "title": "Exposição na Universidade do Porto assinala treze edições dos Prémios Viana de Lima - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ1Q4dWdZM1VJU0loS3l4S1FNRlJsclBVelhyODRoS3dwRFJjeEZzMG05N0ZXdzM1TFVIMGlabWlvUnZjX0ZGRzgxVDl3ZHpPTDc0ZUZJeWRZZGkwMnJhUWNkNVpkb0dXaS0zYWR1U3EtNU85YnYyN3hiV2JHOFV5MklhLWhtZnYxMjBqRDlLakkwblV2NUlfWWZkWFQ0a1h5VEN2S0tzdmkyb2VQcHM5MW1lQzZuWFExRktTZW5YcU0yTW1hMHlxN3lQSQ?oc=5",
+    "source": "SAPO",
+    "ts": 1797851040
+   },
+   {
     "title": "Esposende reforça cooperação com as IPSS e prepara novo modelo de apoio - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3N4WFNzTzNIdll4RUp5bDVwdHRzSzRuRlU3V1VuMkdYYWZlZElycUtxdEFfNmlnMVJOQ2ZkWlBZTzlpOWpVbmNXbHpMT3duTl8yb1d1TTV2SVNxN1VZd2d3MXp4WjlEcXBHcGphWGI3Z01vWkMwTlB0TnhRTHpSTG5WXzQ1ZkZscy1ibk5rYW0?oc=5",
     "source": "e24.pt",
@@ -1537,26 +1543,26 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzJSVGkyWXp2enBLNmN1YUVBRVAwQVFyWWRfeFF2MDFFcjBHek5ucFczM0ZuR3RjdkttSEhYQWxjRk44U3VuV3JfOWR2MmkzdThEVWl2OGNCWHZEWjJTLXZ4NU1BVkdnVmtrX1RsZVZxdXkxX3JpbXhWUlpCY0VyOUVOZ01Pc1JWRXoyQVBlU0pzcDdJd0ZKY292NUx2Q3YydG5ZVk1fYm5VTVJJN2h6VmFR?oc=5",
     "source": "RTP",
     "ts": 1797802752
-   },
-   {
-    "title": "Esposende: 71 presépios nas ruas de Mar - Correio do Minho",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdHNWc2F4N1E5YkxyUVIzV3BiWG4xZEFIMlRSWkh1NnUzUENqTkRWSmpZRXB1LXlmUTdXcFF1eDlrU19TT0gwOXlyU3AySWlQSnBvVlMzX3ZaMXRoSWVHWlBMcXhoOXJxUnUxMWJqTElmdWhaN1BpNXlwZEJkdGdsWkJqZ0s4WGc?oc=5",
-    "source": "Correio do Minho",
-    "ts": 1797801751
    }
   ],
   "mundo": [
+   {
+    "title": "Ao lado de Eisenkot, Trump recusa ataque imediato ao Irão e acusa Netanyahu de sabotagem - Público",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjVaZkxWeDZtVkRyeEhKR3Q2cEhNTDRvR0VRVmVxZS1rUHJwamNoSzRhczJtVUNBSkM1NVV2RHZDM09VRm53V0cwN0ZnZ2lFSHVzdjRYN3E5MGNkQU5XZGVLZGdFUWNBdmxvS1NETlRNRzVFT1VRUklheDlWZTM1eDItQnRPMWZacHlibXAydlJXUjhZLTJ2cGdTUTdpNFZkWmRySlA3QUlqVjhUZzVNd2RvY3ZSLUJqeHlv?oc=5",
+    "source": "Público",
+    "ts": 1797996161
+   },
+   {
+    "title": "Drones lançados sob ordens de Moscovo apontados como causa das explosões na Sérvia - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFBJWEVXZk84eDVkeFhiRHdZaE5tMDlRMTJPRl8wNjNaekVaWDdCMmRFQ01TRHB2ZHhZR1dic05tQmRWV00tQ1JtUUVyczZmU1JPcWE1NWhXeldMcFVyS2xFWXBXeXpkYW1rcWVoRDEzWFh2TEVtZF8zem11dnVMcHdYVDJqQnNDX1daWGhPUWlMMjhXY2I0SVo3S0wzenFEVS1WUDdGV0FaMlFLTkpGdGVFcGNKYUs4Z2VINUVaNNIBswFBVV95cUxPZU9qcVJkU3VlTWFYU3BMQllwT3pKajVYQmxfV3QteTJwSi1xZ1RPT0R2aVdfRUFQTE14bWhTeUp4bjM3UENmZnV2Z3NJNWEwYUpJaHlvTDdTVkpoOTlWdTdubG9laFM0SWcxQmZxTEs1RGxKR2o1RnAyWU1rZGUxbzB2YVRybXdUVEk1M0dBWU9VcmlQc3EzTHRnSGNMTnBkcG44aVFoRjd4bGFkQ1pxRVdKcw?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1797981420
+   },
    {
     "title": "Uma descoberta “absolutamente extraordinária”: o túmulo do príncipe Khaemwaset | Arqueologia - Público",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQemdtTmRkT0ZURHJ3dEZlMDdmaFJOWm1WdzdoajBER0V0d005d3ZyNWxmSGxIQjNjZ2gtZm5fNXF0RE4tQ2p4NHBpbDRQdlc1YXhLclg0Qk5vTUwxZnVRUmZqblVsckZfcU5IT3JSaGhtRV9OQXh1Y083ZGhKakFDUVFfa25uS2p2MU9LeU5aZzU3eTZtOG5SYzhiOVpoNTZTWTNVS1ZuTlRxQko4M1dpNXE0YlpVYzd1RWhRaFVQRnhJTG9XZHlOU0xHdmZNd2o4LXpVenNTUjRVZnUwZzBmeGlyRQ?oc=5",
     "source": "Público",
     "ts": 1797967392
-   },
-   {
-    "title": "\"Ainda precisam dele para falar com Putin\". Roman Abramovich terá ajudado a montar a rede que permite à Rússia contornar as sanções - CNN Portugal",
-    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNeEp3VVpoTnFvcFRTc0xRRmJnM0lPZ2s3N2l6XzA1NUYzQUlPU1A1anh4UjBySkFfVUFNTk5fMTY5LUtoVno4Zk9kbG4wNWRUNk1jZ1o2bWJKZHJHY2NwaFNMYW1uVFJVRDdPWUdhLUhiZDVqN3hOX3p1NmRrWDcyOHdGd0FfTTFhaUhNQ3NWYS1lUERlMDRfWk1kOFVWZmp5dFV6NXo2anFZZTRGQmZyRklVTVFzRnJBckFCYXVrU1k4VUZvQ2hIMlkwVWwwSEFzV25VbnNHY0hpcTBSZjVmWUdlX0tfRkIwdXVzYWRrWkdVWWlSWTE2Z0J2TGhXMk1QV196R3FDTU9XN2tjR2FOVEFqOFIwZGdDMEYwcmdWQ1VhTC1zSW02RkVqSWxRb0FpTFpRSmIwWFM4b1pN?oc=5",
-    "source": "CNN Portugal",
-    "ts": 1797964649
    },
    {
     "title": "Kiev usa com sucesso míssil FP-7 e recebe garantia dos EUA de ter em breve mais defesas aéreas - Diário de Notícias",
@@ -1565,16 +1571,10 @@
     "ts": 1797964636
    },
    {
-    "title": "Ataque com drones no Iraque mata pelo menos quatro pessoas. Irão ataca base no Kuwait - Euronews",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkpQR2Z3N0Fqa3dqLXF0bmZTdy1Ndk41M01NQU5lcnBrY3EzQjRudUR4QllfOVdKNDhNbnpOY3lSNExoY05oRXBmNnVTY0hTVHhVTExoZUpDQTNnMF90VjZhZFBfSnhLNXpka2JzMVlMSTQ2bnJZb1FnOUJ6a01DWFBBdWZmYXNpUl9yWjQtQ2QwR2RnRHdkeldEV0FUQTNlQW1lQjl2U2tVSFpsaDF6LVNvdUNON1hQcGdF?oc=5",
-    "source": "Euronews",
-    "ts": 1797956263
-   },
-   {
-    "title": "Flávio Bolsonaro visado em operação da Polícia Federal com ligações a Portugal - Jornal de Negócios",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUJkWW9WN1B0ME1wMW5pRENrdW00NEFRS3I1UHhlUkhkRzVyY1QzMVJxeXZ6Ti1BcVZQQl9KQlVEVGZBY1FUOXlVLUNfb0M3dmxnckJZME9HSU9BYmoxRExjYzRsWk1FbU1qZTNRTjVGelpEZGFRQ3hSbFNPUnRIQ3QzUnppT3dYQ0pYRDkwWm1LQU5ldUFlYmtzbkVuTFZKdWVDMXdPZVZmSFlTR09ob2RXbVZwcjhTT1pObnJFMzVTTzdTMngxNGx3SjhWaDZW0gHLAUFVX3lxTFBLVUZOMmlRbVpCS3dPbDkxd29pYWpSOU1xQk1qY0hYSzBoTGxVdWtURzU2MnpNbnJndEM0NV9FVXFUWVZySVVFT0VtNTh4YUp3ZXBBckZfV1hZYUtZUG8wSTUzQlVrZUd3MjY2cW1WdWNQRHVVU2hjenVuZ3NqaEFLMXJHaW5jOUhuOGVzZUp0XzVpOTFBX19BUUgyak8taG0xQ2hUeWlCdlBFVXRLSmc0cHA5VUdxdmw0Q1M2VTg1VTNBY2llc0pOWjVn?oc=5",
-    "source": "Jornal de Negócios",
-    "ts": 1797952390
+    "title": "Abramovich e o rabino que o ajudou a ser português ligados a rede russa de fuga às sanções - Público",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmJUYXhGc0JZMnF6S1I4cktwd3lZNGR0S1VMa0dLWWwtdTlUOE5QUW5uZ0J5UWZTbWd4dlpRVWhsNnhmaExrZWhlbWNNbVNfNmJIMXdidDg5eXdVUVFUcnJ0eDJDTWFUQlJOYnNmaTFHWEtUUWlOTk1UVjg1MGxQanBEWTJLQTEtMUVOdmJUS25hY0RXakY2Vl9fSTRmaHhESXJsdFNpTU8zN3F3VXIwWnJ5Y05NU2E2a2pta2hvRVlWU0Qx?oc=5",
+    "source": "Público",
+    "ts": 1797964425
    }
   ]
  }
