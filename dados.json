@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-23T12:00:11Z",
+ "atualizado_em": "2026-12-23T18:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-23T12:00:11Z",
+  "atualizado_em": "2026-12-23T18:00:12Z",
   "dias": [
    {
     "data": "2026-12-23",
@@ -1632,10 +1632,16 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Música e fogo de artifício na passagem de ano em Barcelos",
-    "link": "https://ominho.pt/musica-e-fogo-de-artificio-na-passagem-de-ano-em-barcelos/",
-    "source": "O MINHO",
-    "ts": 1798026349
+    "title": "Barcelos: TUBA altera horários e para no dia de Natal e no Ano Novo",
+    "link": "https://e24.pt/barcelos-tuba-horarios-natal-ano-novo/",
+    "source": "E24",
+    "ts": 1798042877
+   },
+   {
+    "title": "Barcelos despede-se de 2026 com música e fogo de artifício na Avenida da Liberdade - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2sxTDdOMHE4c1lLTDlzYi1IRFExOGpGWmtkTl9MUmdhNTdtZ2dpVmJRLVBVRmNSV1oycWQzTVBoWTVPOUJzanZXdTRLQUFDOEFnRjBhS2k2dDRmOXlGTDcxQ2xJSkZCajlHem1vY2NTMDRPeGVTekh2VGJMQUtSSW1WWlZXbS1aN0lZNXQ0eGRITDBpMmwwVG9pWUdIWjhSMFRETg?oc=5",
+    "source": "Braga TV",
+    "ts": 1798023298
    },
    {
     "title": "Barcelos: Automóvel faz rotunda do Galo em contramão - O MINHO",
@@ -1660,53 +1666,53 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLU1WX2x4MXVvem5WVlBTQzVEMDRFV0VzdWREVV9XMXREZ1VpcnU2TnI2R2kwQkxJOTJzVmJaSEJFSDVuZlNHME1DTEN2SVVRc0hIQzAwWjNWN051a2s1RUZjYy0wdWhNT2dvWVlWT0FfNGwxMHNETUtzX0tGNEVONHFoU0Zvam11S2x1a1Zfaw?oc=5",
     "source": "O MINHO",
     "ts": 1797931560
-   },
-   {
-    "title": "Centenas voltam a juntar-se em Barcelos para beber um Porto antes da consoada - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQmJYVVRwTmhZMTVmMFlidHNCeDB4YlU2d1h0OVZqbHp0N3ltREg5RjBoOUpmUTRvZlQ2VXlwVkZDcVQ3blNJUzBrb2EwZGdTVS1FOS16Tk9JVXNSNDRRYkl3VzlRdTRuSjM5bWtNcFRiSk94NkFzbkJtdEhHT0NBRmNGOEFoVDR2Ry04V2gxYXhQbDN5SWtKY256N2c?oc=5",
-    "source": "O MINHO",
-    "ts": 1797927780
    }
   ],
   "esposende": [
    {
-    "title": "Mais de mil alunos de Esposende envolvidos em projeto para combater o insucesso escolar",
-    "link": "https://ominho.pt/mais-de-mil-alunos-de-esposende-envolvidos-em-projeto-para-combater-o-insucesso-escolar/",
+    "title": "Colisão provoca um ferido em Esposende",
+    "link": "https://ominho.pt/colisao-provoca-um-ferido-em-esposende/",
     "source": "O MINHO",
-    "ts": 1798025203
+    "ts": 1798047022
    },
    {
-    "title": "Recolha do lixo sofre alterações em Esposende durante o Natal e Ano Novo - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd19rLXpDMnZKR2RsWFNWQVpWZndaNnJUeHFXZHFGdi1mZ0E0UEhYdUhmeVVKbU8ySGJrMndUcFRtSXBSc3VKQUNvbi1ENlVYdGUwcS04ZldFTms3dVRKSVBEX0sycjZNRDhZd0l3WnBqNElXeHlLTXdPRDhOU2t2bGJhLTlHTXB4UFllMm9WUjNjc2FTeWFv?oc=5",
-    "source": "Braga TV",
-    "ts": 1798024957
+    "title": "Município de Esposende integra Rede Portuguesa Saber Fazer e reforça valorização das artes e ofícios tradicionais - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRmQ2a0F2MFl1TlFaTnhaOGVXZXcwTmNQbGctaElkWXBLV1E1aDlrV1A2V2FSZ081a19YWEZJRC1CVGhsVUwwdzdwM1pwQ2YyeXFYTkNhTFg5bDVkX3ZJYnd6VE5YX3JsZmktbzVOelAxamVjZGp0SlRxSG9BR3E1S1dVcTNWY2J6Q0NzQ254eTRfSjBXU3hfWEFOVmgyY0VaRXRpanFadHdQbXJ3NjlGM3JkODNiSWVGUENMUWhCaFdZV1ZMYnFva2JiczVvdGtnQ0ZxUFFxSWVsZw?oc=5",
+    "source": "TV Esposende",
+    "ts": 1798045898
    },
    {
-    "title": "START Esposende levou empreendedorismo a cerca de 100 estudantes em cinco workshops - O Vilaverdense",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHZpckM0dDY2SE5YUHJCb2NQTlZOQmRWWW4xWjQyVXdDenc0M2RyOTJCaXF2Z1Rvand1OFVjcjc5RnlhejdkbTdCaWp2Ykw0ZEIwX2RJM041eHUzQzBhUGkxRnQ5RjZINVN4NzJ3UFg4ajgwb0VNQVdYd1BqeU5xMHRjakJFM21nYjJyeXZ6eHdyWUNKX3JkaFc2bEtBUjNON0ltYnh6bGltMWRGY2c?oc=5",
-    "source": "O Vilaverdense",
-    "ts": 1798021260
+    "title": "Projeto Sucesso Para Todos promoveu sucesso escolar no concelho de Esposende - Diário do Minho",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2JXamlTTUxsV1pOSm5RWWQyMGhzLU9tQ3cwTE5NbXp5YWk2Sm9KbFF5MkVDaUd4RUxzRlN1VlhldXUxN1VvaDVPZmhLdC1ONTVUM0FzeWQ5UUU5QzNlWE1MMG8ydVVER3pnd0hSYjNWdnNYNlQ4amVRWDltTG1wRE45c2VIZlg3dl80bktFQWFTOFplRWw5OXpaak1MTkM1YUZuellaMTN1bFFrWVp0Y0FqX28zc3NrdTY5U0dfU2dBUkVCUEVkeFh2Q1I0MDhNZzBSYnpJSFRZMEwtaDln?oc=5",
+    "source": "Diário do Minho",
+    "ts": 1798042680
+   },
+   {
+    "title": "START Esposende levou o empreendedorismo às escolas através de cinco workshops «Da Ideia ao Negócio - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUzdFdUVscGhBTFpjZ0ZOLTRwRVUwLU9nTlRQTUw0X1FsNi15SUdSZVAxdGQ3aGdsTE1wT2ZrWkpSa2RSd0hsNUtrX3ktLUpDWFVnYWc4SDNhMkltSW5PTDEwcjM3U0xoa2ZBVDZUMzllcUZxTEc3OVNZakxBbjdLOVJUV1VKSE9mLVZSVklicFMtTWdMTHRVOVk4ZDV6WWluMEptdVZUZXAzQV9RdE1pa3ZRUDVETTd3UVc0Y1pSWDkxeXdmaVE?oc=5",
+    "source": "TV Esposende",
+    "ts": 1798039486
+   },
+   {
+    "title": "Recolha do lixo em Esposende sofre alterações no Natal e Ano Novo - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR2h0N0tjcl90SVo2dlFhMVZ4X1J1Qk1ITnhPVmVBcENLVW1pTmdueUhuN2RnVkozNGVzR2t1aTZvNjI4cUdVQ0NWSExzOXBDbzJfbEN2ZVB6TUtkQTc4RjloLWpFLWVQUkI0bGhBUjVTUWo0NjFxcXU4TVVjN3l4c21MVFU1MV9vbXZud0RQazltOVdHREVTU2Z0VmVtak5SMGNvU0F4VdIBnAFBVV95cUxPZ0ZOdG5aS0p3dmE5ZnREemRnaXpFN05wSC1td2x0eTMxc1dGTFJRRlJLX1dqZUhqa1V1OGFGSUZzZWhOY1ZraHJsVlhhXzhLaC1OZG5jck93MVFsSkY3YjJjNXNjZE5sLXNvZk9FNFFSc052MVV1b0JPSVRiX25QTjVrRE9uNG82TzRybDN4dDV0TmxKN1IyVlRwMFI?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1798039080
    },
    {
     "title": "Orçamento de 2027 aprovado: Esposende vai investir, proteger as famílias e recuperar o equilíbrio financeiro - SAPO",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOE4zdlVtM1VwMGtoVjM5VXpGeW1NRndqVldkOFdOaHNwa1d4dnU4Y0tZVFZsYnJUODZTdURZeGduM09qY3RWdXlWSEM4LVVzcGxNWlBpNWR3SW5UWHZPbm1sRnpQZlAtM3U5c0RkRGhtd3hTcFl0TTRtNjNmdzl4Sy1mcC1zMGNiaHlDNWE4eXZsYnU4ZWNqYVNIOW5yWWlkQVVHRU1ZYmFnVlZ5OHdwQ2lmVjN6ZGdZMWlTYTQwWGZQQkxONURZ?oc=5",
     "source": "SAPO",
     "ts": 1797933000
-   },
-   {
-    "title": "Esposende: Falhas de eletricidade deixam às escuras várias localidades. Iluminação de Natal também afetada - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnVFBhYUtvUWpwUHhzdWdGSW92LVAwcmQzZXUxUXlSS3dpR2V2cGtzd2dWMFgyUTVEeFBoT3dvekwxanpfQ0lIelBfQ0p2SVVjb2RfVUhrLU9ETWkxWVcya1ZLUjQxellTOFluQUdhbw?oc=5",
-    "source": "e24.pt",
-    "ts": 1797897761
-   },
-   {
-    "title": "Exposição na Universidade do Porto assinala treze edições dos Prémios Viana de Lima - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ1Q4dWdZM1VJU0loS3l4S1FNRlJsclBVelhyODRoS3dwRFJjeEZzMG05N0ZXdzM1TFVIMGlabWlvUnZjX0ZGRzgxVDl3ZHpPTDc0ZUZJeWRZZGkwMnJhUWNkNVpkb0dXaS0zYWR1U3EtNU85YnYyN3hiV2JHOFV5MklhLWhtZnYxMjBqRDlLakkwblV2NUlfWWZkWFQ0a1h5VEN2S0tzdmkyb2VQcHM5MW1lQzZuWFExRktTZW5YcU0yTW1hMHlxN3lQSQ?oc=5",
-    "source": "SAPO",
-    "ts": 1797851040
    }
   ],
   "mundo": [
+   {
+    "title": "\"Ensaios\" de guerra total? Os ciberataques do eixo do mal - Observador",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQal9faXdfTXluUmRiXzEtRXpRczdfZldkdndSMEN6OGVVRFlMaHB2YXlweTg4Ty1vWm5PaVdudDdaa3BoLXc5aVhnY3lGNnRlbEsxSHNYYm5JNEk2NU5vanIyTWFlYzluU191RDg4X2FkcW1rRUZvd3V6Znc0OVJ4T3hTeXpsX0hQTjlTem53eDl0NVpJRG4zN05NM0YzRjF4ZFdwWjM5VnNQU2hxdWp5VGwtMVlLU1NzbDUxM1piRTdJSE1zUGFfQ0N3cW0zdlhqeXY1YjMzTVM1cUhjN25DRE1ESHpqbVVFbjJV?oc=5",
+    "source": "Observador",
+    "ts": 1798031280
+   },
    {
     "title": "Eisenkot alerta para impacto da suspensão da ajuda dos EUA, apesar do otimismo de Trump - Jornal de Notícias",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV25MWDBpVzVUQ2trQWo5UGZjeW54YUhBV2JnOVEzdnZDYkRWZGZmMURfVkRPZTJnTHBmcXBBWmlhV2dkcUk0U1pMbk9oNVNVcDdNU1czRk9NQXlYbmZ3ampzcnRsM29TbmFhd1hsQjZhSWp3dy1faE9YVXc2N1N1X0U2NnpHRE8yXzF5dkZRcXc1eTRGemlXWmdFY3ZWSmpYRWxCS3ZFTm05T3JvR3UyTDQ4cWdEd3dVal9pWU85TmNKSDNF0gG4AUFVX3lxTE4zNjE0ZFJXWlRsZmtodGxzZno1bmlEOVdIWkN5M0VQbWV1STNhd3ZQbjlnNGdOTzdkaVhBTVR3UGd2WUF0ZnZuemhIU0FTemhnVzdwYVAwZktHQ0lxcUx6LWtqaFp5ZmtaZUJZdXlia0Rqd3dOQlp6bEJaeHZYNHNYQV9obng3R1FRd21EVklWZDU3SjVOYTFldWdxSzUwUWlJX25sUEItQ1JZM2dlYUlYOVdFTzZCMFg?oc=5",
@@ -1726,16 +1732,10 @@
     "ts": 1798012800
    },
    {
-    "title": "Milei agradece a argentinos por suportarem meses difíceis e defende plano económico - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR0ZRTTNlNnpRTlZhUzNhX2F2MkRyd01uRDN5d2hjaHZ2ZE9qUHVic1FJUVdsekFVMGNyMEVSN1ExcjgzOFVHZERCMzlTd0pWbXFEZnJEX1ZjbXlBNnlMTEF1d21QcUhlMFQ3eHMtRjJXYi1kV01MMlo5Y2tJcXNxa0QzbGh6ODFZbG16ZDhGRi1lc3d2X3B4WEtBNHB4d0FQQS1uOHZTWVMza1hfaWZ6U25IX3lHbGQzejVwNzVSSmZSSGRrek9xUmM1MA?oc=5",
-    "source": "SAPO",
-    "ts": 1798012200
-   },
-   {
-    "title": "Componentes fabricados pela Nvidia encontrados em drones iranianos - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNck1OZE1EbzFRekdHbl9DS1ZueUhYLU03WVVLcGRCR2xlXzVyMm9CS1Q3dG5Sam1mazNPVERmUWdudTZNcjB1d3N1em81VjZzdnQ1cXFmdVV4dkl1LWxZdnBjYmVidGV4c0Nhc0VDNU9zQnVoX1hyc193WlBUNElIcm01cE5Hc0JFR0hBRjZCT2hubE9UaVRsR0JwNHF6OHNsU2sydjRucGlTeUVkM3p6T3BuQmM?oc=5",
-    "source": "SAPO",
-    "ts": 1798010580
+    "title": "Milei protagoniza momento insólito após aprovação do OE na Argentina - Notícias ao Minuto",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGNQc3lJQTlhcTE2dkR4OXZQTzJSdHhDczltejQzWmZOa0RHQ3M4WkIxTUswZnBQRDI0RmxGdW9VbGtHd2EzY29qeW9tQndRTkRTYWFYTm10dGpzdkpRTnFlWWU1dmJJNlZiNHlLNXdKbXpoaFE2cUJraDV0RmUzOUdTanRvbzdpWnJZQTh2MmVwSWtlTmhxSHE1YlRkNVV0SWVzeU5sYllQeXpVc1BFamlSMXQ2QQ?oc=5",
+    "source": "Notícias ao Minuto",
+    "ts": 1798012800
    }
   ]
  }
