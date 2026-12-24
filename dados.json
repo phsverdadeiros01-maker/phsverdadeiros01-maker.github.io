@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-24T12:00:11Z",
+ "atualizado_em": "2026-12-24T18:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-24T12:00:11Z",
+  "atualizado_em": "2026-12-24T18:00:11Z",
   "dias": [
    {
     "data": "2026-12-24",
@@ -1632,16 +1632,34 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Empresário veste-se de Pai Natal e distribui prendas em Barcelos",
-    "link": "https://ominho.pt/empresario-veste-se-de-pai-natal-e-distribui-prendas-em-barcelos/",
-    "source": "O MINHO",
-    "ts": 1798112983
+    "title": "Barcelos tem corridas e caminhadas de Natal a 26 e 27 de dezembro, com presépios de Creixomil no percurso - pressnet.pt",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWHlrWmV5RUNLQ1hscU55eGZ3cWNhckdROE9aVUlDSUYtenN1b1BsU2NsYnU2VkJXelh1RFZuNlJzNlVPV29xMkFqLTdoNzh4ZnBjbHByVTZmZ0MxeS1rNUR6TmZvRk9uRUp0eTRlOHZUclJMWTVHdlN5SFVhRVhzaWNEeXhJQmZIb3JDZ2p4bkJNbHhPclVEcEdGRUMtbXpmXzN3NXNpdWs5SU84ckFySHBMTFVadGJKcUFCS0xra0E3eUJXN3pPZnk1NkpRd1A0N1E?oc=5",
+    "source": "pressnet.pt",
+    "ts": 1798127340
    },
    {
-    "title": "Escapa ileso de aparatoso despiste em Barcelos",
-    "link": "https://ominho.pt/escapa-ileso-de-aparatoso-despiste-em-barcelos/",
+    "title": "Empresário veste-se de Pai Natal e distribui prendas em Barcelos - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzN2OXN2NnBmNTF6anl6N29RY3d4cklsNnFTblZsaFlUZW5BYVN5S1FvdWhWLVRnNVh0SW9IUjVkUWVsOFpaODU0SFN2bnItbmdMa1hHSXUzcEdCOVp2VVdYdzNBM05JUFdVM1poYjdVTHJYZV80bVB5Z2REdEZQWHF3ZUhTd0huS2lJ?oc=5",
     "source": "O MINHO",
-    "ts": 1798107238
+    "ts": 1798109340
+   },
+   {
+    "title": "Escapa ileso de aparatoso despiste em Barcelos - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ta0hDS2dSdVQ1aTY1M3pwaVhyQkxEN1FxRVc5bWJ0N0xUSExtQlUyX3RpYmJnLU9QbUFqMWlxNzBvN0wwYUZnQ0I3N1gxNktBb1FVMHU4RF9qQWU0M21hOE1CU01SbzNfZEtXbHZPQ0hJNTA?oc=5",
+    "source": "O MINHO",
+    "ts": 1798103580
+   },
+   {
+    "title": "Barcelos: Theatro Gil Vicente apresenta agenda cultural diversificada para janeiro e fevereiro - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzBuM0dJVHhQMjZBQ0VCQkhKVE91NGNpZ2dIWHItbWV2cDJReS1nNktfNW9aY2FCcDh3T2VTNHA0UzR6aExCWW9odkhmMlVpQnVrY2NYZVA0OTl0R3BueW93cU1KUW5aZmNHYUticmI0ZWhmX0pzVy1Va0FrbFFUSFZ6YUthTUJIdnFMcnU1MDg5V0NVNm1PbVVEMk5iQjV4MzNIWWNvelJQU0VOekZVZEtPUQ?oc=5",
+    "source": "Braga TV",
+    "ts": 1798066868
+   },
+   {
+    "title": "Vídeo | Barcelos entrega as chaves de 12 novas casas: há mais famílias a conquistar um lar! - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMU92WXpncWlYTW1TU3FLOFdVeTIxQjlUUXVVWm1Wc3p5d3NRVlRPNEg4WjJ4REMyZ2x0ekhDMmtXOEJ5bEJRWDBrYmJhTmNrUjFzZFY1T1ZmRUE3MURUMkhSOWhDVE10Rl9wbHR5VnprR0lhT3F4aHV1VTBLOVh1MlB4SnUzeEJjcHhOS3FoeEtlbm0yWFRMQS1PWTZuZEZqZTBFa0NsUGp1SlZIbWc?oc=5",
+    "source": "SAPO",
+    "ts": 1798054200
    },
    {
     "title": "Barcelos: TUBA altera horários e para no dia de Natal e no Ano Novo",
@@ -1651,6 +1669,18 @@
    }
   ],
   "esposende": [
+   {
+    "title": "Município de Esposende integra Rede Portuguesa Saber Fazer e reforça valorização das artes e ofícios tradicionais - Correio do Minho",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORlg0dGowbDM3eG50TEtSTkJCcXVGNnhlcTlmaEhZYW1vTkdnZFYtY1NsUE1OXzl4aTNXa2Z0U1BUWXg4TDdDRjRaazlKQkZ6Y1VxdmdTUUVDSHhfVW9GZVM1QWlweHloaEQyVW5oN2xkWUZuSU8wR0hUVkdhRTBvZkdvVGRDZHZESkdsM0xGSmRHUzdZRjBocU9FeGJBNUMwRGR0eFVIZ3M1eWstQ19fTS1kSjhjcGRjdmNMY3I3Z0MtNGlDd1BxWG9VSDFQLThYNnR5N2tnQ21xNGxwOGtKTldKN05oVHQxTkNn?oc=5",
+    "source": "Correio do Minho",
+    "ts": 1798129151
+   },
+   {
+    "title": "Viúva e três filhos disputam herança em Esposende - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ONVFyVFFTSGxfX3lKeTZLZjlHVVhZRXZoWi1ZVTNXMlVod3Zob0hUZHBmWXg3UHBwczB6TG1mcHhVc0RqajZ0Ylk3M0tmNmhnSWRnd1FnVWMzMlkwczIzZHZ5Q0VSWHY1QnhleEhIOHVPcFRUY1JZ?oc=5",
+    "source": "O MINHO",
+    "ts": 1798111200
+   },
    {
     "title": "Projeto Sucesso para Todos envolveu mais de mil alunos na promoção do sucesso escolar em Esposende - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdE5WalJsclpiZDdkZ0tWRjZqRWJFOVpoaVJXeDB0YjFzX3FMOUZUOTlQQ0hoWS1qNmpJUmt5WjA2UFRRdkFveGFlODMteVF5X3M1enVEM2Q3OXJQQy1RZE83b1VyQUE3SDhiMi05dFRJTWpwRkJEVTRvTm1USmt5OHdRbFc0SnZBNUlVUEFRZTNBbjhHb0s0R25sR1RueVZTTVZrUHZUMW1DRW9vZjQwckJrdkI2aW50N3BPM1VkdS11YTV6b3c?oc=5",
@@ -1664,12 +1694,6 @@
     "ts": 1798075094
    },
    {
-    "title": "Esposende passa a integrar rede nacional dedicada às artes e ofícios tradicionais - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVlUX0JmYXRWWElOcHpHVGxiMk5INXEya0tHOFppQTE2cDdVdm1LemFaWEh0eU9SajUwQVEwdmJyQWtCSmNTQmJXbWpkdG01Z0hDamdkNldrSi1hUjJndGFSVk9tV0FKc2dIa2pZRG9JZW5pUUVOanRNanpnQW5FbGFKUkVGaXBKVWh6bjBqb3lhclQxVDE4NTJ2RTFpQVM3ZU9n?oc=5",
-    "source": "Braga TV",
-    "ts": 1798059535
-   },
-   {
     "title": "Cerca de 100 alunos de Esposende participaram em workshops de empreendedorismo - Braga TV",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2JYWGtsXzJmb1pqWjlTNEVtVno3UHB6TFM3aXlSYkpFajhIeGpwZUtHaDdkblQ4MWJwREhPcHpEd0JUR2dUNF9aTm1NZUk4Ym96X1M1X3RJOGRyY0VTcnEtcWxJNXc4QXQzNTNZT0VsUTQySk81R3hBZUc0amE3UDNrb0c4LWU0UlBPSkJROGUyMDZ5WEVLYmFLZWtEb2s?oc=5",
     "source": "Braga TV",
@@ -1680,44 +1704,38 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR2h0N0tjcl90SVo2dlFhMVZ4X1J1Qk1ITnhPVmVBcENLVW1pTmdueUhuN2RnVkozNGVzR2t1aTZvNjI4cUdVQ0NWSExzOXBDbzJfbEN2ZVB6TUtkQTc4RjloLWpFLWVQUkI0bGhBUjVTUWo0NjFxcXU4TVVjN3l4c21MVFU1MV9vbXZud0RQazltOVdHREVTU2Z0VmVtak5SMGNvU0F4VdIBnAFBVV95cUxPZ0ZOdG5aS0p3dmE5ZnREemRnaXpFN05wSC1td2x0eTMxc1dGTFJRRlJLX1dqZUhqa1V1OGFGSUZzZWhOY1ZraHJsVlhhXzhLaC1OZG5jck93MVFsSkY3YjJjNXNjZE5sLXNvZk9FNFFSc052MVV1b0JPSVRiX25QTjVrRE9uNG82TzRybDN4dDV0TmxKN1IyVlRwMFI?oc=5",
     "source": "Jornal de Notícias",
     "ts": 1798039080
-   },
-   {
-    "title": "Esposende: Falhas de eletricidade deixam às escuras várias localidades. Iluminação de Natal também afetada - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnVFBhYUtvUWpwUHhzdWdGSW92LVAwcmQzZXUxUXlSS3dpR2V2cGtzd2dWMFgyUTVEeFBoT3dvekwxanpfQ0lIelBfQ0p2SVVjb2RfVUhrLU9ETWkxWVcya1ZLUjQxellTOFluQUdhbw?oc=5",
-    "source": "e24.pt",
-    "ts": 1797897761
    }
   ],
   "mundo": [
+   {
+    "title": "Acompanhe em direto a \"viagem\" do Pai Natal pelo Mundo - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON2tOcVdWdEdQVTlJTnRTODBMODB3R3o4TVZUeHkzSnY4Yk81Q2dURk5yRFFmcHl1UzRZQzNuWWxaNDNtSTNmbk0zUDJRcUsxX25CVE0zRHQ5LTZqUnFKWHliTUVkM3hXN0pQSFQ1YmY4Q1VLQUY0MWZPS2NqanMtNk1faTJZS2xEeUIzRlkzSl9MVFo5eGRz0gGLAUFVX3lxTE52Z3dwc3VWZ0ROLWR1OFBZeXRIWV9Zd1RKRkdaZ1lidkZJQXpJODEtbjd5Ry1GU05GbzlidGRxM2xEbkh3LTN0V0FEemh5aEdhcklDSXE2MkxxREs0cXUyZGZieWh6X1Q2TTdrQW4ySUtUdmxBZ1RELTF2cnc0OWJ5dnpXaXBDaXd0V1k?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1798114500
+   },
+   {
+    "title": "Papa Leão: Natal, Deus vem ao encontro do homem - Vatican News",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUQwQVJaU016UTZWYTd5cXJickJVMU5rQ0lOcGh0UlBiZG90c3V3Z2RINHJVQTVTWS1PNnFvdVRmeGl0WldLV2g1SlBNREZzQTdyZ3JNcXJITjVhYjRIaEdPS1NuZjkxWElzWUpUMkVJZU5QeWtoZnYyaTZJUU1JTjZQQkZXNHh3Vm04OWlnU210U1lDM3lmRnpnS3oxak91Tk03SkpEcjNEeEZSdnVYZk5R?oc=5",
+    "source": "Vatican News",
+    "ts": 1798112100
+   },
+   {
+    "title": "Homem atira gémeas de três meses pela janela nos arredores de Paris - Notícias ao Minuto",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU25EUVpuYjZPTWEzeFpFV0ZUVU9pSWxnZFpzeVVVNjY3dWFpaDhvR0J0Z1lOc0R5eUpCaWRHMWdkeDNUeVNtRnZmajVyeERrOG11dlVVT1VILVVhN3EzNzE3WWRDUzg5eTZpUFl5OE5qVTNTSXprX0ZkNlVRMDFEclFRN2VtTW9hZE1JeVVlOTVETVhwZWU3dmJVdkVsTGdRZy1UZGUwVzdlN0RoZEpZelAyY2w?oc=5",
+    "source": "Notícias ao Minuto",
+    "ts": 1798107060
+   },
+   {
+    "title": "\"Nem todas as provocações têm de ter resposta\": como sobreviver (em paz) aos conflitos familiares de Natal - SIC Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORDhScU5VRXN3SnVwZUNqRnNYQ1M3YW1ubmNKWElKN0xhN1pqUmNpZGNjVUtteHZaRXY3ZnpBdWl6NE1rSmplVE4yQzJqTXlzZE5VUXI3aTJCYzBXeF8yRlFFejVNSWxZRDZNX1NjcUo0dDI0azYzOU1MZktyclRVYkFRdDN2UWs0VmNyMmgyTFBqUXlUZEtVN3o0dDgwVlhYc3BkX0pQM2E1amhWbkczZ1BOcEJmQVFIVWdZMkZJN3RhWU9tVUdvbjVTRktwSFAxc2pxUVBVWWRDQXF6WlY4aTNMdGVHcG1tTTFFVUM4aldTNDR3SjZ1NDJFUU1uZw?oc=5",
+    "source": "SIC Notícias",
+    "ts": 1798099200
+   },
    {
     "title": "Manobras militares dos EUA aumentam pressão sobre Cuba - Correio da Manhã",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOTJVZ2Z6dDJ5Yk9YalJYZTB2TmRndUhYVEpDUUlXZVdYODI0bmZmN2dHTWNVZkNJdzZoVVAyUUY2VlZ0ZzZ4N2Y3WlZFZ3FXWmdsNlNId1Zub0t6T1hoYnlJZ3JsY1ZnZlFEa25hVVRSLUduOHl4Ukh6U3czYUkyX1c1aHBia2tUZXhtZmJaQkNsZGE0ckNv0gGSAUFVX3lxTE9XVFNEeFlVemhUQ1JKQXVhTW56X1VMN2M5Q3RXbzFzeGhOYnE5aVVyWjM1eEJTRXl3MXZHc1VkN0dsdV9vb3NNZUdUby1IVGZ4X2VISFg1eFBlUlFHNTNrOW9mcGxlOHZidkV5QnRLVkxGNFp3SVdoRS1MSWc5bzhWclc5MUxGTUxKR2VjWEhQX3R3?oc=5",
     "source": "Correio da Manhã",
     "ts": 1798072200
-   },
-   {
-    "title": "Há 60 anos, a União Soviética secou um mar para irrigar algodão; agora, o Uzbequistão planta vegetação em 2 milhões de hectares para conter o deserto - Diário do Litoral",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdVM3NVFuS2hIb3d3c2RsZ1hycjZJYTFEVmljN2w2aW9ET0lqamtHM2xzZEtJV2J5dUdHMFQwZWZkQ1lib2UwM2JySkViU2VORjlJOVc0c0piX00tekxrcUhKT0NfMTJVc0JxU2V5Q1FEOGl1YUlldHBOc25MNUVBUkFDcU5IS3ZQUmJ3UEhISlFPTTRleXBOWjRqcVp5TWxBVEwwenduUjNHV0RtdFNFamhYZ1RsUlF0Wm1seXZZOGNHdlFNaldNbmJVTU9GWGlLYkFkSkN5cElrQktaNmZZM3h4X1B1ZE1fcXZ4d2g5ajZENTl5Y3ZxX1JHVEg0YndObFc5ZUhrZGlTT0lQWnBSMXc5eGJDaGs?oc=5",
-    "source": "Diário do Litoral",
-    "ts": 1798070400
-   },
-   {
-    "title": "Sucessora interina de Guterres promete deixar ONU apta para \"desafios futuros\" crescentes - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSDYtaS12YUpOWlYtdVg4Um14a3JuSklJOFk3QXplNUU1MWlsVUdiSEJRckNkMk52Tlh0cUxQTlM0ZXAwWWJ1T1ZURHZjWFBZMnVPTkRfMDhmU3p1Tjd2N2hIZW1YT0JuQ1EtcHdyZHJzZE5fRHFZOWVQRHBlZ090SnV0R1RiXzJUNU9WRkZzQWV4dFpLb1ptZkItZERBeVduNFFrVXFmSFNGQjk2WV9kVWpZQnFmcUJSM1VXSXVlM29ZUHF3WGfSAboBQVVfeXFMTkVKSUpscmNDeWx3RDVKSHNVMFE5M01vajRjUUdaVzdiSVRUQmtuUU5EQWpmMHF5QktnX3N2UGswVE1lejlfY1drRWE1LVU2R0QxQnAxRG14Q1N0aXpCOUpteTdjOUwtTnVVMzV1SlNBMWtiN09pWWE5RVc5T2FWWHZLOFJUZXA3aFV0Zjh3b2l6RkpWYTNtVDJIZVp5cDNxcTZqeXJqWTZCRnpILURhOVJ4UkxOdVhCVWNB?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1798062180
-   },
-   {
-    "title": "Cayetana Álvarez de Toledo: combativa, patriota, aristocrata e terceira figura do Estado espanhol - Público",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU2ZJMkdPUEJvdTQyTXdJaXhQT0I4R0s4OWRMMDJ4UWFyTmpwQ2duVzlRaFVQREczSFdWQ0dEcXRLRk0tMU9BUTlQbmkzU3p5X3NvUDlkakx6Y19LaHo2UVVFSV9YWGFFekkwLXhCZGVRal9NZl9uek9oeXJHV001Y3ljQWNocHM3NEUwaFZYaUhobUluNU0xelh2VTRMQ0xWaF95X19QdWZUM2t2aUNTbzJRRWRCWUNZRVZXOGNMWUJNVm9wOUdqZUpmYmdjWlJaMDhTZTJlT2E?oc=5",
-    "source": "Público",
-    "ts": 1798059657
-   },
-   {
-    "title": "Hezbollah planeia uma nova escalada, apesar dos avisos israelitas, segundo fontes citadas pela Euronews - Euronews.com",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcW4zWEJJU3pXRlhKLUg3SGVrenp0M09OZlJsZlZmYXZnZGc2ZzB6cHNON3JwRzhoeHdJRzZVNXFLSXFKWDRNSW90M0RSYVkwcU1SZy0yc01VSEdyRElHZC1fUW9UQXZiNjJJRWtwQnJtSEs0c3NqVFJiYzJUZlBmTGpIX0pBdUpxUWtELTV4YldzTW5pRV9tVlV6OTlkbzB5dUo3ZV9vdTYzam9vWWItbVcyRG1saEd3bG51NWh1aHJsUWc?oc=5",
-    "source": "Euronews.com",
-    "ts": 1798056250
    }
   ]
  }
