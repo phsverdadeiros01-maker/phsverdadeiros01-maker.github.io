@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-25T00:00:11Z",
+ "atualizado_em": "2026-12-25T08:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-25T00:00:11Z",
+  "atualizado_em": "2026-12-25T08:00:11Z",
   "dias": [
    {
     "data": "2026-12-25",
@@ -1471,6 +1471,12 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Previsão do tempo hoje para Barcelos (AM): Sol com muitas nuvens passando a nublado, com possibilidade de garoa, à noite; à noite ocorrem pancadas de chuva - G1",
+    "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNM3pCUXdxRzdPLWxibHdhc1kzdGpFTmROSTYwV09JWFpKQVk0QlBBYnkxS2dVSnFnOXdvemVVV09UNTd0cnhUa3lGYUt0enhiUkg3YmpYcy1qM2tReHNuSVg4SHVkQ1hiQmc3bWNjZG56MHVnZjJNcUpQdThjYVRhNjFiSks3Tzg3QTMtb2JYa25rb0kwNmd5YThCY3JDaFBlSjF6Uy1hUkdBVXV5d092ZEQ4aTZzZFpxZ19GN3lnUW80YXNZdUFUQVE4QnJsVFV1NmRmQWZJT0FyRndWemVJSE80VmY5TkNzbloxMFMwaGpSTjVubncyRFl1a3dQM2ZZa3dmSTNudUpqTGg0dl9FYjkzcHlZQ0FqV2R3SVNDaFV4cEtPN0JJdDdIaDFObGxSMzJIRFpydm5xLUhlSk44bDFnYmJiUkRp0gHXAkFVX3lxTE01aVp5QmphUU83YWRzSG9mdkJoUEpIUDgtNlRwQ2JRdk5hTlF0aFVJUHpWMWduODJJM2p1SU0zQXJGSFF0N25Ea1l6aDV4NFdld2xUcmE2eHVKTDZueW8wYnV5VF9MQVQ5c1JTSnFOVEhBS0xqUms4dEF4blBJV0JweEFGRmU5RDNTZndIVlFQU2JpeFRjOU80NjJrN0xqRmhobnY4dFpram5zaHVJVEM5b2ZWaURYLV9zY1FNSFl2RWRZZW56MUR0V2VtODBhanJwN1dXWlBreHRnS09ZM3JLUG02OEdWcG8zRDZxcmNaQWVLbUpYM3pvbFlseEJaQndKc3hkb1RNX0kzUmpjMmxXdkZXLTFiQnBPRUVRdk5jODZ2bjRMbWhoa2pWcGNyNXpGekQ4X29sQ2tDTkRsMVVLTERIS19RbmstQWtaUXpKMXpSQ0kzU2s?oc=5",
+    "source": "G1",
+    "ts": 1798171361
+   },
+   {
     "title": "Vídeo | Barcelos enche-se de cor e fantasia com o Desfile de Natal “Magia do Natal” - SAPO",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX3BJaWNTeHRNeVVwM0VOby02b2xYVWIzV21LY19sUTk1NUUyYzlSMGpNQlE0T1FMVGxZNUVmWGRiNzlmMWFlMWlVTDcxcTJwYkFXQmkyWGlIRDUwNi0xOExJVVhLcmRrZWptWlFrLWU3TkpVejFMOW5kUlJvQW1NZ0lueHBHVTIxbE5jRDNyN3FxU2pGRUd0RXVhV0tpanFXVFJN?oc=5",
     "source": "SAPO",
@@ -1481,12 +1487,6 @@
     "link": "https://ominho.pt/colisao-corta-estrada-barcelos-ponte-de-lima-transito-congestionado-a-caminho-da-consoada/",
     "source": "O MINHO",
     "ts": 1798136428
-   },
-   {
-    "title": "Barcelos tem corridas e caminhadas de Natal a 26 e 27 de dezembro, com presépios de Creixomil no percurso - pressnet.pt",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWHlrWmV5RUNLQ1hscU55eGZ3cWNhckdROE9aVUlDSUYtenN1b1BsU2NsYnU2VkJXelh1RFZuNlJzNlVPV29xMkFqLTdoNzh4ZnBjbHByVTZmZ0MxeS1rNUR6TmZvRk9uRUp0eTRlOHZUclJMWTVHdlN5SFVhRVhzaWNEeXhJQmZIb3JDZ2p4bkJNbHhPclVEcEdGRUMtbXpmXzN3NXNpdWs5SU84ckFySHBMTFVadGJKcUFCS0xra0E3eUJXN3pPZnk1NkpRd1A0N1E?oc=5",
-    "source": "pressnet.pt",
-    "ts": 1798127340
    },
    {
     "title": "Empresário veste-se de Pai Natal e distribui prendas em Barcelos - O MINHO",
@@ -1508,6 +1508,12 @@
    }
   ],
   "esposende": [
+   {
+    "title": "Zé Pedro - HC Fão - Ficha e Estatísticas do Jogador - zerozero.pt",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wM0FTTmdOOUppNWxUdHp3TUxDM1FNa3ZzMFZJYmp2U2tRYWlUM2lneHkwdGFsTlhWTDVPeVhYRkJ3UXBKU2RBcVNCYU0zbVJ2TW9KSVRhWTNuTlRz?oc=5",
+    "source": "zerozero.pt",
+    "ts": 1798178424
+   },
    {
     "title": "Esposende: (vídeo) Carlos Silva coloca saneamento e mobilidade entre as prioridades do mandato",
     "link": "https://e24.pt/esposende-carlos-silva-entrevista-sentido-unico-prioridades/",
@@ -1533,30 +1539,18 @@
     "ts": 1798106329
    },
    {
-    "title": "Projeto Sucesso para Todos envolveu mais de mil alunos na promoção do sucesso escolar em Esposende - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdE5WalJsclpiZDdkZ0tWRjZqRWJFOVpoaVJXeDB0YjFzX3FMOUZUOTlQQ0hoWS1qNmpJUmt5WjA2UFRRdkFveGFlODMteVF5X3M1enVEM2Q3OXJQQy1RZE83b1VyQUE3SDhiMi05dFRJTWpwRkJEVTRvTm1USmt5OHdRbFc0SnZBNUlVUEFRZTNBbjhHb0s0R25sR1RueVZTTVZrUHZUMW1DRW9vZjQwckJrdkI2aW50N3BPM1VkdS11YTV6b3c?oc=5",
-    "source": "TV Esposende",
-    "ts": 1798098811
-   },
-   {
-    "title": "Esposende: (vídeo) Colisão na EN103 em Forjães nas EN103 deixa dois feridos ligeiros",
-    "link": "https://e24.pt/colisao-en103-forjaes-dois-feridos-ligeiros-esposende/",
-    "source": "E24",
-    "ts": 1798075094
+    "title": "Projeto Sucesso para Todos envolveu mais de mil alunos na promoção do sucesso escolar em Esposende - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMS1zZ3lVR2lEMm1ieUZCTjlXWVN4azNFZHFiTUc3eVV1a2pBcmV5elZxQWVJX2EyR3N1Vmd2Nk9OY0J3NHpCWEJxZ04wbWRFY3RzS21FYzU2TDRDbWxNaVNReWlzZnpaWU1CNGhNZEc5enoxX2FIUm5zaHFPMjhScDVkUk9XTmtfQUltc252akJsWk9UaVJPazZhV3B2LUk0SXBQMzJkRFVfcEdra2hVYjM1Yl9tclRFOVR6LWlsMUVhQU96alo0NXJMMTY3OHQxU1Y5RHJ2bFdGNmd2OUo0?oc=5",
+    "source": "SAPO",
+    "ts": 1798095000
    }
   ],
   "mundo": [
    {
-    "title": "Duplo sismo na Venezuela pode ter causado quase 35 mil mortos - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2pBTHJ0M3czcDBPUGFHWWg3bjBwUkhBQ09jTVpJN0ZqMkxFeVRPcElnVVhrOUN4Y2hOVHZSQk5IOXhtS0FUOUxqYTNkcUJhSUtaSGwxWFRZX0hhdnRUV2oxdjNLN2lzbEd5NmZKbS1HRHJGNmR3djVWaHZacTNwclNnazN6QjJTajQ1N3AzU3M1cUxjLTJmWkJtRWpfc0xqUWZr0gGXAUFVX3lxTE9SelZpNDVORTBUZTRZUl8xQlBoV0NpcXhQaHU2LVdNYmN3VFNPTDdndjlxZk5VLVUzVHp3dWNMUmR2Wnd0S013OTd6dHhVMDF6R1NNMWxfUUo0REJsb3NvUHRVUUgtNmRhakl4SHRXWE9wZ3lzbUZac0RVb25xd0wtbHZONnFQVU4zXzN4bkJ5azBDbENoT1U?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1798136460
-   },
-   {
-    "title": "Vladimir Putin garante que trégua de Natal está a ser respeitada, mas Kiev e Moscovo denunciam violações - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMGZobzNpSzVUN0c2Z0s0THFRazJqc09saEFtYnMyektpYWZKdHYxVU5DOGVVMjJqdzgwbTBqWjJySDMzQjVVYmhOVEdiRHd0b2h2R05VSE81MERhOWR4REJwQ0VFVUtMYTBJbFZiVW9IRmRIcTMybjMyTUI1SDdGeWZfS29CLTJsMUNLcUtiN2hxaXUxZVpxRDJvRHA4OWhhMHRITlgxRUxCbHVubW0zaHNiaTZiR0hKZ1ZvYUdZNUdhWWJ3T0xUZ3hkZGhSUkxiQmlKV0RPZHNKWUs3ZUhQZ2ZfSG5sMnBlMVVaaGliVHRBekNhS2drN2pBZHR3c1ZsS2ZRRHFRbDc0QQ?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1798133780
+    "title": "Duplo sismo na Venezuela: estudo aponta para quase 35 mil mortos, mais de 5 vezes acima dos números oficiais - Diário de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRm1WT3ROcWRaczk5b0xIczhSWFBCcnRvcjdlbjRQTnNBYWNNZS1HR2pibUNxdjZUbEpyRzFPck9QRDRLQXJaaXU4NkZUZVMwMnpHY05Sdk9HU3EyZUhoYTRkV0l2NGx3cGlfZW5LbVlaM2JtejFvNzI5Zk1aR0M4SU9pSzdPOUNYdklhSTgzSHhKZnpiTnNyZHRNTEdBdUF1WFgwM0hGWXR4V3l3ckdrTXQ3d252OXRTZlRqOFllZzJORDBGWm5VVzJjWHE3MS1NNDJF?oc=5",
+    "source": "Diário de Notícias",
+    "ts": 1798143342
    },
    {
     "title": "Seis anos preso na Venezuela: o pai, a tortura e a missão de Josnars Baduel em liberdade - Público",
@@ -1565,10 +1559,16 @@
     "ts": 1798129800
    },
    {
-    "title": "Papa Leão: Natal, Deus vem ao encontro do homem - Vatican News",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUQwQVJaU016UTZWYTd5cXJickJVMU5rQ0lOcGh0UlBiZG90c3V3Z2RINHJVQTVTWS1PNnFvdVRmeGl0WldLV2g1SlBNREZzQTdyZ3JNcXJITjVhYjRIaEdPS1NuZjkxWElzWUpUMkVJZU5QeWtoZnYyaTZJUU1JTjZQQkZXNHh3Vm04OWlnU210U1lDM3lmRnpnS3oxak91Tk03SkpEcjNEeEZSdnVYZk5R?oc=5",
-    "source": "Vatican News",
-    "ts": 1798112100
+    "title": "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Bd0JnQThlMmRXWTlLMjFDQUp4ZUtpZEJ2N2lTLXAxQkJnYmFsUmxSajNqOUY1bkpRb1B0c1ZCS3k4ZHJ1dVlYSTRvVGI3dGliM0lhR1BRRV9KNEhOODE1emZuMA?oc=5",
+    "source": "BBC",
+    "ts": 1798111661
+   },
+   {
+    "title": "Homem atira gémeas de três meses pela janela nos arredores de Paris - Notícias ao Minuto",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU25EUVpuYjZPTWEzeFpFV0ZUVU9pSWxnZFpzeVVVNjY3dWFpaDhvR0J0Z1lOc0R5eUpCaWRHMWdkeDNUeVNtRnZmajVyeERrOG11dlVVT1VILVVhN3EzNzE3WWRDUzg5eTZpUFl5OE5qVTNTSXprX0ZkNlVRMDFEclFRN2VtTW9hZE1JeVVlOTVETVhwZWU3dmJVdkVsTGdRZy1UZGUwVzdlN0RoZEpZelAyY2w?oc=5",
+    "source": "Notícias ao Minuto",
+    "ts": 1798107060
    }
   ]
  }
