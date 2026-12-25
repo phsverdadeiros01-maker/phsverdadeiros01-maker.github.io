@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-25T12:00:11Z",
+ "atualizado_em": "2026-12-25T18:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-25T12:00:11Z",
+  "atualizado_em": "2026-12-25T18:00:11Z",
   "dias": [
    {
     "data": "2026-12-25",
@@ -1632,6 +1632,12 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "É de Barcelos a primeira bebé a nascer no Hospital de Braga no dia de Natal",
+    "link": "https://ominho.pt/e-de-barcelos-a-primeira-bebe-a-nascer-no-hospital-de-braga-no-dia-de-natal/",
+    "source": "O MINHO",
+    "ts": 1798206824
+   },
+   {
     "title": "Vídeo | Barcelos enche-se de cor e fantasia com o Desfile de Natal “Magia do Natal” - SAPO",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX3BJaWNTeHRNeVVwM0VOby02b2xYVWIzV21LY19sUTk1NUUyYzlSMGpNQlE0T1FMVGxZNUVmWGRiNzlmMWFlMWlVTDcxcTJwYkFXQmkyWGlIRDUwNi0xOExJVVhLcmRrZWptWlFrLWU3TkpVejFMOW5kUlJvQW1NZ0lueHBHVTIxbE5jRDNyN3FxU2pGRUd0RXVhV0tpanFXVFJN?oc=5",
     "source": "SAPO",
@@ -1644,6 +1650,12 @@
     "ts": 1798136428
    },
    {
+    "title": "Tínhamos uma Casa tão Bonita - Agenda Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLZlp5bVdObFhqN0dvZkxTWjJ6VmNOaTlHOEI5c2g0X25xV3VQVjc5RzFnN0xMNEdVN0w5bWxhNFAzOFc3SDlDeGtqS2dIbDVzbHd6VHpVUDl2R2Q2TThXRE9LM0ZGM0xCUi1XSFA0eVAyUzRuMmc?oc=5",
+    "source": "Agenda Barcelos",
+    "ts": 1798114518
+   },
+   {
     "title": "Empresário veste-se de Pai Natal e distribui prendas em Barcelos - O MINHO",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzN2OXN2NnBmNTF6anl6N29RY3d4cklsNnFTblZsaFlUZW5BYVN5S1FvdWhWLVRnNVh0SW9IUjVkUWVsOFpaODU0SFN2bnItbmdMa1hHSXUzcEdCOVp2VVdYdzNBM05JUFdVM1poYjdVTHJYZV80bVB5Z2REdEZQWHF3ZUhTd0huS2lJ?oc=5",
     "source": "O MINHO",
@@ -1654,21 +1666,15 @@
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ta0hDS2dSdVQ1aTY1M3pwaVhyQkxEN1FxRVc5bWJ0N0xUSExtQlUyX3RpYmJnLU9QbUFqMWlxNzBvN0wwYUZnQ0I3N1gxNktBb1FVMHU4RF9qQWU0M21hOE1CU01SbzNfZEtXbHZPQ0hJNTA?oc=5",
     "source": "O MINHO",
     "ts": 1798103580
-   },
-   {
-    "title": "Barcelos: Theatro Gil Vicente apresenta agenda cultural diversificada para janeiro e fevereiro - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzBuM0dJVHhQMjZBQ0VCQkhKVE91NGNpZ2dIWHItbWV2cDJReS1nNktfNW9aY2FCcDh3T2VTNHA0UzR6aExCWW9odkhmMlVpQnVrY2NYZVA0OTl0R3BueW93cU1KUW5aZmNHYUticmI0ZWhmX0pzVy1Va0FrbFFUSFZ6YUthTUJIdnFMcnU1MDg5V0NVNm1PbVVEMk5iQjV4MzNIWWNvelJQU0VOekZVZEtPUQ?oc=5",
-    "source": "Braga TV",
-    "ts": 1798066868
-   },
-   {
-    "title": "Barcelos: TUBA altera horários e para no dia de Natal e no Ano Novo",
-    "link": "https://e24.pt/barcelos-tuba-horarios-natal-ano-novo/",
-    "source": "E24",
-    "ts": 1798042877
    }
   ],
   "esposende": [
+   {
+    "title": "Esposende integra a Rede Portuguesa Saber Fazer para valorizar as artes e ofícios tradicionais - pressnet.pt",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWpsN1l5QThCdTJuY0E3Yjc0U1IwbWg0RGlpZUZFOE5zSXhKdm1YbjVwdUNRX1RxbXVPaFRVdXlEa2hablY0bVNHTzFqYmNqNExya1FSWkFhNDVSVVpneUZldGRIYlBja3dVdU50dDd3dkU0QVpKX1U2U0thSnFrYzkyaUxKVmFVUFJWUWtGb2JCeHluNE1HLWx0T2N5VjBPaG5obG1QdmN6dEdmWUlYQUxzUkJ3NkUta0JfNjVNQXF4RFl0?oc=5",
+    "source": "pressnet.pt",
+    "ts": 1798201489
+   },
    {
     "title": "Zé Pedro - HC Fão - Ficha e Estatísticas do Jogador - zerozero.pt",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wM0FTTmdOOUppNWxUdHp3TUxDM1FNa3ZzMFZJYmp2U2tRYWlUM2lneHkwdGFsTlhWTDVPeVhYRkJ3UXBKU2RBcVNCYU0zbVJ2TW9KSVRhWTNuTlRz?oc=5",
@@ -1682,16 +1688,10 @@
     "ts": 1798136783
    },
    {
-    "title": "START Esposende levou o empreendedorismo às escolas através de cinco workshops «Da Ideia ao Negócio - Correio do Minho",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQS1hQTU0bm1QdDB4VDhnaU52R3Bla25leTU3bk9hZGQ4WExwTjBUR0RfT0N1RFg0RkRQb2I1M21ISm5MY1VZMV9lV0tLd203NktLeXNnN0JvcGJpLUNZZGVvaklFOXZBMzZvemZKVjFyWVBTYzBva2g1R2xQeEhlYmlJejdpUE92RVNVaS10bmpXdnY3bjE4TTF3dktzRVNGYVdoWmhBZU5lOHc3b3RDNk1KVXdWQ2RRWERMUl9rNGRpLUhjaDd3Z2dpZVd6OEhud2kwRlNTYw?oc=5",
-    "source": "Correio do Minho",
-    "ts": 1798136381
-   },
-   {
-    "title": "Supremo confirma divisão igualitária de herança entre viúva e três filhos em Esposende - O Vilaverdense",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmRPVlJtUGxONjNiZXZhWUY5YzRDU1BEaURzVHpMUjlQc0RhdzktOWFlWUJiWXNtd0lxMXJxX0ozWW1obDJvTGFuUkw2bkJ5bnl1c2R1TTJNLTliS0FsckFvZDdfbzdkcjQycWh0akhRMzNxWmVCNnFnUnF0TzFZMGJrNHZHdlh2ZkplN2xYZzdmZldnbXFnbi16ZngzaTR4MEVQTFZ1eG1tbVpCSTFmcGtn?oc=5",
-    "source": "O Vilaverdense",
-    "ts": 1798134060
+    "title": "Viúva e três filhos disputam herança em Esposende - O MINHO",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ONVFyVFFTSGxfX3lKeTZLZjlHVVhZRXZoWi1ZVTNXMlVod3Zob0hUZHBmWXg3UHBwczB6TG1mcHhVc0RqajZ0Ylk3M0tmNmhnSWRnd1FnVWMzMlkwczIzZHZ5Q0VSWHY1QnhleEhIOHVPcFRUY1JZ?oc=5",
+    "source": "O MINHO",
+    "ts": 1798111200
    },
    {
     "title": "Jogos em Direto - AD Ninense vs Esposende - Jornal Record - Record",
@@ -1700,42 +1700,42 @@
     "ts": 1798106329
    },
    {
-    "title": "Projeto Sucesso para Todos envolveu mais de mil alunos na promoção do sucesso escolar em Esposende - TV Esposende",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdE5WalJsclpiZDdkZ0tWRjZqRWJFOVpoaVJXeDB0YjFzX3FMOUZUOTlQQ0hoWS1qNmpJUmt5WjA2UFRRdkFveGFlODMteVF5X3M1enVEM2Q3OXJQQy1RZE83b1VyQUE3SDhiMi05dFRJTWpwRkJEVTRvTm1USmt5OHdRbFc0SnZBNUlVUEFRZTNBbjhHb0s0R25sR1RueVZTTVZrUHZUMW1DRW9vZjQwckJrdkI2aW50N3BPM1VkdS11YTV6b3c?oc=5",
-    "source": "TV Esposende",
-    "ts": 1798098811
+    "title": "Projeto Sucesso para Todos envolveu mais de mil alunos na promoção do sucesso escolar em Esposende - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMS1zZ3lVR2lEMm1ieUZCTjlXWVN4azNFZHFiTUc3eVV1a2pBcmV5elZxQWVJX2EyR3N1Vmd2Nk9OY0J3NHpCWEJxZ04wbWRFY3RzS21FYzU2TDRDbWxNaVNReWlzZnpaWU1CNGhNZEc5enoxX2FIUm5zaHFPMjhScDVkUk9XTmtfQUltc252akJsWk9UaVJPazZhV3B2LUk0SXBQMzJkRFVfcEdra2hVYjM1Yl9tclRFOVR6LWlsMUVhQU96alo0NXJMMTY3OHQxU1Y5RHJ2bFdGNmd2OUo0?oc=5",
+    "source": "SAPO",
+    "ts": 1798095000
    }
   ],
   "mundo": [
    {
-    "title": "\"Poderá ter salvado a vida\". Sinal de ajuda numa loja leva a condenação - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGpXX1FpdnRoYkRVNzdjS3ZfZzZMc1ZnNWpwcElRWXZnakdwTVVCQnRYbzQxSW5kLUFkSVZ6UWtRYjdEVHZpSS1XTm1EWEJlYjAxVW15S2VKVGlmTk5QdXpIcjNvWWw5d0RXVF9DdGZvX2lGVVNwUlRMcEJmbmJyVWFaajBDdXRva01VMXF5Y0RtYm90eGNDOHNZSml1cC1BMTR0dXJib2oxT0lqZGRmeGtMRGVjQQ?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1798190580
-   },
-   {
-    "title": "Do México ao Japão: As quatro tradições natalinas mais incomuns do mundo - O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzdsZUNndTA0TGtkTVRBcUpMV2kwaFNnSElWejloNmtZeGdjTnpVQnJfUzU5NXl3MURNWVF5cHA2MTdtRVE3cjlQOXpkTzZlcF9qV3hkM1RjNEdoa0ExakFqZGQzRDlaVXplUkozdTFnNW41d2tWbXNIdFVGRFJuRnl1akxIdWlmeEZmUTBFSHlvdlZzSG8tdlFLWF9ERnM3SjZiTzFJQUZDSC1WUjBJSnRiZXAzNERGVERQWTY4aWt0TmV6dHMzZVAwY21Wdw?oc=5",
-    "source": "O GLOBO",
-    "ts": 1798182000
-   },
-   {
-    "title": "Rei Felipe VI alerta para clima de confronto em Espanha - Diário de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVZLU0RKMUpzY2Via2h0ejUtdEdseXhCZmt1c3VQN3lUNGx3S2pyV21HeVM5UERKSW5SVnVNbkpraHRrM1k4VFJFWU9rUHNZM2lsMDlBYzl3R1F1NTI3b2xwT0JxVEtyazdGUjNIc3FJT29VUEEwUDJZcnhkUFpZSF9NV2M5RUJoN2lvMW95cGw?oc=5",
-    "source": "Diário de Notícias",
-    "ts": 1798148567
-   },
-   {
-    "title": "Duplo sismo na Venezuela: estudo aponta para quase 35 mil mortos, mais de 5 vezes acima dos números oficiais - Diário de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRm1WT3ROcWRaczk5b0xIczhSWFBCcnRvcjdlbjRQTnNBYWNNZS1HR2pibUNxdjZUbEpyRzFPck9QRDRLQXJaaXU4NkZUZVMwMnpHY05Sdk9HU3EyZUhoYTRkV0l2NGx3cGlfZW5LbVlaM2JtejFvNzI5Zk1aR0M4SU9pSzdPOUNYdklhSTgzSHhKZnpiTnNyZHRNTEdBdUF1WFgwM0hGWXR4V3l3ckdrTXQ3d252OXRTZlRqOFllZzJORDBGWm5VVzJjWHE3MS1NNDJF?oc=5",
-    "source": "Diário de Notícias",
-    "ts": 1798143342
-   },
-   {
-    "title": "Ucrânia e Rússia acusam-se mutuamente de violar a trégua de Natal - Público",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWRXbTVPOHc3QzYxbGppXzQ2N1pTR0xrMWR5UlRJVmtlZEc4aU0wb294YzUtUXVQRi1Mb0pIbFlncUxBRFpSdGotTjRRd2JrZkY2T1NZSGRNMDdGbmo5dmRfenZYU2VTUmt0MnI1YkprdGJDcDhvcFNLYXB5ZGJfdnhZYXRGLXlCUlF5Nmp1aWpNVFZDVGJLMl9PTnJZeHpIdEtQRzlyR1haSUtwTV9N?oc=5",
+    "title": "Finlândia confirma que objecto abatido na quarta-feira era um míssil de cruzeiro russo, NATO condena incidente - Público",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ19DZlRGSW5VNGJSMm10cmZPWHhBV0FMaUJ4WVZpck5ZTkJFWGU0MzBlcjdYTFdUV0xaWDFzNzBIVEhucHpabWc3V3djWE1YNDNMR3U1bGJRYUlVS0l0Z0h6MkNkd0N2WENaV3JMVjd2LVI4M3Q5TFhyN191TXk0NDVmZVFObzN4Ukd0RHllLXZZMV83T3VvRmFoVVZyY1RkaGJxeldkdlNKMFM2a1BqSXktc2dfMm9BNmhRS0w5WGZHQllyaER0Sm04dnpNcGpSVjZTTG1Idmg1UWlyS19Lb3l0cy1nOTRWdlE?oc=5",
     "source": "Público",
-    "ts": 1798131197
+    "ts": 1798214389
+   },
+   {
+    "title": "Nova lei nos EUA que liberalizar a utilização de termos como “Feta”, “Roquefort” ou “Gorgonzola”. Europa diz que vai à luta pelos seus DOP - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSGNlaF9TMGI3R2c5OGRhSWVydE9CZksyVV93Nmd0UlI0aUdrN2todGYwcUtOcm1wR3I2b0wyQnN5Z1J1RGVkWWRUTHdHQ1hOckZFUVRjQkNRVWRyZ3VELWEzZ2dPLUNkOWY3Vkpud2g1eDNnVzdLTFktQ2V5T0Q3WnNRbWttU0ZKdncyZ2M1N0VFeWlldndsMDIyUlYwOENHbWd2YjdzWTA0UUxxbGNnZE9ZcjVHOTRiUE1WNjZBSXF5dDAwcEN5OXV1S2FoNk5rUEpHWHUtc3JqbXhwT1ZKTy1yRHg4NDlYRFFqdE14X01Xb0FILUlzc3UzdXdHWkVubUJ3a1NISnY1UmNxbGNISS1CYw?oc=5",
+    "source": "Expresso",
+    "ts": 1798207085
+   },
+   {
+    "title": "Trindade e Tobago corta relações com Cuba após mais de 50 anos e Havana acusa \"submissão total\" aos EUA - Diário de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSVhiV0hHVjJUYzgyUVhoenI4ZVB2bW4yd254R0ZQLVVPZ3cydHBtV2pIWTI3SUJGa3ltNFB6WmhIX08yMlZudV9BMG1YNUZ1XzJwQ0NpVjVMSkNKMXVwMzNJbGlpX2dnMTlvOXRWTi1oeHVnS2JYdEFBY3ZMRDNFTEFhS1Nza3RWemZUV1UyMG14SzZIZ2RHSFZackVJblkwNnM4ZTd6Wl9uMjRIRGpHQXJTbVNheTYwSFhlM0FOVlY3X2JlSXJHcA?oc=5",
+    "source": "Diário de Notícias",
+    "ts": 1798201203
+   },
+   {
+    "title": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano - Vatican News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGpObFUtY3Fubm9EVDVwTnZBdFNqbUkyeDUtOWxBQk5qSHJqSmtVOUpOS05MdHpYbEhLblJJUnFvTW5fNWNmUXRpZTRqX0pqeXVwWHplSXFyajVvajNZcDVQaHRoSnlIM1lUdUhmc052MWZmNlFvRlZQTGNrRjdDbjZlbUhPRFpld0JXRVBGYU1zM1RoeTFYdnd5TjREVDFL?oc=5",
+    "source": "Vatican News",
+    "ts": 1798198113
+   },
+   {
+    "title": "O jogo em que cumprir as regras de trânsito é que é fixe - Público",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3I5R011V01iSlpaSEJobXk2Y0htWmE1T00zRm1HU0pYeURPZkRpTkJ0Z0pDZ1pKeVVTS20xRWNQcHVPQzlza0Ewb1NTUDlDT09rZ01NMU9mWHRmeDdyWndSb3prSU1taTEtc3gzc0JyZ01icEhsc2tMd3RtRVFkRVV6Njh0NlI1OGphWHA2dw?oc=5",
+    "source": "Público",
+    "ts": 1798197360
    }
   ]
  }
