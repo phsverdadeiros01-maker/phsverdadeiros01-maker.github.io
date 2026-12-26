@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-26T12:00:11Z",
+ "atualizado_em": "2026-12-26T18:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-26T12:00:11Z",
+  "atualizado_em": "2026-12-26T18:00:11Z",
   "dias": [
    {
     "data": "2026-12-26",
@@ -1632,6 +1632,12 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Carro incendeia-se na A11 e condiciona trânsito entre Braga e Barcelos - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1Jza2tKanEwem5aWXRwTnI3cUJTOEVlZ1MzNkpXNmIxTDFqREVGVm96d2oyY0JVOGU3ODNNRXBUckpJYkw1bUpPckdDeThCX2xPUWRURGZab1VNaFVGV0ZhU3NJcWdHSVZtWXJobkgyYUhKYnVXazhtYXpyeXdwQmxPcTU3ejhfMzhCUEQ3a09fYllKZXlGbXJ3YmUwREh0TFJvcnBJMWVBZFBDekFqb9IBqwFBVV95cUxPNDdGZEh1cHVnNUtEeUpGUTB0Q2wzdU1mR0R6eGxOLXlyUlYtdW1aMVhKWGp2UUJZVG9IU0lqN0I3c21QbG4zZlZuZDdQbGdRUUpIYkZDTkxwSUlCNmYyNnBoVnA5RWlDaDNvRDVaeC0xX3ZRZlVDZm1lbUxpZ3ZhWHlsU2NydWU4NFdlVkRwSU5hcU5MR21NUU5DNjNVekRmb1B3RjdsT1F2bzA?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1798299660
+   },
+   {
     "title": "Barcelos: Dois feridos após despiste em rotunda - O MINHO",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vR2tvUTJaVXU1ZXk2a2stelB1bXVFdnZEVVFJUzhOVkxQNC1NaG9LYVJJaXVySlExRlZMTGZ4OU51WDlzb2NJME03emlUbkZtWmIwU05pZVBBYVA4Q01KNHJEVzBvVlFicmNpbE9zLVVtWXc?oc=5",
     "source": "O MINHO",
@@ -1642,12 +1648,6 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3FhYmlOM3lkanlmaEVxOTZGWmIyR3FFdDNuTXJpYU1Dc09xb0FtSFJOektsVm5sSU55Ukg5Zk1xTDdSYVRkNXA1UXpMSHhCYjduaWxwY05JRzNjd3JXZVh1cWU5RFd1Y1hGLWtueTZqM21GZlZra3ZNVEtKbE9Fa21MRGw1MTNveGJwd20yQWJKQkhYVWFhUUZ3?oc=5",
     "source": "O MINHO",
     "ts": 1798203180
-   },
-   {
-    "title": "Vídeo | Barcelos enche-se de cor e fantasia com o Desfile de Natal “Magia do Natal” - SAPO",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX3BJaWNTeHRNeVVwM0VOby02b2xYVWIzV21LY19sUTk1NUUyYzlSMGpNQlE0T1FMVGxZNUVmWGRiNzlmMWFlMWlVTDcxcTJwYkFXQmkyWGlIRDUwNi0xOExJVVhLcmRrZWptWlFrLWU3TkpVejFMOW5kUlJvQW1NZ0lueHBHVTIxbE5jRDNyN3FxU2pGRUd0RXVhV0tpanFXVFJN?oc=5",
-    "source": "SAPO",
-    "ts": 1798140600
    },
    {
     "title": "Tínhamos uma Casa tão Bonita - Agenda Barcelos",
@@ -1708,34 +1708,34 @@
   ],
   "mundo": [
    {
-    "title": "Estados Unidos posicionam navio de guerra ao largo de Cuba, visto por cruzeiro turístico - Euronews.com",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWEdNcjBkaWdZNlAtT3BzRUVfb0JUV1NGYzVFVU0xUmFFV0tIQ1UzenpIYWJyQlU5cG13TFhPQUNrLUVoRmlaNkM3eDhXTGRnVVY3d0JVTnBjREFtbFptTVJQcmpSUXQtTzNyMFE0QzBtYlpKYVJicGpSR0ZPWmxsSkkwMWVQOThMVXNDbzE2amIyVGxYbU1SNXVjeWl4SmwwRVBiOHhlU0RxMFJxazQtZ1E3Q2RadTdfSDNSUDJB?oc=5",
-    "source": "Euronews.com",
-    "ts": 1798276967
+    "title": "Vendedor cobra 13 mil euros a turista por pacote de amendoins na praia brasileira de Copacabana - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzdJWkFjbUhNZ1pVaGp4YVJycWJ5bFFGYWxOanp4alFPZ2JwWGRJZ2c3eUU0YkxYdHFEc3Z3OTliMDVXSk5fa0JJbkZJREpFVWotRFBWaEJrdjVTRzhHSW5PODdiaHRzNjlEVTMtMzB4dVl5QzNXbTZldzZ5VVVmRk02cUZJci12TXV0Qmc4aGdIR0Q3UW1OcXpxX0hRWFZBajA3TmhCU2JEZ1Z2SnZWNDZMbEJrZTFsVV9UQVAxdmZra2dycUJobS1HcC1DQdIByAFBVV95cUxQSEx0RkxhZTU5VzhkQnNMcWhybTBWTUZ3UDg2NDYwVi0wQlV5SGp4S1NVWVhnRDR6TmZGMjFaSzZtM3o4Qk93LVc1dDlQRktpaU9ndjhGN1FGOTRYWDVFTlJDTkRFcXY3TWhidS1IOTJkQmx1VmpzcWVDM29KdURtVEFUYkJrY1AyRDFNeXR1d2JhUl9YYTJnQzBWTWdhMi1jTXVRcjYwbDNHMWhzZk5WcXRvelIyYW1tT2hkZmt5MFB6OG5GQ1AwaA?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1798300620
    },
    {
-    "title": "Rússia lança mísseis balísticos sobre Kiev após fim da trégua de Natal - Euronews.com",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG9TSEl2bGp0SXMydzl4YXFLaWFab3hxY0gzRlF1SmNZbVprdEVrSUliUzhhSHIwVzFhSVFpS0h3VnNBeXBIU29oWUdNTURRS2ZPTG9fbW5OMkhLNTFDVjViLUMtV3diRUJZUG1fNWpJbWp6emV1ZUo4RHdQTk02YkQxY3pHemdYZjlzNVl6REstOUNzTWF5UmxmWG1QSjNEcWxMWHUyVGE?oc=5",
-    "source": "Euronews.com",
-    "ts": 1798273905
-   },
-   {
-    "title": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho - Vatican News",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWRENFhPOU9oNHBHRlVYYUJZWjBTTjNxd04zYWFMdVFwYS1ocDRfMUtIUUlmaXpQd3FVQkV5QURjT2tCbVJzSk4xWHE3bE01R2dGOC1fY25tMTZWaHFQYW5jWmxIRHN5aVU1VnRmU2NzUk95WnM0X3c4OTE4UXRXaFV6UEhkYWpwWFBRR0lUVVhhZFRUT3dpYWlETnNMZTI5Vi1UT2psR01pcjdXamtlUWF0RUVGUQ?oc=5",
+    "title": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano - Vatican News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGpObFUtY3Fubm9EVDVwTnZBdFNqbUkyeDUtOWxBQk5qSHJqSmtVOUpOS05MdHpYbEhLblJJUnFvTW5fNWNmUXRpZTRqX0pqeXVwWHplSXFyajVvajNZcDVQaHRoSnlIM1lUdUhmc052MWZmNlFvRlZQTGNrRjdDbjZlbUhPRFpld0JXRVBGYU1zM1RoeTFYdnd5TjREVDFL?oc=5",
     "source": "Vatican News",
-    "ts": 1798250160
+    "ts": 1798297905
    },
    {
-    "title": "Português detido na Galiza por conduzir seis quilómetros alcoolizado e em contramão - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUhicjZVcjc0clNSVFB6MHBZSTBZbFoySWU5R0pnbEp6Q2NYT0NRendzLWE5UDQtdlhwVUVZbWdpT0QtbnhaWlVUbW9zR2dhVWhYVUwyaGwyTVg0OW9jZjZsRE95akt5VzEzMl9rUjRxT1NVMjFoMnlXLWJ1ZXhsZUxBcXlzaE1XV0U2MVhLQjZyWEI3ZlFtNDBOQ0VBVnFWYndZeV9fR2Zsbm9RRmdKQUhRQVVscFNxRzdtQTdYV0vSAbQBQVVfeXFMUHFndDZidnZIY2haaF81SUFoQi1tVG1idG9WcFNhaFVXU0hQNE1HQWNwbUU0WXhGVjRhSnNDMVMzTEFMbTZuMTRZV0RjbElDMUQ4bGlvY1lsQjZHNmZjaXdDc0JwU0ljYWRxaklhaXUwamQ5emV1S0VTN1lIOVh0OXZSSTZodExRRXZxanpfOGtwQm94RUFvYXZOTG0yejM4ZkZINmlianJBc0FCZmwxR25JZldK?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1798234560
+    "title": "Hezbollah interrompe trégua de Natal e bloqueia o aeroporto de Beirute (veja imagens) - LUSA",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZUttT3JoalEwRmo4RktOUHBYZUExdi1LMkZ4cDZhQ1RKa0JNLWFRTkVWOHlHRnlWMW5UWnh4N1Jub0Q1bHFaSHVpa1lxUG1Hb1ZtMTJkNzZHbTVsWHl2Nzd1OHVHeDIxTWt0ODU4WGVNUjVSS0REUlZXRHhpRXBuT2FQNFRSSGJpVnZ0NjBoeVg4bFV3YU9YcC1wdXAyN3UwdmlscGhCeFVRaWtUWTdldTVFQUwxMlFrNW9fUUNINE5RRmZFMGZmTWk0UQ?oc=5",
+    "source": "LUSA",
+    "ts": 1798296720
    },
    {
-    "title": "Construção da fábrica europeia da BYD suspensa por más condições - Observador",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTTB2SHFqTlNhc1hyb3RIX0NMY0FSbUJzSExaUzdWc0NVVWJGTG9LdnFnbU9qdlJTNHExUGJhNUtrbkE4RFlCVEZhSVlOWGhGVVAtMlFyUjlMZUlqOXlFWUhvdTA5bkEtbEU5aEN2ZDNSVDFGOTkyLUg2UVlSM3ZvRDc0TGw5S3dlVTJfZ0JmZ29GNDhGVGozSTdrMzF1NHM?oc=5",
-    "source": "Observador",
-    "ts": 1798232220
+    "title": "Navio de guerra dos EUA avistado ao largo de Cuba - Público",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWlnNk9VOGJFUG9uS1V4dlZtTk96SDNwcjZnU3k4UG04aGI2V1czMG5BUVMwTGh1ZC1Lclc4ek94ZnNkUGFhOFdxdDUyTU9ER2ptODA4YnhSQWNWUW1kSE9JR1E1MnpJeUZXTV9LT1ktY2VJM3IyS245cTkxSVZXbDhTcllJN2lIRzV0czZzM3hPd2lCVzZJ?oc=5",
+    "source": "Público",
+    "ts": 1798293620
+   },
+   {
+    "title": "Zohran Mamdani completa um ano de “socialismo do esgoto” em Nova Iorque - Público",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT3Y5eGYtNGpqNE11cDFMWXVDWnhvRW0zVjdtZlllXzRsX1BRVm5xQ1VPaXZpRzNyVnFrWHNYcW0xeFQ1WThlUGlDcnB6Q3htRk9OX3B1M1hnd2IzN19uUDFsbFN6c1lxcGRqQTNUMnFISjhzYVRrWTRPSHV6RGxDamZ5eFo2RFZMcDY5cUlZeC02N2RVbVlrQkJ3SG9qdTRwZVJYemtLc1hFMUQxZ2E2ZkViOA?oc=5",
+    "source": "Público",
+    "ts": 1798287113
    }
   ]
  }
