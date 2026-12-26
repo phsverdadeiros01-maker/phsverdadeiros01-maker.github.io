@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-26T00:00:11Z",
+ "atualizado_em": "2026-12-26T08:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-26T00:00:11Z",
+  "atualizado_em": "2026-12-26T08:00:11Z",
   "dias": [
    {
     "data": "2026-12-26",
@@ -1509,6 +1509,12 @@
   ],
   "esposende": [
    {
+    "title": "Boletim Unidade Pastoral Esposende Sul - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YSzh6M3hRNFFDeFhLTFBmb1pOdkN2OVVDV1J2YTFKY2hhT3Zvem10OGtzQnZfdnVyblVvZ1BQYkdYT09GY2YtUW00TE1lSmc4Zks5c04tb3dzTWZJXzdfM2F4YlJXVFhsa0RCeG9tZWNWc2VTSXdOMUtvWQ?oc=5",
+    "source": "TV Esposende",
+    "ts": 1798271681
+   },
+   {
     "title": "Município de Esposende integra Rede Portuguesa Saber Fazer e reforça valorização das artes e ofícios tradicionais - Correio do Minho",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQekwtc2hON0l0LUhidFBNQmdETUpBd29mOWpDY29oZkgxOG1ZYXo4SnlJNTdNOGRzai10ME1wLTNsSVg5NXZSSERqYTBWZzJTYmptZ0RPSWZXUnlPTWdUc21hSFBSNW1TVGllX0QyMzRSRUluQU9aTHRFNTZXTlI5QlJQVjNjM0NjZ0M5ajJFVGVIS2M3X0tkcDllSFlGSzIta3hNUHJrYVdwY21BQjVYVndyVEJuRUIxVGlGclZHaXJPNjZla2JZRjdaUGJYXzBDSTVtTm93QnFRUVFDM0RNRXBpZF8tNEh0d3ow?oc=5",
     "source": "Correio do Minho",
@@ -1537,12 +1543,6 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ONVFyVFFTSGxfX3lKeTZLZjlHVVhZRXZoWi1ZVTNXMlVod3Zob0hUZHBmWXg3UHBwczB6TG1mcHhVc0RqajZ0Ylk3M0tmNmhnSWRnd1FnVWMzMlkwczIzZHZ5Q0VSWHY1QnhleEhIOHVPcFRUY1JZ?oc=5",
     "source": "O MINHO",
     "ts": 1798111200
-   },
-   {
-    "title": "Jogos em Direto - AD Ninense vs Esposende - Jornal Record - Record",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXzA5LWlhb0JqYTdubmhaR0pCWk15UnlNcmRsTlduc3dyMDJTMGtDWl9OWFNTQmVLQnBnclJSelo4aTg1aFA0ZkNGM3NQbFp5cEtOdUxIeVRFbXIxMmVwS1J3cUJBVDJQS1NURFoydE83SWgwc01SREVYWlpUVkRGQ1k5Qkl1am5wUnc?oc=5",
-    "source": "Record",
-    "ts": 1798106329
    }
   ],
   "mundo": [
@@ -1550,7 +1550,13 @@
     "title": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho - Vatican News",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWRENFhPOU9oNHBHRlVYYUJZWjBTTjNxd04zYWFMdVFwYS1ocDRfMUtIUUlmaXpQd3FVQkV5QURjT2tCbVJzSk4xWHE3bE01R2dGOC1fY25tMTZWaHFQYW5jWmxIRHN5aVU1VnRmU2NzUk95WnM0X3c4OTE4UXRXaFV6UEhkYWpwWFBRR0lUVVhhZFRUT3dpYWlETnNMZTI5Vi1UT2psR01pcjdXamtlUWF0RUVGUQ?oc=5",
     "source": "Vatican News",
-    "ts": 1798239129
+    "ts": 1798250160
+   },
+   {
+    "title": "Português detido na Galiza por conduzir seis quilómetros alcoolizado e em contramão - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUhicjZVcjc0clNSVFB6MHBZSTBZbFoySWU5R0pnbEp6Q2NYT0NRendzLWE5UDQtdlhwVUVZbWdpT0QtbnhaWlVUbW9zR2dhVWhYVUwyaGwyTVg0OW9jZjZsRE95akt5VzEzMl9rUjRxT1NVMjFoMnlXLWJ1ZXhsZUxBcXlzaE1XV0U2MVhLQjZyWEI3ZlFtNDBOQ0VBVnFWYndZeV9fR2Zsbm9RRmdKQUhRQVVscFNxRzdtQTdYV0vSAbQBQVVfeXFMUHFndDZidnZIY2haaF81SUFoQi1tVG1idG9WcFNhaFVXU0hQNE1HQWNwbUU0WXhGVjRhSnNDMVMzTEFMbTZuMTRZV0RjbElDMUQ4bGlvY1lsQjZHNmZjaXdDc0JwU0ljYWRxaklhaXUwamQ5emV1S0VTN1lIOVh0OXZSSTZodExRRXZxanpfOGtwQm94RUFvYXZOTG0yejM4ZkZINmlianJBc0FCZmwxR25JZldK?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1798234560
    },
    {
     "title": "Trump ataca democratas e imigrantes: \"Roubam, assassinam e matam\" - Notícias ao Minuto",
@@ -1559,9 +1565,9 @@
     "ts": 1798229760
    },
    {
-    "title": "Austrália continental regista primeiro \"Natal branco\" em 20 anos - SAPO",
+    "title": "Austrália continental regista primeiro \"Natal branco\" em 20 anos - LUSA",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUkdpdl9PU3o1TzVPTEc1QVdneTNSNVd5SjVSNmNZT2ltWURyNG8wNEZaQ2ppeEtOYjdEWlJVZmg0dUQtTm50aFNGY1NkeUJmQU9UTmY0UjYyQWZWSWx0a1ByYzlwY2tCU0I3d1AtVldCcjk2bHl6ZDNkdjhBdklpTnBDZEZSVjQ4MVlTeW9tUi1Sb1VXRHI0cVJIUG1DOFJtb3RDRHF1dl8ySlQ0WXlj?oc=5",
-    "source": "SAPO",
+    "source": "LUSA",
     "ts": 1798219560
    },
    {
@@ -1569,12 +1575,6 @@
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZTM5WEM5VThoOWF5R3ladlh0dFhsUHhCc0dHdlpjcUFnTU5xVjUwSFZudktJQy16dFFhU3BHSTZ3WXRVM1JkdWJMdWNLcmlXVDV5WC0wMGRvamp4RVd2dmpnUXZ6WnB1djBSb2tmNUlZZDAtaDZjUGVwd0NZeUdXdGpyVmw0VXUtbXF5VUtlR1lEQWY5Qzl6WXRFZWhoTFlxdXk5LTk2aUJDckl5LXl6bVNkRmZlUF92NEpMRUhfaHc1bWZ4TTlVOVRVWC1Ia0gyZGQ3NXVEN0RKb3hNRHk5MWVlOVlFcElZWGZzTHR4T3BrVlRBVHJjaw?oc=5",
     "source": "Observador",
     "ts": 1798215900
-   },
-   {
-    "title": "Governo da AfD na Saxónia-Anhalt nomeia condenado por agressão para chefe de gabinete da Justiça - Diário de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR2tBcUxtZTUwRktzUERLNW5nM3BjTXh6ZnFyTVFneUJKUmU2R1RGLVlsM2VRaTBzMEJCLXVEWVI4NDk2bEc2eWNHeEF6VEpfSlR3UlBTZ0VIbXV2N3d2cW1Za3p0R29mRHA5UHZPVVZBdFBTVmpCRUp6enctOWZFWDJmTlhhUlloX2lXSTlTN2dHZ3BfUUl6SVUycXB6UzFrdXliem9aS2xWMTRRRUZ6UUs0Qk5fOFpOOHplMzhuLWNGSG8?oc=5",
-    "source": "Diário de Notícias",
-    "ts": 1798209977
    }
   ]
  }
