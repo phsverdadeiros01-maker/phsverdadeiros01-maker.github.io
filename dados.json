@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-27T00:00:11Z",
+ "atualizado_em": "2026-12-27T08:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-27T00:00:11Z",
+  "atualizado_em": "2026-12-27T08:00:11Z",
   "dias": [
    {
     "data": "2026-12-27",
@@ -1471,10 +1471,16 @@
  "noticias": {
   "barcelos": [
    {
-    "title": "Barcelos: Incêndio destrói casa e desaloja família em Lijó",
-    "link": "https://e24.pt/incendio-destroi-casa-desaloja-familia-lijo-barcelos/",
-    "source": "E24",
-    "ts": 1798328233
+    "title": "Previsão do tempo hoje para Barcelos (AM): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens - G1",
+    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWnNNMzVZbjJTcV9KTjk2NlBzZ1QzTV9HYnp5ai0yakRPZHBoei1rM3llS2RWY0l2c2poSmR3Z0pNR1lqX0ZJWGpxMU9yRDVzME9yREltUUFLdWRVam9oRjhUQTFHdmhobDVwMGFQZjhyZ2JIeFNOYTlnN0k3aHdRa1NoTEdYY1JnN015OTMtS0NsY0M0WXNDMkdObnJfUk1melVQTUNSMUtEX0pjWW9keWhCUkVGSDBaUF9pWFpfcFZEYzZiaWpnNDB6dFRua1ZGandmaTZNQ1JKdkJHcW9pd0ZmWm03U3hQb2hXZ1VoTXpzeUhvMWxscGM3TnRmUFpaZUZaOEVsRzFrdU1sWkFvSEpqVndMWFFDeDlFQzJfMmlWVG90czdiRtIBtwJBVV95cUxOMFNvWGVzZkZwOGx3NEtHbFNJUEVvUE45LVJYanlzZzIwdE13aTFWbFg3ZHJIYjFleGpEWEFxcGgtVGh2R21QYlhLcTZ1bUxjeUFXZ1oyUEk4WXYyN19RWkFlcjItUUFldUFRRzlxd2dPLTM2RXF1M1V6MXNRRTVJWXlkVy1RLTBDeW1lQlhfQnk3Zm5BS2l5dVI0bmlWb1FQQVlINGttX3EzTFYwWmNnTWxLMU9Fb2lpTExFeEpHM1Brci1NSUp2VUk1T0xwNEZOSmtfb0VURW90d2NNS2JSTENZTTVMNVNQOEFCOTBLNVozQkwzS0hQaW94V2JEWThqal9ROGtHeEdLZDM1eFdyODAyX2ZjdTBhZlhKVFA0OGJPZ1d2UkcyX0V0dHFLZmwweWd0amhMbw?oc=5",
+    "source": "G1",
+    "ts": 1798344159
+   },
+   {
+    "title": "Incêndio destrói habitação em Barcelos e deixa família desalojada - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0N1a2tJREo1Y3NHTmZXLTRSNmZiMDZTclBHZUtjRDk0MVg3ZUtDVnkzVGtjMEptOUVKLU9ZN3lxMnFGcmRBSWdkWU1sbEJwMjR1Vll1bF90dTJubWphRGVhdFZySWpUOEdVVTcwQ2lITV9Ka1h2N25QUTlldnRNeDNCbmJsT0tZTURpVjRJRVpKQkRVREllWVNPWFhHemRpZkhJNTdCMNIBnAFBVV95cUxPeTFsS3VqNUVKN2M5aTN0MzRrelBwUFhKeExUNlktZUMxa1ZmUEZUcUtoUHJ0ODBLQ29VNHd4T25HdkJJbTZvcmlRMVExR0xHa1FRVUtHVnVnN3ZPSXd5MzR4MjhsN044SmlNR2RPV3l1NnFlNWd0b0JRLVhYYjRGX1Q4RUVkMWtCdGgyRk9UWFJ2NjlWN04yS2s0ZS0?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1798330680
    },
    {
     "title": "Dois javalis atropelados provocam acidente com dois carros na saída da A11 para Barcelos - Correio da Manhã",
@@ -1499,12 +1505,6 @@
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vR2tvUTJaVXU1ZXk2a2stelB1bXVFdnZEVVFJUzhOVkxQNC1NaG9LYVJJaXVySlExRlZMTGZ4OU51WDlzb2NJME03emlUbkZtWmIwU05pZVBBYVA4Q01KNHJEVzBvVlFicmNpbE9zLVVtWXc?oc=5",
     "source": "O MINHO",
     "ts": 1798220760
-   },
-   {
-    "title": "É de Barcelos a primeira bebé a nascer no Hospital de Braga no dia de Natal - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3FhYmlOM3lkanlmaEVxOTZGWmIyR3FFdDNuTXJpYU1Dc09xb0FtSFJOektsVm5sSU55Ukg5Zk1xTDdSYVRkNXA1UXpMSHhCYjduaWxwY05JRzNjd3JXZVh1cWU5RFd1Y1hGLWtueTZqM21GZlZra3ZNVEtKbE9Fa21MRGw1MTNveGJwd20yQWJKQkhYVWFhUUZ3?oc=5",
-    "source": "O MINHO",
-    "ts": 1798203180
    }
   ],
   "esposende": [
@@ -1547,34 +1547,34 @@
   ],
   "mundo": [
    {
-    "title": "Navio de guerra dos EUA avistado ao largo de Cuba - Público",
+    "title": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano - Vatican News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGpObFUtY3Fubm9EVDVwTnZBdFNqbUkyeDUtOWxBQk5qSHJqSmtVOUpOS05MdHpYbEhLblJJUnFvTW5fNWNmUXRpZTRqX0pqeXVwWHplSXFyajVvajNZcDVQaHRoSnlIM1lUdUhmc052MWZmNlFvRlZQTGNrRjdDbjZlbUhPRFpld0JXRVBGYU1zM1RoeTFYdnd5TjREVDFL?oc=5",
+    "source": "Vatican News",
+    "ts": 1798336560
+   },
+   {
+    "title": "Tensão em Cuba: avistado navio de guerra dos EUA na costa, aviões de reabastecimento na Florida - Público",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWlnNk9VOGJFUG9uS1V4dlZtTk96SDNwcjZnU3k4UG04aGI2V1czMG5BUVMwTGh1ZC1Lclc4ek94ZnNkUGFhOFdxdDUyTU9ER2ptODA4YnhSQWNWUW1kSE9JR1E1MnpJeUZXTV9LT1ktY2VJM3IyS245cTkxSVZXbDhTcllJN2lIRzV0czZzM3hPd2lCVzZJ?oc=5",
     "source": "Público",
     "ts": 1798326805
    },
    {
-    "title": "Homem formalmente acusado de ter atirado bebés gémeas pela janela em Paris - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWYza20wQlNKT0x4amJxMl9fb0ctZ2hHTTJpVHpCTjU1dmxmLWVjVWgzbjg1X282NVJYT2VYbkpUYnVyN09lYjBkY2p3Z291bXRzTmwxVlRBeHZHandPNGoxM29qM0l3SFl5TmJCZXZGaHU4QTA5SU5aYlZzRE1qbzhtMndDdklsS3FYWkh5a1lUVmhpOUp0aHJBTENPbURrZ3hkbWRLNThfSDlFdHUyeTE1MNIBpwFBVV95cUxPeExNNUZzT0cyZzFXU3lZTzlPemp5dlI4VFBjTFV6YUpyemxZN0N4ZkNqV0U5ZmlWMlBMR0JqOEx2a3JXTmF2Y2NKZEVxV3E1RENieXV0TlU3ZUpCdDEyNkRqdjVDdzBKdnFibXRpUS1TNFBwdVJhQzFBSnpoQ2lmMWZkQjc1VXJBVU5KQm95SVh3RXRCeGl4YVBhcmxrRUozZ1hDN2RFRQ?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1798320300
-   },
-   {
-    "title": "Sinal de GPS de mais de 2000 voos britânicos pirateado: Rússia é a principal suspeita - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdTMyQUcxRDZaQ1VBcGlfaXBRR3c1SmtCRFR2WUE2N2RnQzlORm1Ud2RuM0x1eml4Yy00RnV0cXc2ZEFLS2UyN3RmeUJTeWpRQkJQNWpZZV9pWi1RZTR1MkhqNUI2OGFvSGZDVVg1VUJLZE4tVUljYTktalpUMGJ6R2t6ZFFabTRQUW5MN1lTdEZYQzdPa2VoUmFGcGtST25sajl5bndMMGdpTGF6czhNM2ROemlVanpWVmhQMVRYSTNKeGdrUUtlXy1VTjJTNWprRUN1anRfTkFQSGJnaFo3cDE4RXpTcm10?oc=5",
+    "title": "Polónia denuncia violação do seu espaço aéreo por drone russo - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd2ltUTI3UC1LQ0pMRGNVUEt5VnJOLVVtdVFUZkJONHY4MjluUTJJVmpER2JnTkVjVG56U0NDbkxva0FCUHdWUFZFeHV1eTNPQVd3STBlX0R3TlNjT04wNXZnRHNXX3Fja1FGN21GY00zdGM1NDd0Z1p6Y3Q0LVc5aEVSQmhEZm1VVU9wdXlDbXkxWmxoR3pwcGk1bnNkWkZrLTFRN2VkaU9scW41?oc=5",
     "source": "Expresso",
-    "ts": 1798318611
+    "ts": 1798323941
    },
    {
-    "title": "Zelensky apela a \"desescalada\" e alerta para possível grande ataque russo até ao final do ano - RTP",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMWZGN3o0eGt1ejgtVkdiWi1OOERFZGJrcE1QWGw5MDVzSUdiTVNOY0M0eGxwUGJUcElaM0NDY3VIS0JWNWppNFJKWWZLNDA1ZmRvaWdWck1nMy12dVdxbnplWVYxbGM4TWhHcW5JZlNacXpHd2wwckp1RVcxdWJxak1YRkRmRTRhaURIWHlFcnlsd0U4azk5NUs0VGRJWW1seFp3STlNX0hxa2Zid1VyX0pCQ3RHVGNrcldaQ1NvTVRGc1hsakhicjRQb0dNSHM?oc=5",
-    "source": "RTP",
-    "ts": 1798318462
-   },
-   {
-    "title": "Dez anos de Guterres na ONU: um secretário-geral que ficou aquém - Público",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2toSlNNaUF1d1ZIMGlRbnU2QkQ1OUQxZU1NaVN1NFJ4VU41TVptLUg1NUp6eGhmZENaTFd5U0VBaFgtMHk5V2x5dXVNYVdOSGNwVVU2YmVqSmZDZmpHRGlLSUM2Z0k0UzR3QmRPcUlQWVliaURCalFIY1hlcVRjVnIzeEhuY1BmYTRucm11WXdkUE9rT3VUYmlaMHhDWkNWRmVTUkJhdFI?oc=5",
+    "title": "Timothy Garton Ash: “Ser europeu hoje é estar em casa no estrangeiro” - Público",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLTcxVjZUU1NWQy1fTHMzejVHTHYtR3FFcXowM3U0QjBBTXVYNzdVazBLdjlqaUpSWk5TcnNiUUJfOVpDS3psdE5Fa0hERGh0ejhLUEo0ZFQ2RXl1Q1o0ejd2UDAtR2t3SEdrTDNiQmpBZWZuYkZlMkZCTHNUUUhWWUJBZkpnSWNsUEZqMGI4NVJhTkFPUmxPU3FwMkRMMko3TVg4RTBxY1B6Umd0WmF1OC1Sb1B6SHhiREpqdGdyQQ?oc=5",
     "source": "Público",
-    "ts": 1798316100
+    "ts": 1798320600
+   },
+   {
+    "title": "Perfumes para Ventura e o Tutankhamon. Ofertas aos deputados - Observador",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcXUxUFloUm1RNDlDaTBXbmZoazZrNXpIb1g1SWtuaTZtS1FySlA2MjFOQ2F0cnZEa0ExQmV4dFNuRm5ONFhjWEdhSjRPRmxMSDFFTEJqZWZock9ZZVdBY05oZkFRazk2bUYxV3puNU5VOVR0S0xxY3J5ZzlrbkdxcWJ0TVFNZWU5ZDgyQU4tY1ZVMk1BaWtvZ1IyUDBFN2x5MlIxMUozN08tNXdxSHNuRFc1a2c5TURXT0hEZ1BLLV9YYmlQdDRwSENMRlR4YXBtdmI2LUJ6b2JwdkR1?oc=5",
+    "source": "Observador",
+    "ts": 1798319040
    }
   ]
  }
