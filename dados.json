@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-27T12:00:11Z",
+ "atualizado_em": "2026-12-27T18:00:11Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-27T12:00:11Z",
+  "atualizado_em": "2026-12-27T18:00:11Z",
   "dias": [
    {
     "data": "2026-12-27",
@@ -1632,16 +1632,28 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Arouca aponta à vitória em Barcelos",
+    "link": "https://ominho.pt/arouca-aponta-a-vitoria-em-barcelos/",
+    "source": "O MINHO",
+    "ts": 1798393191
+   },
+   {
+    "title": "Gil Vicente FC recebe FC Arouca nesta segunda-feira - | Radio Barcelos",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXFRdmZiT2tDVDZvVVZmRnVUQTdfS3BQbDV5T3M0R1B5cVltT3BMMUFuYW5YSmdPaU9yaWhiMm54UUxqSjhGZjNYQk5TQS02WXZJV29faEhhZ2ZYeG95dTRFSDl3Q2Z1Wm1XMEdJaERKMmdWVUVSb2pndkdhUUVoZWNXRWxHQQ?oc=5",
+    "source": "| Radio Barcelos",
+    "ts": 1798390036
+   },
+   {
+    "title": "Vítor Severino elogia «riqueza tática» da Liga e quer «mancha amarela» em Barcelos - SAPO Mag",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVERIRlVWaGRRWkdIY2VnbnFJWWJlWVlxWXV2SEF5ai1OMFk2OGlMSV9SN1pmWGk0VEdtZm9hYmI3Wk1VWXlzN00zcjY5Zm56VE15UzAyNzdvU2lvYzdTRVhfNWF6S1Iyck5OZlB3TjJRc1BWM25HOW82TzQyZVF3MWdGdEMwZzJVeEtXSUlsblpValJnQUxYQ3pTcld6cWlPZktKSVlEcWRFSHU3Zi1sbEZVLVdSTzN3bDNrMTMzMDlXX3U4?oc=5",
+    "source": "SAPO Mag",
+    "ts": 1798386180
+   },
+   {
     "title": "Família fica desalojada em incêndio em Barcelos - TSF",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1Q4ZHFTY0dCZnNIUHpXSHR2ZjF5SktfOXlWMGU4cWdZVERwSEZIZFJkRnpZQTRGX1JnWXpZT3J3dWEwYWtaYTY4VzcwQWJNZEhSaTBsbjVhTENCeXMxc0JWbTlKQzVpSmZLaC1PVXlaZHpVSjhTZ3JYeGJWNkhIVFNLWG44dExoZWNKNnJBZ3FUR0FpeVRj0gGGAUFVX3lxTFBsTElMcnA1bkJTVXRLM3o0M1lTTm9Rd3hTY2doYXVGLXV0Q2FoYTVlLTFHclpOMGRMTUt4ZkotbWo0WmpHTmV3QUdRTVBBVXV1elJQV0YtSUhxT2NuZWgxN19DY0lJTTdvLVpPYWtiU2dfYUJqeWxjLU8yOWI5cXhMbzJzdy1n?oc=5",
     "source": "TSF",
     "ts": 1798368780
-   },
-   {
-    "title": "Previsão do tempo hoje para Barcelos (AM): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens - G1",
-    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWnNNMzVZbjJTcV9KTjk2NlBzZ1QzTV9HYnp5ai0yakRPZHBoei1rM3llS2RWY0l2c2poSmR3Z0pNR1lqX0ZJWGpxMU9yRDVzME9yREltUUFLdWRVam9oRjhUQTFHdmhobDVwMGFQZjhyZ2JIeFNOYTlnN0k3aHdRa1NoTEdYY1JnN015OTMtS0NsY0M0WXNDMkdObnJfUk1melVQTUNSMUtEX0pjWW9keWhCUkVGSDBaUF9pWFpfcFZEYzZiaWpnNDB6dFRua1ZGandmaTZNQ1JKdkJHcW9pd0ZmWm03U3hQb2hXZ1VoTXpzeUhvMWxscGM3TnRmUFpaZUZaOEVsRzFrdU1sWkFvSEpqVndMWFFDeDlFQzJfMmlWVG90czdiRtIBtwJBVV95cUxOMFNvWGVzZkZwOGx3NEtHbFNJUEVvUE45LVJYanlzZzIwdE13aTFWbFg3ZHJIYjFleGpEWEFxcGgtVGh2R21QYlhLcTZ1bUxjeUFXZ1oyUEk4WXYyN19RWkFlcjItUUFldUFRRzlxd2dPLTM2RXF1M1V6MXNRRTVJWXlkVy1RLTBDeW1lQlhfQnk3Zm5BS2l5dVI0bmlWb1FQQVlINGttX3EzTFYwWmNnTWxLMU9Fb2lpTExFeEpHM1Brci1NSUp2VUk1T0xwNEZOSmtfb0VURW90d2NNS2JSTENZTTVMNVNQOEFCOTBLNVozQkwzS0hQaW94V2JEWThqal9ROGtHeEdLZDM1eFdyODAyX2ZjdTBhZlhKVFA0OGJPZ1d2UkcyX0V0dHFLZmwweWd0amhMbw?oc=5",
-    "source": "G1",
-    "ts": 1798344159
    },
    {
     "title": "Dois javalis atropelados provocam acidente com dois carros na saída da A11 para Barcelos - Correio da Manhã",
@@ -1654,18 +1666,6 @@
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEZW1lYjN0SjhtY2J4NEVocThqUHp4dVg4Z1VodFNpcUpFRWxYR2RwVEUtMUEzd0N4R0tEaGo4ZWpNR3RBZnhLTFhVdnZRM0tzZjZyeF9mbTNyU1NqOEt0eGNDdUFEU05rNy05LWtHRlZVSjUyYjg2Mzd2dkp5Y0U?oc=5",
     "source": "O MINHO",
     "ts": 1798307700
-   },
-   {
-    "title": "Carro incendeia-se na A11 e condiciona trânsito entre Braga e Barcelos - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1Jza2tKanEwem5aWXRwTnI3cUJTOEVlZ1MzNkpXNmIxTDFqREVGVm96d2oyY0JVOGU3ODNNRXBUckpJYkw1bUpPckdDeThCX2xPUWRURGZab1VNaFVGV0ZhU3NJcWdHSVZtWXJobkgyYUhKYnVXazhtYXpyeXdwQmxPcTU3ejhfMzhCUEQ3a09fYllKZXlGbXJ3YmUwREh0TFJvcnBJMWVBZFBDekFqb9IBqwFBVV95cUxPNDdGZEh1cHVnNUtEeUpGUTB0Q2wzdU1mR0R6eGxOLXlyUlYtdW1aMVhKWGp2UUJZVG9IU0lqN0I3c21QbG4zZlZuZDdQbGdRUUpIYkZDTkxwSUlCNmYyNnBoVnA5RWlDaDNvRDVaeC0xX3ZRZlVDZm1lbUxpZ3ZhWHlsU2NydWU4NFdlVkRwSU5hcU5MR21NUU5DNjNVekRmb1B3RjdsT1F2bzA?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1798299660
-   },
-   {
-    "title": "Barcelos: Dois feridos após despiste em rotunda - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vR2tvUTJaVXU1ZXk2a2stelB1bXVFdnZEVVFJUzhOVkxQNC1NaG9LYVJJaXVySlExRlZMTGZ4OU51WDlzb2NJME03emlUbkZtWmIwU05pZVBBYVA4Q01KNHJEVzBvVlFicmNpbE9zLVVtWXc?oc=5",
-    "source": "O MINHO",
-    "ts": 1798220760
    }
   ],
   "esposende": [
@@ -1708,34 +1708,34 @@
   ],
   "mundo": [
    {
-    "title": "Trump pondera atacar Cuba e enfrenta resistência no Congresso - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY256Q3ZReXJuMjM5dTBoTnZ5dWRqT2xqYWJ5cEJac0s4Um1UZUlPbDNpekJvQXlfY1RCTHUzZnhSWk1ORmxEV3hmM1ZSTXV4TnBFQU10NGNWaXN2d2ZYb3Fua21ZSE5LTU9rXzFoZGliQjJIb3d3d05hdjFQSF9HSVBVNFh0bG5Qa3RCZ0otbEhNU3l3MEY3MmxRZk1LMjVRQkRTQnd4dWZ1Q0drbWt6ZVBlcExlUQ?oc=5",
-    "source": "Expresso",
-    "ts": 1798366564
+    "title": "Cuba: Trump enfrenta resistência do Congresso e não convence nem alguns republicanos - Público",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS1RxWklNZ3Q0azVKV25zbEVvTmpBUjNrczVPTy0xSkRsaEpiNXM4T3h2YVpBeFFJUm5uYjVQLVFIOXFjZUFsZm91elZOMjdvWXZzVUJlVFpYbXpBODM5MjRfaVo2RW1wcXE3OUowbU9UUUtDWkNRZWxXRzVWQnh5YWV3YXBJNVJBU0lqeEswNVN4aGI1NEhibTh1OVU1bWxfd05kQ09yWFl3TUZYQ0lwUW9JellQbmEwbEhqdDhtNWw?oc=5",
+    "source": "Público",
+    "ts": 1798387184
+   },
+   {
+    "title": "Rússia anuncia conquista de três cidades na Ucrânia após fim do cessar-fogo - Diário de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWROekt2VVNGVWZMTDlLYlZlRWpzUmNRbzZyTGFFb0lDS2JGRHdLLTkxZ2ZHYm13cWFkcHZ0TlZFeHNNRHpjb1k2NXluaTQ3QjN5WVo3OVNyRVBIWlBIa1VrNWRzQmhpc1FWRjRycWhWczdWUHllN2lsa1YtTWNGcjJ0QjEzUDRNMGNZN0lwdUJjTWlHTklmUTdzbDdYelh1TVp6bjV3?oc=5",
+    "source": "Diário de Notícias",
+    "ts": 1798372310
+   },
+   {
+    "title": "Polónia investiga queda de suspeito drone russo sem riscos detectados - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVNCNVpZLW4xUzBTX1RjWjlZdms1d1RlVk9pemh5QzBESEYyU2E0eVJfUGNCSFBhTC1Wem9FZVdtMUZvODVZbVI2ckxGTE1EVnRSWDhrdkVCQ2Vmd1RhV2tXbGNFNExkck1sN0duZGlfU0tTMFRIX1RvcFRyWWlremh4Ykh4QlBMT0thcEVqV252QTF3UkJ2elJLdXdVWDBEa3EyWm5tbw?oc=5",
+    "source": "Euronews.com",
+    "ts": 1798367410
+   },
+   {
+    "title": "Israel. Mais de 30 polícias feridos e 100 manifestantes detidos em protesto pró-Netanyahu - RTP",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHlxdTBLOWIzVUVyNktNUk0tX0U0Z243d042SzA5TVQ3b05EM2Q0NEh4bzdlNGlXanFWbUFhSDRqaTVnTW56UTh6MGJBWlNFWVZ3WFV0RkRSbDNVcGJRYVFfWERkaWpRM3piRzg3QjBiX1NUSkNFc3hSN3dQRl9fcmE1ZmlWOXh5WlBncW5OZ3JHSUQ5Y3l5TmlfNGFodERlOEVWbFRRTGtpbXFnTDhQbVNpa0ptSzVRc014eHgzWDU4RVc3cEgwZnFVZw?oc=5",
+    "source": "RTP",
+    "ts": 1798363564
    },
    {
     "title": "Cuba: uma questão de sobrevivência - Público",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2lUSVNzQVBwbDhwWlZ4d0Z3NHp2VlhJelhBUGRRRTljbEl2WUYzV1F2OUVzUVkwU2VoLVYtb1BqUnJ0NkZnaS1QZkc0ZHZ1bU1vaGdEMjRwYjJBTHZRWXFOcGF1VEVtcVpsLUpleG13QzdNVUxMYl9WenJrYjExNzBnYnFuZVVUNWc?oc=5",
     "source": "Público",
     "ts": 1798358700
-   },
-   {
-    "title": "A Sérvia à procura de “restaurar a dignidade” como país - Público",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQzlYU2tQb01WbzZVZDNOTTJRRTRkazVqSUZPdjFQLUQ5SmhTaUZqd1JucjJRRm5XOHRTdWEyWUZZcjAwVGpHUERXYTVUR2RKam9Vcmx3UVd6dU1VSU5Mb1M2eHJGX3J6akhfY2tRV0tNMUJnUUp2ZDhGTzhmT0RrN2FTU2ZzMlllSVNVMEZKRmJMSVVzRnpzWUJER2ZPcGs?oc=5",
-    "source": "Público",
-    "ts": 1798357140
-   },
-   {
-    "title": "Hezbollah confirma morte de chefe militar em ataque israelita - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFpieGdSMFlpOGxUN08wSkpDR0FSeTF0NGpSck1EWXZxMUhWbjBNQXF6ZkVvNEdXRjNEX3c3YkZaaTNqa3V1ZUc0djdtSjVQSThuMGt5aW1NenFfazRrM3c3MFktaXhSTnBvcHlGRWdvdDBZMHVZTkktRGlKTE9rT1E2V2RWdkRyOFBrdGc4aGRyd29jWVl3V1hMcEliOTBKYWNiOWV0TjRWcl9ET0dXZnEzQjFRVXBuMXhORHNqTmYxZmplVXJSd2gwQkFaY280OS1B?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1798352160
-   },
-   {
-    "title": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano - Vatican News",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGpObFUtY3Fubm9EVDVwTnZBdFNqbUkyeDUtOWxBQk5qSHJqSmtVOUpOS05MdHpYbEhLblJJUnFvTW5fNWNmUXRpZTRqX0pqeXVwWHplSXFyajVvajNZcDVQaHRoSnlIM1lUdUhmc052MWZmNlFvRlZQTGNrRjdDbjZlbUhPRFpld0JXRVBGYU1zM1RoeTFYdnd5TjREVDFL?oc=5",
-    "source": "Vatican News",
-    "ts": 1798336560
    }
   ]
  }
