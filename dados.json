@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-28T12:00:11Z",
+ "atualizado_em": "2026-12-28T18:05:19Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-28T12:00:11Z",
+  "atualizado_em": "2026-12-28T18:05:20Z",
   "dias": [
    {
     "data": "2026-12-28",
@@ -1632,6 +1632,24 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Governo consegue adjudicar cafés do Garajau e do Pico dos Barcelos - dnoticias.pt",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXFDTGVGYXc2aDcwVF9MdFZYU2FtQ0ZWSlUwWmRVbkFFY3VoQXVRZ05sZXBRZ1RfOG9VT19GclNWMjZNWDNfcEU1ZXFmcHE1c2JVa1RrVmFFUTVrUTZtM2F6ZGw1LVNmUF9hSkpZOU50bG1ISFU2cllObUtCRnFSOV9xZEQ3U3lmNUgtVDFOcEd6emV0cjlaNFlQa3IxckMzTFMyYTJFVkZqdDllVXNJ?oc=5",
+    "source": "dnoticias.pt",
+    "ts": 1798478880
+   },
+   {
+    "title": "Homem detido após agredir polícia na esquadra de Barcelos - O Amarense – Jornal",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1FBOVRKa0ppVVBPOWZ1Tm5ncnh0Ml9XMkYzLXFWaXN0eEZEQmtHRVFSemotb05fX2ZRRWdxdjhSSW9uWTNWQ0FYcl80WDBSNVJpNTZWeTFQZFRTTXByZVVINENpbjNVODdhazl2NlozRzFaRkRBZkU1dXNpWHdBcDBnYkczQQ?oc=5",
+    "source": "O Amarense – Jornal",
+    "ts": 1798472100
+   },
+   {
+    "title": "PSP detém 11 pessoas em Braga, Barcelos e Guimarães durante operação de Natal - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkVacUVQdXhlaHRVcVlLSTg3Q0ZlclpKSlROYTlsVWYtdVExbUZGemtRanlZR0IxX21VV01yaGJSdlN6ZmlZd1IzOUtfTWtsUzFvMXF1bFdWS2RkeEZ3elNvbG5CbHNDdVpDVkJIQS1iUFVYOXk1OE1WVUc2NnNYempDUExGTnVVLTl4ZU5ZZnM0Q1R0LVo2ellkY1A?oc=5",
+    "source": "Braga TV",
+    "ts": 1798466988
+   },
+   {
     "title": "Futebol: Gil Vicente recebe esta segunda-feira o Arouca em Barcelos - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Q09KNGxxdGFqVEZWVDk3dmVSd3JzbXgxWkNidllJYUhWbUo5Zy1VQmVQNG5WVi1XR3lDWWZ1Tm92RHdBWmxVRGd4d3BBOUpHbWVHakZLZmRHQUNqR3JlMlI3OA?oc=5",
     "source": "e24.pt",
@@ -1644,31 +1662,19 @@
     "ts": 1798451680
    },
    {
-    "title": "Vítor Severino promete ambição em Barcelos: \"Vamos lá com o objetivo de ganhar\" - Maisfutebol",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORmtjMklsbjlmdHBJNGFESDBCSkNrcWVpZDl1UTlMcFFSOXdNV2UwVndEODZXRVJFLXRGeE1Ga0VqN01QZTM4WGt3Q280Mm5VSlhreThiWW5FYUVHcXctT0ZaVnpsekZTbWRSd3BlX3pIRkFIUVZkaGFOay1LdWpXT2lJSTBSVWd6ZGw5dml1dU9KOWpUYlVuTHVsWHg0QUVWVzJGMFlCTE5mdmM2M3dzN1ZFd1FpZw?oc=5",
-    "source": "Maisfutebol",
-    "ts": 1798395790
-   },
-   {
-    "title": "Vê BC Barcelos Gil Vicente x Esgueira Aveiro Ecovalor em Direto Online | DAZN PT - DAZN",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2lTSkl0eC10bUZYdnVlTC1JT0JPdk10OU5NaENNY0ZtLXVRbHNzTk1YYkxzWnl3V1FBcjdXMGhVaEFRTjJldWRmdU9BNmVSODlZcVlxbzViRkRLTS1oQTEyS095bGtudXNROGpRT0RSMFRXa0NCTVVRZUU3WW1rMlVKUS14UmlSV1d4NA?oc=5",
-    "source": "DAZN",
-    "ts": 1798395158
-   },
-   {
-    "title": "Família fica desalojada em incêndio em Barcelos - TSF",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1Q4ZHFTY0dCZnNIUHpXSHR2ZjF5SktfOXlWMGU4cWdZVERwSEZIZFJkRnpZQTRGX1JnWXpZT3J3dWEwYWtaYTY4VzcwQWJNZEhSaTBsbjVhTENCeXMxc0JWbTlKQzVpSmZLaC1PVXlaZHpVSjhTZ3JYeGJWNkhIVFNLWG44dExoZWNKNnJBZ3FUR0FpeVRj0gGGAUFVX3lxTFBsTElMcnA1bkJTVXRLM3o0M1lTTm9Rd3hTY2doYXVGLXV0Q2FoYTVlLTFHclpOMGRMTUt4ZkotbWo0WmpHTmV3QUdRTVBBVXV1elJQV0YtSUhxT2NuZWgxN19DY0lJTTdvLVpPYWtiU2dfYUJqeWxjLU8yOWI5cXhMbzJzdy1n?oc=5",
-    "source": "TSF",
-    "ts": 1798368780
-   },
-   {
-    "title": "Motociclista em estado grave após colisão em Barcelos - O MINHO",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEZW1lYjN0SjhtY2J4NEVocThqUHp4dVg4Z1VodFNpcUpFRWxYR2RwVEUtMUEzd0N4R0tEaGo4ZWpNR3RBZnhLTFhVdnZRM0tzZjZyeF9mbTNyU1NqOEt0eGNDdUFEU05rNy05LWtHRlZVSjUyYjg2Mzd2dkp5Y0U?oc=5",
-    "source": "O MINHO",
-    "ts": 1798307700
+    "title": "Incêndio habitacional deixa casal e filho desalojados em Barcelos - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmY0d1AyLUZJcnBsX2tMU0hpNGExdEF0U1A4XzYwT0NrQ1RMYlVDcVhNUjNRSTdrdllCMWYtQkN1QWxQb3RVYXBMdzVfbWQ2Zm1tZmFybTVpQ0plMUh0V0lxejZHM3BCSnF0a3NhRWU5ZVlZMXpHS1dtc1Y1dG5MWEpNWERmc1hpLVJxMFVIREhTcV83VWpSV1lBTnZvV3lSSGtONno5c3k4ZGc5N2hwdXFhNUJKeWdlX2I1ZmVlRjF1ams?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1798438800
    }
   ],
   "esposende": [
+   {
+    "title": "PCP de Esposende contesta aumento da tarifa de resíduos e aponta impacto nas famílias - Braga TV",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMk9lR29YUHUzSjNLYjQwdy14X2tySHREZllqQkdlaDJKMVJjNFkyUUt4YTRVeVY2UkEyNENnLWFpMFJXTGhFZnA4UmpIYjZOWlkyZWhJNlVuNzBCSURoLUxDelUwWjB1d3FYSzRrYXhqVWNOdjUyMGxKSW1nUVF6RDFhT0xaR2M5MXFhRmFoNHFqdFBzMWZKVW1FN3VTWUhnb3M4ZkNuQWw?oc=5",
+    "source": "Braga TV",
+    "ts": 1798469311
+   },
    {
     "title": "Município de Esposende integra Rede Portuguesa Saber Fazer e reforça valorização das artes e ofícios tradicionais - LUSA",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUURwYW9rdEU3QjhtVU0xa1FhVDFYVFV2UmpIeWQ2V1Z3Mk91VUhIRXJUcjdHdmtKajRpdmhQdzBxQmRIYTRhNnNCaHUwUFJVeHdkNms5RUx0Z19vUFFBeGdIbWs0ekp3Y3RtTjhqdWxsU05MQzNQc0k5UjczeGhTbTByMGJtbmZRRFVFSFVHajdnNDd6X3E5c2VyaGFxZXljRmpVblI2ajRzeDFONjUwT1RIcVR5eEc4eVJpczZLblhqczBFTVRzbFJzNGNNOExlYWt5dkR1X1lZdTd4cEtJSzNCYkNHSGhkM2ZVNWFWT3gxUk0?oc=5",
@@ -1688,54 +1694,48 @@
     "ts": 1798406940
    },
    {
+    "title": "Projeto Sucesso para Todos envolveu mais de mil alunos na promoção do sucesso escolar em Esposende - sapo.pt",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUFI4bmRFRXdCVmV0WGl6eXM2NmdDRXhMT3BMMUlvbE1VQmhzU3BBXzZoQ3cwY24zSjRnSFdqVHpHbS0tQXFEQ1RWSVhETVZHb040MEhBcnRNZVlKN1NWZ3hpbnkwZDMyTTM3ZjNvcW9ySVdMa0FxUnBWZVNoSjFVNUxxbnB2ZU9pa1Y5Sm90Z3VsMXU1YWZDdW04RGQ5NGZfZ05vQ1hKb0lSb1lCMTMxcFBSQnJ5T0pFM0hYejlnLUtTZzQ2eEtVdW0wRkRWU3Nab1BocEhzb1pqamlFczFF?oc=5",
+    "source": "sapo.pt",
+    "ts": 1798314840
+   },
+   {
     "title": "Boletim Unidade Pastoral Esposende Centro - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tY3A2NWhEMXpWbGJkNHdUN0R4SUMtTUJuSzFSLWtTa1pDdEJmX0NHelRmclU5dzNOamV1dlZxYzlic2R0b2R2cHZBZHlQYUx5NXNTR29CNHRGak5TUHFxSHQzbmMtQ2x0U29nSWpTM2RqM0E5UnBncWw0alpRMG8?oc=5",
     "source": "TV Esposende",
     "ts": 1798271982
-   },
-   {
-    "title": "Esposende aprova orçamento de 63 milhões e duplica verbas para as juntas de freguesia - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaVNpeng0V1h0ZHRBV2JNTzNucVhVVFlYaXFBcGdsdHVyRVVjZFlnQ0F5eGpNM2tnSTItbkZ3SVdOTmhucXFiVWdiVklGUHNTYzJNNDQ1UWhKb3MyaVRQQTlJRGQtT0o3d09NQUpDZXRCQXpYYWlPRC1qcnRpTThqLWlTYTdQNXJhZXVzUDNULUg4Qk1uOU1PYV84N2I4elNwTUpLN0N1Z2w4TUt3Ty1xVnpESmQ1NUdmbElvcTJYYVlPd9IBtwFBVV95cUxOUFNiaEg4UVlmMW16czRENWJhYmZ0azkzUHN5RVpCQlRrWGo1bmIyRU9wck9iQzBlNXpVU2ZzU25ISzY3UFdicmpZalUwYkNzVzlpWGVDZDBZVE45SmxIX2ZGT1RlMWhIZHBJZkpwU1NkbVhiQVZKZVpLZG5wR1d5UFJVVmFrekRPVGw1WHp5YzUyUlpFUGVYN05vaTMxMzJsUWluSGtIblhvLUFySjdBV2ZMeVJ4UUU?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1798231380
-   },
-   {
-    "title": "Esposende integra a Rede Portuguesa Saber Fazer para valorizar as artes e ofícios tradicionais - pressnet.pt",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWpsN1l5QThCdTJuY0E3Yjc0U1IwbWg0RGlpZUZFOE5zSXhKdm1YbjVwdUNRX1RxbXVPaFRVdXlEa2hablY0bVNHTzFqYmNqNExya1FSWkFhNDVSVVpneUZldGRIYlBja3dVdU50dDd3dkU0QVpKX1U2U0thSnFrYzkyaUxKVmFVUFJWUWtGb2JCeHluNE1HLWx0T2N5VjBPaG5obG1QdmN6dEdmWUlYQUxzUkJ3NkUta0JfNjVNQXF4RFl0?oc=5",
-    "source": "pressnet.pt",
-    "ts": 1798201489
    }
   ],
   "mundo": [
+   {
+    "title": "Tanques da Guerra Fria, mísseis soviéticos e milícias populares: o que pode Cuba fazer contra os EUA? - Público",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWS1tcXN1NFpydHNKSVR5aFNRejQxS1ZnUGZFaENlLXUwanNCWGlaTDVkeHBjeGRvMlBmRzNkajBRQWVLT181ZUx1ZXVZY05MbUx2YU9nUEJVTlM3YjloTzJjZ18xVE9vRW53Y1lFWDJxc3pJazc1ZlBXcll6d0NaQmppTFpPcXJ6c2JqbUdMNnQ0T1hiOWYwTF9PMHRDWWkxa0s3RHplbEtlVnRjOTY4NUR2T1A3ZzJoRU9UajJUMA?oc=5",
+    "source": "Público",
+    "ts": 1798474458
+   },
+   {
+    "title": "\"Os EUA não têm interesse nenhum na democracia em Cuba\" - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYVktcjhRTVpyN0prdVpyMXM3aFVBNkY5MmdsMmJEWl84SmVjZlVGcjUzZ3BWclZIRmM2ZHlMcHkwQmNuTnBPQl9ERzVaMXVnSnM1MUl2dDV0R3VzeFppSWpyVlBOdmVhbjNVb3ozcWpEdnZRdG5ITmV3Tm53YlFHT2NQbWF5Qm9wVTNkQkNLRmpfN3VhUEN1dtIBjAFBVV95cUxQc3ZiQTN6dlNDXzlQNURFd3BEZHpsWDA2Wl9odlFpN2pSYTgyRHJpWDlhMTlLYjJCY1hhdXk0cDJadDBHVTNYUWU1Mjhfbmw1R05felI2VXhkYkxic0UzWTFETldJVUx4TS1JVHpIYWJzQmpvN2k2XzlpS0g0dTZoTUtHZkVhQnhaUkZmaQ?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1798474260
+   },
+   {
+    "title": "Cuba anuncia rotura de relações diplomáticas com os EUA - RTP",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2dWLWxjMWdqZXE1QURNSXlvbEdkNHN6TFd3VEVqOG1hWlBfd0puc1d3VHp4andTSnpTUFg1akZCdTU2V1E0eWJRMjdETG4wT2E0aFFNOFJIUGVqR3I3YWVXQlNjQ29pdXJic3dnclE0b2VPbExJR2JieEozdms1NVJjdXFkb2xaVEM1UTB6dUllMXlQTkdMaVR1TEtveEU?oc=5",
+    "source": "RTP",
+    "ts": 1798467638
+   },
+   {
+    "title": "Ciberataque deixa uma das maiores editoras científicas inacessível há quatro dias - Público",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0pZMmhFRTl0RWhRTXRfQzIxUTIxUGRfV1R3SGo1S0k4OWN4a2pqY0lWcWpqQnRIY3cxOVBIRGh2TTItU2V5cUxlZEJnMVdoTlFxQy1Rc3RHc2xuN0hPdWVkMkdxY3JjM0xpMWpndF9hUkJ2Sy1Fdzh5VGhIMXNueUctWkZjMXN4LUk3X2FRWXFkYVhETjB2clhlaHBvYkhRR1F0UTZKa2gwSmw2OGJpdkUzbWFieXcxOWFvN21wQ2thcjg1ZkxKVkVWMA?oc=5",
+    "source": "Público",
+    "ts": 1798461628
+   },
    {
     "title": "Guterres afasta regresso à vida pública em Portugal. \"Acho que já dei o suficiente para esse peditório\" - Diário de Notícias",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWUZrcFdUSDQ5YVhWVXRORkxBazl6X1dFRmFaV18zTFVXVGlCSFc0bUpLV0Y3cmZ4eVNyWHY2TVpDaVZQOHdQeFh6T2R1VkdVdjBKcVpGdEZsbTNzSUJtUmVWQUNnWG8wcE1Tcy1seVhkOFFOWUFxbC1JWkh5dzgzU3hYTmViUmlacUJFbDJ6Z1A5aVR4MndZWkNKdmU1Q3JhSVI0NjZqc2kxT1JIWjBQWlkzR0doSzB5amM1eEh1RHl0TDRrT1E?oc=5",
     "source": "Diário de Notícias",
     "ts": 1798445766
-   },
-   {
-    "title": "EUA atacam Cuba, Trump ameaça com ofensiva \"muito mais poderosa\" - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd181cEhOemd3Z0lfbTR5b2lTenVqM1dlT1dLQndlOVU4VUNySmNrZEFta1FKaUlaS3FhcWJ5Ujd2eHNHVFJCOHF4aFpSNFk5LWpKQ3RkWU1XNzJvOENoR3FPUXBDQ2dvZkVzQms5UjF6S04tcnQ3cU9aRUdZQlpiQW0zbnM0RVpockJnTFZmcWgyRlJWYmxBcWhtQ2JzOF9JU3pMRV9xWTk?oc=5",
-    "source": "Expresso",
-    "ts": 1798443334
-   },
-   {
-    "title": "Traficantes oferecem 300 mil euros a agente encoberto da PJ para retirar 120 quilos de droga de Leixões - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVNUdzRRWThleGFtSFE4NmpPUU1jZFRuVXAwekF6NkxEOEwxWnBJa0s1ZlVIN2xNUXJndGxUNGxQa0hzcEExWWxiOUtscVRwQUlLbmx5NTVqSEUxM3BydXdnaFhEVFRMb1poQnoxY2RCcEN0dEt0WlBkNEJ3aGlRTTRnRkQ3SldYbkp3dTl3Q19JUWJCUEhDeFV2SnNFeUNmV3FOdjJaLTlxbnpSZ3A3WEx5cGFwdjdUYnBpVkhmTUg4Q2dQMW1NbTFEeS1jQkk2SGF6aXN3V1JnZHBKM0E?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1798441200
-   },
-   {
-    "title": "Gideon Rachman: “A Terceira Guerra Mundial pode começar com um erro de cálculo” | Entrevista - Público",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcXQ0RFMwWF91QWl1WWVMWVF2Zmh1bHlucVdqRU91MWxuUmk4T0ljaER6UFYtWEZTZ1lSdHBjSUhobjVabHV6dUdJMXR2VVRZZkxVWEFncklzRi12SWhRRmh1ZEZ3eTlDejJLQmtxNHQyVGJRVW5FcWZ1akFLQ3NkX3BDX29CTDZwSWF6ekNOR0pST0RaVXloVThiM045OXd4TDhSUzZ0RmVqZTVUMk5zQW9jR1hzY3M0RXdkUjlQRWJHOW1Pc2lVWnBTWHVJOXBZUUF3THlUVEo5S0ZRcHc?oc=5",
-    "source": "Público",
-    "ts": 1798440600
-   },
-   {
-    "title": "Dano cerebral adquirido: “O grande problema está no que acontece a partir da alta” - Público",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUhRSzQ0dHNmOTVmM2Y4aks5MVhTN0tVemZSTFBKaWcyNVkxOGtLQVNucVJfaHhaaHhrZXNJa3IzY0dfMG5aLU44Wk9XVGczZWhBbDNjTHdvZWpUN01RbVNMZVk2R2R4aXVSSFozNGFkMVFGSmNacTVOMl9BaHVOZ3hjYk1lTkwtODZkNV9yX0RxbDQ0b2U3cFl0c19jYUhCbWJsYVU1R0hYY3JmWFJRS1ItRQ?oc=5",
-    "source": "Público",
-    "ts": 1798440300
    }
   ]
  }
