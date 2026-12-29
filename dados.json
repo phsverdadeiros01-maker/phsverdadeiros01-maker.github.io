@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-29T12:00:03Z",
+ "atualizado_em": "2026-12-29T18:00:14Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-29T12:00:03Z",
+  "atualizado_em": "2026-12-29T18:00:15Z",
   "dias": [
    {
     "data": "2026-12-29",
@@ -1632,34 +1632,34 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Barcelos: Victor Rodrigues atua nas Festas de São Sebastião em Manhente",
+    "link": "https://e24.pt/barcelos-manhente-festas-sao-sebastiao-victor-rodrigues/",
+    "source": "E24",
+    "ts": 1798566948
+   },
+   {
+    "title": "Barcelos: triciclo abre 2027 com Sessa, Sheherazaad e Tyroliro",
+    "link": "https://ominho.pt/barcelos-triciclo-abre-2027-com-sessa-sheherazaad-e-tyroliro/",
+    "source": "O MINHO",
+    "ts": 1798563439
+   },
+   {
+    "title": "\"O que não foi destruído pelas chamas foi destruído pela água\": Família fica sem casa após incêndio em Barcelos - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUHdmaDlQSWpjLUd5cTFNbmVTVHR5QmtaX2FMeVMwd3EzQ0o1QjBMSG1sSUtUOVlWM2kyV3pXSUlDZ0dCekxmY1M2bnNOZE5BYllha0tpd2pINFFmR2VVTTlTY1lvcGlIXzJVZW9udWRPWWZUY0tBMWZWTHJEUGdRck9hS0tsSlZub2NrTXpaUEt2R2R1Mi03eG1tV2wzMUU5SDF3aEFVeUEzbGdXc2d1NVpReTBTYUNGbG5lTkpPdC1pVGpHMVk5TWpVanY5dndlTFd5eWFVQy13Z3Jwd05jWUZGb9IB3gFBVV95cUxPYUFTbmJZYWZHWERuZ0xBeFFyWFVpWXlRRzc2UHg4MEJLdXJ5bE9lQm95QXRRQ3NRdF9XZS12Qkk5cWtWQlpzMVpPc00wTlVyWHU1NHJ0Mi0zVDNyOExxQXp0OEl1akpJU0p6RjdnSzN3VldIZkxnM0dYMTZxb2F0WUFENEFTbmZHUTR2NjRRREhVdWxuUHg4UUZlaUxmdUxJdmxpd09vcXdOY1BMT1kzSVhXeV94Z2NiWm9nM0VhWXBnQXBKYkJtVnNvT0JVSUZETU9sVHphc2hTYmpRQnc?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1798556280
+   },
+   {
     "title": "Passagem de Ano 2026/2027 - Agenda Barcelos",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGSWFkbjF3ZVVER1poZEttaVpEMjJDRnpiYTAtT0RTRm04RlJ3a1BEcDVzMkx3V2cyRUZfYjhVdmE5Z1JsQ09MeC1YdXZHbURWT1RHamNMeklBSWthVmFScXBCSFlZdDNETWVGSEJvb2g?oc=5",
     "source": "Agenda Barcelos",
     "ts": 1798544809
    },
    {
-    "title": "Barcelos: Victor Rodrigues é cabeça de cartaz nas Festas de São Sebastião em Manhente - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMUFCakhkdDlwN2NVX2pkX0JXV3kyWlMyb3NDWTNRR2JVNElrQ1JCdnR1Y2ZsdUx0a1Z1S2lybmZrLXd3WUhFOVhLMVloMlpQOGJGVldVOEhKOHlOLUx3S1ZKZWtMb0RUaWQtLW1GUkRBNWt5dzJ3SjY3MjVrLTQwVnd0UHpqTlBKOU5KZWZYd2Z4dmlIZVgwckFrRHFOYXgtalRtNnRuZw?oc=5",
-    "source": "Braga TV",
-    "ts": 1798542828
-   },
-   {
-    "title": "Família desalojada por incêndio em Barcelos lança campanha para reconstruir casa - O Vilaverdense",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXZkYWQ4V2JJXzlNdXVkMzN6V0VncWlOQ0tZVDNRREcya2dHN0lzMTFSLWxlQ0t3ZHEzaGRCNVYyUjZJTjBqYm1nZVJ1S3hmYlF4d2lhMXZwM3NVSnB4Rl9yVXBTYWQ1VlZDbGtDbm1QZDBvOEcxaExuZVlnaWJfbDlNcmRtaV8xckhxc0RzV05EZzF0bE5UeTFGUE1Ba3NHQWliR3htQVVkZw?oc=5",
-    "source": "O Vilaverdense",
-    "ts": 1798539540
-   },
-   {
-    "title": "Fora de casa: Tarkovsky, resquícios natalícios e amores em fuga - Jornal de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQTRlaDFrMHpYbkJfX2kyVHVtSFVjNEx3aGZDYm0xaEE4OUkwTDlldGFzbW1Ic2JEME5tMlVJS2VMNW12aWxwQ3FJcFNzTTYwb3dXMHg1eEVxTEhia0ZHa2FXOVdxeHhxcnBsek5BM0dScm1YNDJDdUJEVHlzZjNVdG9MOV8wOW1SVlRfNTdBbEgzUV9RTGItc1FaWTBIMGFQa1QwR0tB0gGXAUFVX3lxTE9SX08zMUV0TUpwZVdneU5vQl9ZVXk2SWJHTkRPWExGZGswbjNLZFFRdE9qNFkxQTNrcjIzNGt1RGhUck9CQll1dWNodGdNbzVGSjZUVEFPWDY0OHJ2UlRTMU1GMGVVRWl5V0w1cDVkZzRyRFoxMFJwUkFoTXVLUi04UFhPd2RWaFdZeURXOTM0QV9EekRJbTQ?oc=5",
-    "source": "Jornal de Notícias",
-    "ts": 1798527960
-   },
-   {
-    "title": "Previsão do tempo hoje para Barcelos (AM): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite - G1",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTURpOTFIWUdMSFo1Ty1aRTZjSVhPdTF2SjNpZk1iVFJqMF9SdW1rMEZrMXJCVzYwcnNTVFJrMkZ4dEVQMjI1dFQzUU9YVG1tREpFcDl1OE1UUFAwa0t4RXBMMUFNaHpMUDRrdFJHa1phUGJWeVpuTnc1OHRROVNxRXliQVBFRTRqT1lvamxzaVhjRmUxNG5JdHdVSHl6Vk1YSy1CQ284SXdUYmFMd3pRQ0tIRnRrekYwSm9OdFN2YWFHVzhiNkRTd3Nia0VZZ1M4LVFlNFN3RTkyRzh6eFNOdk5ZcXB4ZXBaalNlZHpWVzA2TEhucFhGRVRMVXdDNmV0YjdlZDY0ejl2MV9OcEJMVNIBnwJBVV95cUxQQ2pTSVN5anRlek5wLURDYUVqdEdLaGpmbkxiVWtRcHc5dlBPdWdxWFctUEQzcTd5NHZCVmdlUUV1Qmthb053V2R6STRrX0xsbjVLblVoRWVIQ1NwUldVLVFjRTJpbExIamMzMXI5RzFULW9mcnVESTBEMTI3Vkg3LXpabURTdlBzeFlneEg5WmFlRlp6MHlWYm1jYkE3Smt6dkwtaHZtcWxmdnVVb015MTVkUmhxZHI4cFh6TS1WV3ZEdjcxNEZ0Z25SZko1VlpMWl80ZEtXQzB4SjBxeWNRSkk3U1dyaThWOUt0UUpOYmFvQ1ZzTmRKY3g2WDM0N1lyd1pidVRCeVhpMXY2VUNsaUVLaEwzd2dlVVZaSk0wTQ?oc=5",
-    "source": "G1",
-    "ts": 1798516981
+    "title": "Câmara de Barcelos entregou chaves de habitações de renda acessível - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWVzamJTVXlMNXVEYndMZUZqYWJSMk9wc3F6cGNDWGQ1bmxPcUttNnBBT1FQa1ZDTlBoanU5QjFaOWc2X0h1V21jZFBXQkFFb3NiaGpBRGpaY0w1QS03NE1NSEpIU3dlb2I2VXBiV1lxelJ0cEpaX2VoUFZMODZRamlDU3NFaEh4RThGbE9hN1pjMG1sb0lsaw?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1798514247
    },
    {
     "title": "GR adjudica cafetarias no Pico dos Barcelos e Jardins do Garajau; determina expropriações - Funchal Notícias",
@@ -1669,6 +1669,18 @@
    }
   ],
   "esposende": [
+   {
+    "title": "Faleceu Ramiro Ramos de Lemos - TV Esposende",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iUERhSHJtYmNlTW5wR2VhQ0x3Q3FQYjUtWnpqb2lpaXk0OTFyTjl2SVdHaTJlT1RkUE9MQ3dlazBENGhVeS1qSURNSlhqRVRmeHNsVk1Xb2F3N2JsTGF4Z2k5clk1bEduWnc?oc=5",
+    "source": "TV Esposende",
+    "ts": 1798564344
+   },
+   {
+    "title": "Bombeiros de Fão celebram 101 anos e querem remodelar o quartel em 2027 - pressnet.pt",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdnJ5MDZybzA2TksyR05yVkhldHFLWTJwZnBFejZDckQwM3hNRG43UnRkcW1KLWVNRUpMMHN3dXFiQlNKTmRFNmNjbzRIbXhIX2ZBc2dNeVVSQkhvT0NybHEtTFpYTTh5MThRUldEWGpKR3FOaGZEUzJqM2xUTDlvU1ZVYmZkTmdJcTFXYVhaOFRwRjdBMU9DRGxqb3VfNmYzLVFUUWxn?oc=5",
+    "source": "pressnet.pt",
+    "ts": 1798550739
+   },
    {
     "title": "Esposende: Octávio Dimas desafia PSD de Esposende e recusa sair da Câmara: «Não renuncio ao mandato - e24.pt",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BZlVsM08zMmloYVAxMldiRlFZSm94Z2hOMmlLWTVLNWJRLXVDOXFLLTBSMi02TDdWRnowNUFJUVNjSTZSRDFfVDN6bW5SaEMyMjRIcC05U2x1aU1OZVkyRmpxZWpHSkVneGx0dzhucURyZw?oc=5",
@@ -1682,12 +1694,6 @@
     "ts": 1798541868
    },
    {
-    "title": "Meteorologia: Costa do Minho sob aviso laranja na véspera de Ano Novo - e24.pt",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WT1htQktTYWNJOTNtZHpxSzFlYnV1RDRzNmFjNk4za05YUy1WQ2N3bHpkemFKZUE3WlNCbndaRFdQUDZNMFkybTFSU2hxZzhsV2paSU51SEFMSmVYalR1M0tJbFl0bVRkeEE4R3ZydGR1d0tnSWU4UmRXZ1BrX3c?oc=5",
-    "source": "e24.pt",
-    "ts": 1798541691
-   },
-   {
     "title": "Bombeiros de Fão são “referência de solidariedade e serviço” para autarca de Esposende - Correio do Minho",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0hseFpXSncyS2IwWmRLdjY0VVZZTndXTlp3TW52Y0lzUzVUTmphRFdpU3dpOEszc1BYeXE5VlloaFA3ZEFmLVFyWnB2ZHJEeVlaN2YwZ1BMV04zS3EwQmFHem9wWFNEVkZrTko0RFI1dkJSNE94RFBUaHNuQ3lOczNFTUdwcjFyUnI2VFN5TXBsc285OVRHTE4zZ1RtSHN5aXlmeWFhOUlrMlNVb2VPYmw4VF9UNDRCelkzWlNWRzJuR05C?oc=5",
     "source": "Correio do Minho",
@@ -1698,15 +1704,21 @@
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFctdHk5OFR3NHYzWW1NZTNrTDhKSTQ2OWp0RWpVaUsyZ3h5eHZMVldFaGJMQWJGbjJZRzNNVVBnNHpzTXlHMFNULWY5VnYyX3RhcEVJenlsb25ESW1hYldkRlp0bG4zdTZWbzlLZHBTcWMzWHU0V216dGh5b1ZDWVIzUV9aVExFOFE?oc=5",
     "source": "radioondaviva.pt",
     "ts": 1798514247
-   },
-   {
-    "title": "Mau tempo em Esposende - RTP Arquivos",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mcllQTEJTTndSZWpzMUNFQm9DTFBjRkYwX1J2TjBfNVNxOTJxT3ZoVTVxVkVXUDk2SzZSS2czdHdmN3YyMjllcTVtWm5jRFA3QjliQkhlNjBJMXRqY3k1S0FUNTBrNEdD?oc=5",
-    "source": "RTP Arquivos",
-    "ts": 1798504110
    }
   ],
   "mundo": [
+   {
+    "title": "Raúl Castro terá pedido à família que o mate caso as tropas dos EUA o tentem capturar - Correio da Manhã",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPODZIcmlYWkpXODhvTngycFJ4VDRxXy1STmNSd1c5QjRiQ3pscHhuaV90S2F4TWNYZjRuVDdobHpXWEoxR3YwbFViYTluSUs4NUxOYmpsQTBKdTItS0ZNV01wRG9YWk9jbnhEeHU0ZkxhYmlYbXNWTDVkeFZzcWVvOTV3TWdTZVVLUFBOMjNNZHBDU182TGhpTmpfazJ2andyNlBucDZIU1YwcW9VeHlzZ2UyYk9Mb255WjlLNUhablrSAbsBQVVfeXFMT3lXZFFQVENSZF82WFlzMG93Z2tVSXBaT3RrczAzdVJRSGp1Q2tWR3FMX01vSkp3ZHpUdndJdnI4T0Y3MDFRdGF0NkdjUWk0RGZUTlBqejVOa2dSc2RTZXNyU24yRWkzV1V4R3ZvT2hLS3ViaDBPSEhhTFFvaUFZZHpuX0dVWFg4MlF0WjVuZHFNQ21RUlo2UXJWSVlJbmlxaVRNVW1zTU5YdVFRZWdjbGlOSDgxWS1kSHNBaw?oc=5",
+    "source": "Correio da Manhã",
+    "ts": 1798558620
+   },
+   {
+    "title": "Já começou reunião do Conselho de Segurança da ONU - RTP",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNekpocm1venhCaWp4bGx1QWd1Uk1ZUnNlWGRyeWQ3eGdzd3JzaFFtX09rMkF4bzBubkhOQ1dCOU9PQmh4SW51THVwYXVxS2VMVENLOWFMNFoyS3A3eVhVU1VmdWh4d09MTFM0aThPNkpQMUNia0lHcXhHN1lORTlMNnRRYXd1SUVYbzg4REVuZEJIeWZ3d0UzNWo5cGpYbnhXTE1BSzJDcFl4T1poNzdMWHF2NXBDQmZkX3Fzb3NfT3BDRF9BZmxwTVRiUWhkeXl0MVgzN2RwOGYtQ3d6NUYw?oc=5",
+    "source": "RTP",
+    "ts": 1798550923
+   },
    {
     "title": "“Muito surpreendente”: Putin reconhece responsabilidade por míssil russo sobre a Finlândia - Público",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0V0SFNuWWNLallYdU9CRTBXU0RiNWRCRm9qSndfZ3B6TG1wVDBuRTdPWVFUSmF0Wmd5Mk1QZ085UUt1dHhOdE81aG9ITVhMa2I1bEhobTBsa09QRmh2QXEzb3JjN1FRRGY3WHZHb0ZaRm5MZzUtSVV3Sklyb2FmeHVPZnVQVWROajlKSzZfdHpQQUd2dGtCQWFpOGdyaXpodlo4TWdWWW9iZDRzUFBRM29XSURVakJSV19JRjREOXJWT0E?oc=5",
@@ -1714,28 +1726,16 @@
     "ts": 1798537169
    },
    {
-    "title": "\"Fuzilem-me, por favor\": quase 150 mil russos pedem para ser executados em protesto simbólico - SIC Notícias",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR2RqVVZsbG5TNUdYSTZNcEZMSFBsdUpSSXRwZnp1eDFMNnpscGVua18tanFaZ1QtYWhHMjRlc05XZ3lrN0xnUGdTMmRSelhWM1E0Z0Z2OS1uTzJfbFJGZWZ3MXZsZEY3TU9VVFhuLVV5R3JvXy1EVzM4TnpIeUhjVk5zNVdqRWxONjRYcHU3TkMtNVBOZU5qWGVyUVc1b0JsMWV6UDd5bFBDVnlDMF9wODZTaXhVVDZOT1JPUE1aYjRvZWhZZmdzUjM1YjFRQUNXSGVucA?oc=5",
-    "source": "SIC Notícias",
-    "ts": 1798533893
+    "title": "Inteligência Artificial: à espera da catástrofe-surpresa - Diário de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmxqd181djFxOEgtMnR6ZUIyREJEdThaLXAxcE9OQTVaYVJ6b1FsMXZ1NHlGYlk4eTNzMVhsNUNmaDE0R1k1TFF5TzZ0WG5jaGhSWmNlemxfcXhyS2ItZW1QRjZ3XzBJTWZ3VkU2Z2NJTkdpWkFQMC16cGR4RlF5UkFaUV9VUQ?oc=5",
+    "source": "Diário de Notícias",
+    "ts": 1798536749
    },
    {
-    "title": "Ação militar chinesa contra Taiwan: a profecia sobre 2027 vai ficar por concretizar? - Expresso",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjk1SV8xZHpSbldMQ095ak9jdi05WWZvaGQ1TXFCVlZ1ZFpnbVh5S0Qzb21HVENVMmUxbmV6R0lFZ0FfY01LLTNPLV9KWk0tNnh4WHlCU3d1VGlTMV9GRzM3SGc1dHA0c01xTUE2OU5rcExLNVNUdUxaSUNhWFJNQ094QmxqMzU2RXJxMGpJemxleWdYcGNPZUxnd09qOThuX2lDcUhKeFR2YlphTVljS3RERVd4MjE1Wl9mdnRxemo3QVc3VlJvZw?oc=5",
-    "source": "Expresso",
-    "ts": 1798533000
-   },
-   {
-    "title": "\"Ainda não acabámos. Cuba será livre\", garante Donald Trump - Correio da Manhã",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFBWaGozUlEzQllXN3pxVTN5LXp2TWFxLUdacUxKUlRMODNNZW9RNVNCX08yRHpaODlTRU9JMW92T2dlQ2gwR2VCT0tIZ3JBTWdodVg4bkxCQ1FHeHlxT1VKQUhuR0s0OGJ0MlFTbC1iMnhfaGFiaEpaMEJKNE1CVGRGSmdsTDBzX2NHOG9wdUNGUkpWWlRSYdIBkwFBVV95cUxPbG1ZZDd1SEs4dzJhRThTNHg4ZG5ERTVaV2I1WEZmcWVxaXVCTVgzVUNLTkN1WmZndXpRbjBWNGs3UzBNZmVhWHZxUkZzd2xQd0YtSnkzUTQzRnRfeWdHNUxvZG9LbkJOYW1vdGk4SkY3NjlUbmFPeGg0dGhFMmxXNUdCQ0d3Wm1DZDU2WGxOTmFBQ2M?oc=5",
-    "source": "Correio da Manhã",
-    "ts": 1798504200
-   },
-   {
-    "title": "Ataque a Cuba. Raimundo critica o que diz ser um \"posicionamento vergonhoso\" do Estado português - RTP",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORF8wc2xCd1dLWUZqdDkteTcxaEhGckY5b1ZWcGU0TTdrdHJ0MzFERmszNzc0bzJ3eW9UaE1XQkdvTjVfZm82V2diUHY4WXkxZE9LN0tlTHctSURJSXJfMGhwNlZwd093WHdBRVl1aE11cFZIV2czSU4tRjBFN3BLTG5yMnJWTGdiOW5jSnl6T0VWaER1dzU0Tl9kU0g1SV8xU0hFT3VTNlJTc1ZtZm5rUXJSckxGU0VfaUVnR0hNNzY2WHZMRjhhVHROU1Z2amNMR0E?oc=5",
-    "source": "RTP",
-    "ts": 1798480181
+    "title": "Max, um filhote de Chow Chow acolhido na família pontifícia - Vatican News",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYVFNSDZaS1hoVWxZRV9VWUhlNVlqaDRmVlNXaC1JMnEwdFMzWHp3VHMyLTRBSjktZjMtSGtOSVR3YmhjS1ZFcURURU9qaGN1dUNMYWJWb0VsVlBHZGRCdW1jcnBGU1hHQkdhZy1yd3RzY19xRVpJN3g3dWxLemF3d0k1cUJxUXE4SENVSlJBNGFnZ3V1NW5jN1hCWHVYS0hodVVuZUZ2LVkxSTd6TG1XaUR6S1F0Zw?oc=5",
+    "source": "Vatican News",
+    "ts": 1798534838
    }
   ]
  }
