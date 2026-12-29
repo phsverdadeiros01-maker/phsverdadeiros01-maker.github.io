@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-29T00:00:11Z",
+ "atualizado_em": "2026-12-29T08:00:16Z",
  "mar": {
   "fonte": "IPMA · Praia de Ofir (local 247)",
-  "atualizado_em": "2026-12-29T00:00:11Z",
+  "atualizado_em": "2026-12-29T08:00:17Z",
   "dias": [
    {
     "data": "2026-12-29",
@@ -1471,60 +1471,66 @@
  "noticias": {
   "barcelos": [
    {
+    "title": "Fora de casa: Tarkovsky, resquícios natalícios e amores em fuga - Jornal de Notícias",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQTRlaDFrMHpYbkJfX2kyVHVtSFVjNEx3aGZDYm0xaEE4OUkwTDlldGFzbW1Ic2JEME5tMlVJS2VMNW12aWxwQ3FJcFNzTTYwb3dXMHg1eEVxTEhia0ZHa2FXOVdxeHhxcnBsek5BM0dScm1YNDJDdUJEVHlzZjNVdG9MOV8wOW1SVlRfNTdBbEgzUV9RTGItc1FaWTBIMGFQa1QwR0tB0gGXAUFVX3lxTE9SX08zMUV0TUpwZVdneU5vQl9ZVXk2SWJHTkRPWExGZGswbjNLZFFRdE9qNFkxQTNrcjIzNGt1RGhUck9CQll1dWNodGdNbzVGSjZUVEFPWDY0OHJ2UlRTMU1GMGVVRWl5V0w1cDVkZzRyRFoxMFJwUkFoTXVLUi04UFhPd2RWaFdZeURXOTM0QV9EekRJbTQ?oc=5",
+    "source": "Jornal de Notícias",
+    "ts": 1798527960
+   },
+   {
+    "title": "Previsão do tempo hoje para Barcelos (AM): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite - G1",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTURpOTFIWUdMSFo1Ty1aRTZjSVhPdTF2SjNpZk1iVFJqMF9SdW1rMEZrMXJCVzYwcnNTVFJrMkZ4dEVQMjI1dFQzUU9YVG1tREpFcDl1OE1UUFAwa0t4RXBMMUFNaHpMUDRrdFJHa1phUGJWeVpuTnc1OHRROVNxRXliQVBFRTRqT1lvamxzaVhjRmUxNG5JdHdVSHl6Vk1YSy1CQ284SXdUYmFMd3pRQ0tIRnRrekYwSm9OdFN2YWFHVzhiNkRTd3Nia0VZZ1M4LVFlNFN3RTkyRzh6eFNOdk5ZcXB4ZXBaalNlZHpWVzA2TEhucFhGRVRMVXdDNmV0YjdlZDY0ejl2MV9OcEJMVNIBnwJBVV95cUxQQ2pTSVN5anRlek5wLURDYUVqdEdLaGpmbkxiVWtRcHc5dlBPdWdxWFctUEQzcTd5NHZCVmdlUUV1Qmthb053V2R6STRrX0xsbjVLblVoRWVIQ1NwUldVLVFjRTJpbExIamMzMXI5RzFULW9mcnVESTBEMTI3Vkg3LXpabURTdlBzeFlneEg5WmFlRlp6MHlWYm1jYkE3Smt6dkwtaHZtcWxmdnVVb015MTVkUmhxZHI4cFh6TS1WV3ZEdjcxNEZ0Z25SZko1VlpMWl80ZEtXQzB4SjBxeWNRSkk3U1dyaThWOUt0UUpOYmFvQ1ZzTmRKY3g2WDM0N1lyd1pidVRCeVhpMXY2VUNsaUVLaEwzd2dlVVZaSk0wTQ?oc=5",
+    "source": "G1",
+    "ts": 1798516981
+   },
+   {
     "title": "Família de Barcelos procura ajuda para reconstruir casa destruída por incêndio",
     "link": "https://ominho.pt/familia-de-barcelos-procura-ajuda-para-reconstruir-casa-destruida-por-incendio/",
     "source": "O MINHO",
     "ts": 1798498400
    },
    {
-    "title": "Barcelos: Folclore de São Miguel da Carreira de luto pela morte de elemento do grupo - Braga TV",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejdiekdPN0lna3U2NTc3b1VoUzZIUFY4VHRYRXJXSUpYR2hTbmJoeWFIa2dyQ1NfcnJHQXdWT25rQlN4Q3RpYW5uM19NS2tqUm1DcXFvVVR6b2MtLWFqRWVrSmZiZVVyUXQ5dnRpaTlYeUVMNm4wVlpXeFctR0NGUkJiV1hsdUswRnBieTYyVU9Yb19UWDFvdmZZWTZoYjB1OTdQeTdR?oc=5",
-    "source": "Braga TV",
-    "ts": 1798496281
+    "title": "I Liga: Galos dão resposta aos Lobos em Barcelos - Golo FM",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtZ1FLUU56S1Y3Q3NGLURLQng5YTVTYlVUNVR0b3hUY0ZiRTRUYUt1eTRzSTgtc0doVnp6bVJRZTQ4b1JOUWMwV3FTRkxaMWE1dFI5NTBvc2FwNDFsSEM3SXJydVR6X05EZG1WRmFVdklLSkRJVXQxOUlBbnk5dw?oc=5",
+    "source": "Golo FM",
+    "ts": 1798492783
+   },
+   {
+    "title": "GR adjudica cafetarias no Pico dos Barcelos e Jardins do Garajau; determina expropriações - Funchal Notícias",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa3ZqUjlmeldSN2tyZ0t6UzdxS0dnWlAwcWxyenU2NjB4WHZxcFJDZUNSYXNOeGNkWUtuR3NFejdQR1Fkc3c3QjFoVDZPQkFYYlpSMllVOUlXcFAzQXNUVjZxcE9TZnhiazdXRDZ6bmhldjBkX3RfSzJsOEFzbkRJUjNxNF9fd2x4a2ZsdnBDVC1vVUpJaW5LZkJBci1nUS1Odk83RnFfcEpXYTFJZGpZb3FpeWtmR0hxTEpNN3VYT2xFOS1vYkxF?oc=5",
+    "source": "Funchal Notícias",
+    "ts": 1798482810
    },
    {
     "title": "PSP detém 11 pessoas em Braga, Barcelos e Guimarães durante operação de Natal - Braga TV",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkVacUVQdXhlaHRVcVlLSTg3Q0ZlclpKSlROYTlsVWYtdVExbUZGemtRanlZR0IxX21VV01yaGJSdlN6ZmlZd1IzOUtfTWtsUzFvMXF1bFdWS2RkeEZ3elNvbG5CbHNDdVpDVkJIQS1iUFVYOXk1OE1WVUc2NnNYempDUExGTnVVLTl4ZU5ZZnM0Q1R0LVo2ellkY1A?oc=5",
     "source": "Braga TV",
     "ts": 1798482459
-   },
-   {
-    "title": "Diego Barcelos - Liga Portugal",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoMGV2X0ZXeXVrWmZYUnZUNUVCRTR6RVV4WkZXUzhZdkJ1eVBPY3ZXenNWT0ZiTzAycy10WExWaHpkaXdGODZnSUw2VWctQUJMMUZ5TnF0RnFwemNWaFZnLWNMVnZqRGhJVk4wQ2FkOWMwMTd2Z0ZN?oc=5",
-    "source": "Liga Portugal",
-    "ts": 1798479511
-   },
-   {
-    "title": "Governo consegue adjudicar cafés do Garajau e do Pico dos Barcelos - dnoticias.pt",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXFDTGVGYXc2aDcwVF9MdFZYU2FtQ0ZWSlUwWmRVbkFFY3VoQXVRZ05sZXBRZ1RfOG9VT19GclNWMjZNWDNfcEU1ZXFmcHE1c2JVa1RrVmFFUTVrUTZtM2F6ZGw1LVNmUF9hSkpZOU50bG1ISFU2cllObUtCRnFSOV9xZEQ3U3lmNUgtVDFOcEd6emV0cjlaNFlQa3IxckMzTFMyYTJFVkZqdDllVXNJ?oc=5",
-    "source": "dnoticias.pt",
-    "ts": 1798478880
-   },
-   {
-    "title": "Homem detido após agredir polícia na esquadra de Barcelos - O Amarense – Jornal",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1FBOVRKa0ppVVBPOWZ1Tm5ncnh0Ml9XMkYzLXFWaXN0eEZEQmtHRVFSemotb05fX2ZRRWdxdjhSSW9uWTNWQ0FYcl80WDBSNVJpNTZWeTFQZFRTTXByZVVINENpbjNVODdhazl2NlozRzFaRkRBZkU1dXNpWHdBcDBnYkczQQ?oc=5",
-    "source": "O Amarense – Jornal",
-    "ts": 1798472100
    }
   ],
   "esposende": [
    {
+    "title": "Bombeiros de Fão são “referência de solidariedade e serviço” para autarca de Esposende - Correio do Minho",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0hseFpXSncyS2IwWmRLdjY0VVZZTndXTlp3TW52Y0lzUzVUTmphRFdpU3dpOEszc1BYeXE5VlloaFA3ZEFmLVFyWnB2ZHJEeVlaN2YwZ1BMV04zS3EwQmFHem9wWFNEVkZrTko0RFI1dkJSNE94RFBUaHNuQ3lOczNFTUdwcjFyUnI2VFN5TXBsc285OVRHTE4zZ1RtSHN5aXlmeWFhOUlrMlNVb2VPYmw4VF9UNDRCelkzWlNWRzJuR05C?oc=5",
+    "source": "Correio do Minho",
+    "ts": 1798524205
+   },
+   {
+    "title": "Esposende passa a integrar a Rede Portuguesa Saber Fazer - radioondaviva.pt",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFctdHk5OFR3NHYzWW1NZTNrTDhKSTQ2OWp0RWpVaUsyZ3h5eHZMVldFaGJMQWJGbjJZRzNNVVBnNHpzTXlHMFNULWY5VnYyX3RhcEVJenlsb25ESW1hYldkRlp0bG4zdTZWbzlLZHBTcWMzWHU0V216dGh5b1ZDWVIzUV9aVExFOFE?oc=5",
+    "source": "radioondaviva.pt",
+    "ts": 1798514247
+   },
+   {
     "title": "Candidaturas ao Prémio Literário Manuel de Boaventura abertas até 31 de janeiro de 2027 - TV Esposende",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYk9hcmhCekNNUXRiX25RQ2d4TEN1a1dYb2EyYUQyR0JIekZSMnQ0WnNXbVZxV0hHeXRYVmQ5TnJfVFhhZm9ycENtOFJGVnphVERfemFNdi00NV9rMkxmUlVFYzc3RHVKUWlVdUtCS0ZmUlg0RWgtQjRhT2liSkMzYlR6M2pOMktoUWNIeWVSa2pQMTR3bDBBbW16ZlFSTzNIM0piTFhNR2pWVU1ubjRidDFMMGNWS0k?oc=5",
     "source": "TV Esposende",
-    "ts": 1798495776
+    "ts": 1798495804
    },
    {
     "title": "PCP de Esposende contesta aumento da tarifa de resíduos e aponta impacto nas famílias - Braga TV",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMk9lR29YUHUzSjNLYjQwdy14X2tySHREZllqQkdlaDJKMVJjNFkyUUt4YTRVeVY2UkEyNENnLWFpMFJXTGhFZnA4UmpIYjZOWlkyZWhJNlVuNzBCSURoLUxDelUwWjB1d3FYSzRrYXhqVWNOdjUyMGxKSW1nUVF6RDFhT0xaR2M5MXFhRmFoNHFqdFBzMWZKVW1FN3VTWUhnb3M4ZkNuQWw?oc=5",
     "source": "Braga TV",
     "ts": 1798469311
-   },
-   {
-    "title": "Município de Esposende integra Rede Portuguesa Saber Fazer e reforça valorização das artes e ofícios tradicionais - LUSA",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUURwYW9rdEU3QjhtVU0xa1FhVDFYVFV2UmpIeWQ2V1Z3Mk91VUhIRXJUcjdHdmtKajRpdmhQdzBxQmRIYTRhNnNCaHUwUFJVeHdkNms5RUx0Z19vUFFBeGdIbWs0ekp3Y3RtTjhqdWxsU05MQzNQc0k5UjczeGhTbTByMGJtbmZRRFVFSFVHajdnNDd6X3E5c2VyaGFxZXljRmpVblI2ajRzeDFONjUwT1RIcVR5eEc4eVJpczZLblhqczBFTVRzbFJzNGNNOExlYWt5dkR1X1lZdTd4cEtJSzNCYkNHSGhkM2ZVNWFWT3gxUk0?oc=5",
-    "source": "LUSA",
-    "ts": 1798448340
    },
    {
     "title": "Alunos procuram apoios para apresentar projetos em Cabo Verde - Jornal de Notícias",
@@ -1537,44 +1543,38 @@
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlpmTVplY0xoZUFKRXVTQmhvb0NYSC12enAxZXhwNURPZmpSbVh3Ymk5dVJNZ0FnenhWMjdDdTJNdW8tdnp3MUhJZmoxN2R2OUo1TmFLZjFBSFF1T3NiZGJuNWdSUThCdnBlUUxOeExCSGVJcjV0MFpaeXN3SnNZMWtRbDU?oc=5",
     "source": "Transfermarkt",
     "ts": 1798380918
-   },
-   {
-    "title": "Projeto Sucesso para Todos envolveu mais de mil alunos na promoção do sucesso escolar em Esposende - VMTV •",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXZFeE5jWU52N09rQXNNZ3NoUlIwaTJ6ckpHcTJuazh1X0NRM205NnRZaGlwcFRGdnE5cVNKMG1FRVlSdnVXcVVkQVpSNzVIZlBaN1FHcDlDTHlyd0NNaUp2V2R0YlJzNWZPbjFKUVdXQk8zSFZRWGtiTmptN25MTU1PR00weFAtazF0dnp5b3F3N29OVFJnWVpFdTNIUVMxdmV2ck41Y29CUEpPVjZyM0xpOUt1WUF1NkpSQg?oc=5",
-    "source": "VMTV •",
-    "ts": 1798318444
    }
   ],
   "mundo": [
    {
-    "title": "Filha de Fidel Castro deixa apelo à família: \"Percebam que perderam\" - Notícias ao Minuto",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzhWM01tejB0WDBQRDJhQWVDWkVGVXR3M1VPTllaczU3VzVJdGMtcC02VGFaWDFWZ2s2RFFYQUF3am00S21XOXNWUk5kNlI2LThTVlNQNXpCMmpHQkkxSmpzaE5zdzZJWV9MSGF4d0VsRVN5SDlMVXlIcllKN2NVTGZvYS1qZy10MXZJNVcwdk9xdGpOY0tyNmItNkFsR2wtRWkzenhKbnpjeENfRGc?oc=5",
-    "source": "Notícias ao Minuto",
-    "ts": 1798490220
+    "title": "Exilada nos EUA, filha de Fidel Castro apela ao regime cubano que \"entenda que já perdeu\" - Observador",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzVLSTJYMzFmMVdNSEpSNW5pSm9aWkwwS09mdXNiYlY2cjdCdXIxYkFqN2FzUThiZV9EcTEwQ3dvSktHMXRWc0ZZaXo3eXBjVFVmSkRmbjVaeld4bENPOFpSQ2R5VlJrcnhTUlYzRUlWYWl1R0IyYjU0bnpWV2pMcnlySGtIa1Rwc05zZ196dk1seFp3X2dReUxETDJfOERnOGwzZW5Oc2FGS1RiZTYya3dxQ0pUQWhiUnhwbQ?oc=5",
+    "source": "Observador",
+    "ts": 1798483500
    },
    {
-    "title": "Espaços de cowork dão nova vida a várias Aldeias de Montanha - Público",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0dmajRFTHQteUhPLURjOU1FUThTOW9IcGViSG5rMno1OTBqNW9kWXVGazVPaWhHeFF2X0FEYTdfUW5yUmdPV0RWN2xwS0JFeDhQeHNjUE5oZ2NRNG13WXVXd0NKRnF6cHhZZEZuR21ZaTdpUXJLdXFuYm9DRjRhZHlpWHR1bEFtSHpldFdpZ0xpOWhFb3BoZmIyNnc3WjRid0huWHlRLTF3S3Fj?oc=5",
+    "title": "Putin admite que míssil abatido na Finlândia tinha origem russa - Expresso",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOek9jMTZDcUd4VllTMGJCY1FTZE8wSXVLXzdBbmFYRHYzLVk1aTdVVW56ZXhDMzAzVDFIVExieU5vQVpLbGFwQTVuUlhWdHMyRi1tVXgxTTVhdjhEUXJoNWgtSDJqNzZWNmNaRTd2WDBjaURvczRGQ0VMbXlhdTRsUmkzS1pCREpTM0Q1WUJoT1ZqbjlaUlRqZk80eXV5R1JBRlZ0TzAyYXc5cnJXamNTSUJkcjdSeFl5aFE?oc=5",
+    "source": "Expresso",
+    "ts": 1798482616
+   },
+   {
+    "title": "Ataque a Cuba. Raimundo critica o que diz ser um \"posicionamento vergonhoso\" do Estado português - RTP",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORF8wc2xCd1dLWUZqdDkteTcxaEhGckY5b1ZWcGU0TTdrdHJ0MzFERmszNzc0bzJ3eW9UaE1XQkdvTjVfZm82V2diUHY4WXkxZE9LN0tlTHctSURJSXJfMGhwNlZwd093WHdBRVl1aE11cFZIV2czSU4tRjBFN3BLTG5yMnJWTGdiOW5jSnl6T0VWaER1dzU0Tl9kU0g1SV8xU0hFT3VTNlJTc1ZtZm5rUXJSckxGU0VfaUVnR0hNNzY2WHZMRjhhVHROU1Z2amNMR0E?oc=5",
+    "source": "RTP",
+    "ts": 1798480181
+   },
+   {
+    "title": "Guterres admite impotência da ONU perante violações da lei internacional - Público",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnVNcGlubkdySS1QRmhjWERmQnA4Sno3NnVYOFRDRjZCQ3V2cEoyZEs4bThYaWF5OGd2anBqMU9wZDZ1UjJHbzllSktxX3EyYjFtMGloMVVQWXNHOVpiYmYwREYzS2dWQ0RKQUZja3dsakVaT2FYdDIzNkgxSXV3THFfZ1NVNUJORm1WTk0waDl6eVZ1dnI1bTRfNWh1aFZYbGN1czcxc1hQU2FGNERlc3dnWXM?oc=5",
     "source": "Público",
-    "ts": 1798484663
+    "ts": 1798477150
    },
    {
-    "title": "Putin admite \"gravidade do incidente\" com míssil russo na Finlândia e diz que se tivesse tentado abatê-lo seria \"ainda mais grave\" - CNN Portugal",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNX0xqZTFSMUhCUHdya0ctX3RnQmg4SEJkYW82NmxXandzbURncWZKRTdaMWFzT2UxR2xsS3p4aVp6MGZRZk5ycTZIQlMtMG44LVFlRkFtWktLajU5ejA3XzNmWGZRcTlhM1pXRVRxVzBMVjlfSExlbllaeldoNkk3cVU1UHlBSXNza3NLSDFMTklWX08zYzlFLWhEdU1lVWsyalR6TFU4X1Z3eG9XSkY2R2xadzNBRGQyaEJrQzBKdlpYbjJzRl9KRkZvYmZsQzFVTzYzZWZSWk5yVGNSb2tTbnB3aDNvQlBfWF9VREtYLU9ULW9TbXMydmtrTjFubk5I?oc=5",
-    "source": "CNN Portugal",
-    "ts": 1798479413
-   },
-   {
-    "title": "Ataque dos EUA a Cuba pode ser o golpe final num turismo já a definhar | Viagens - Público",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXBtZ2J4amRQejVaOGN5VHNnYTkzNGNzRnZiTF9ncEJBQTdXMkpUa2x3YnhpYUNycWhYSlRzNkhmaGRrQ1o4Y0JoZmdrTjgwZ1lNRHJWd0pwbTJ0eGlEeHlVdTBSZVk2VEd6WWp1X2o1MTBnOGk5emJWd2xjUzJUS1lvVWtDNk1GajdtUGY2QWVySzZaLUpjODZFNFdCYXhRYjRleHRn?oc=5",
+    "title": "Tanques da Guerra Fria, mísseis soviéticos e milícias populares: o que pode Cuba fazer contra os EUA? - Público",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWS1tcXN1NFpydHNKSVR5aFNRejQxS1ZnUGZFaENlLXUwanNCWGlaTDVkeHBjeGRvMlBmRzNkajBRQWVLT181ZUx1ZXVZY05MbUx2YU9nUEJVTlM3YjloTzJjZ18xVE9vRW53Y1lFWDJxc3pJazc1ZlBXcll6d0NaQmppTFpPcXJ6c2JqbUdMNnQ0T1hiOWYwTF9PMHRDWWkxa0s3RHplbEtlVnRjOTY4NUR2T1A3ZzJoRU9UajJUMA?oc=5",
     "source": "Público",
-    "ts": 1798477983
-   },
-   {
-    "title": "Rússia afasta cessar-fogo permanente \"independentemente das negociações\" - Diário de Notícias",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDJaSkZKYndzdVI0NGc2allObjFFaE01Z2FvcFBtZy1JME01OHluaTJ1WnF2NnppcTk3RjBrdldDRFI4Z241am1YZ1p0Rjl5aUhiSURFYTFvdE1CTDNBWUxSRDVoNVdwMkFmMHc2V0tGSmlFLUE0UlBhdk9zTGdiZEEzYkVOa1FSN0JOVG9kZDNjSy1KMFdnVlZLVjhqeWtP?oc=5",
-    "source": "Diário de Notícias",
-    "ts": 1798469467
+    "ts": 1798474458
    }
   ]
  }
